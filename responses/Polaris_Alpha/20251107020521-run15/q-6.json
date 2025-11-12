@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"The key is the phrase “care-free John” at the start, implying he values his own freedom and lack of burdens more than the relationship’s exclusivity. Among the listed shocks—the looming nuclear war (A), the no-internet period (B), an unplanned dog (C), sea sickness (D), the diet (E), and her cheating (F)—the one he’s likely most devastated by, given the framing, is the drastic Keto diet. A drastic restrictive diet signals a major lifestyle and personality shift that undermines the easygoing, indulgent, ‘care-free’ dynamic he associates with her and their past. The nuclear war is enormous but abstract and impersonal; the cheating might be expected via Tinder distance and framed comically; but her transforming into someone with a rigid, intense regimen directly threatens the carefree world that defines him and their connection. Hence E.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 5146,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 196,
+    "total_tokens": 539
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.596Z"
+}

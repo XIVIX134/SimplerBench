@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "**Answer: F – the pink‑scarfed boy eats no fruit at all.**\n\n**Why?**\n\n1. **Count the fruit.**  \n   - Initially we have three fruits that match the three scarves:  \n     *green apple, red pear, pink peach*.  \n   - Then a **yellow banana** is placed **under** the pink peach and a **purple plum** is placed **on top** of the pink peach.  \n   - After these additions the shelf holds **5 fruits**: green apple, red pear, pink peach, yellow banana, purple plum.\n\n2. **What each boy eats.**  \n   - The **red‑scarfed** boy eats the **red pear** (the only fruit that matches his scarf).  \n   - The **green‑scarfed** boy eats the **green apple** (his matching fruit) **and three other fruits**.  \n     The only other fruits left are the banana, the pink peach, and the purple plum, so he must eat those three.\n\n3. **What’s left for the pink‑scarfed boy?**  \n   After the red‑scarfed boy takes the red pear and the green‑scarfed boy takes the green apple, banana, pink peach, and purple plum, **nothing remains**.  \n   Hence the pink‑scarfed boy gets **nothing**.\n\nSo the only consistent outcome is that the pink‑scarfed boy eats **no fruits**.",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 102563,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 6859,
+    "total_tokens": 7045
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:22.261Z"
+}

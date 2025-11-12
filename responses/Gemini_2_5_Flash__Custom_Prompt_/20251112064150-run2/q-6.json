@@ -1,0 +1,21 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"The question states that John is 'far more shocked than Jen could have imagined and is likely most devastated by'. While a global nuclear war (wider international events) is objectively devastating, Jen would likely anticipate John being shocked by such news. The phrase 'far more shocked than Jen could have imagined' suggests that Jen underestimated the emotional impact of a particular piece of news she delivered. Jen's 'steamy escapades with Jack' represent a personal betrayal or a definitive end to any lingering hopes John might have had for their relationship, especially after weeks of isolation. Jen might have assumed John, as an ex-partner, would be less affected by her new romantic life, hence underestimating his level of shock and devastation. The other options (lack of internet, the dog, sea sickness, drastic diet) are less likely to cause such profound devastation compared to personal infidelity or the end of a relationship, particularly when juxtaposed with the 'far more shocked than Jen could have imagined' clause.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 8727,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 215,
+    "total_tokens": 1659
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:59.149Z"
+}

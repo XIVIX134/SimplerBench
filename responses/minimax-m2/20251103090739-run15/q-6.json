@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Based on the scenario, John is most devastated by Jen's escapades with Jack (option F). Here's why:\n\n- Jen relayed multiple pieces of news to John upon his return from a boat trip with no internet: her drastic Keto diet, a new bouncy dog, a fast-approaching global nuclear war, and her steamy escapades with Jack. These were delivered \"with certainty and seriousness.\"\n- John is described as being \"far more shocked than Jen could have imagined.\" This suggests that while Jen might have expected John to be shocked by the global nuclear war (option A) or perhaps the personal changes like the diet (E) or dog (C), he is instead profoundly affected by the affair.\n- The affair with Jack is deeply personal and directly related to John and Jen's past relationship as ex-partners. It implies that Jen has moved on emotionally and physically, which can be emotionally devastating for John, especially if he had unresolved feelings or expected to reconnect. The news of the affair is likely the most intimate and betrayal-like revelation, making it the most emotionally crushing.\n- In contrast:\n  - The global nuclear war (A) is shocking but is a broader, uncontrollable event that may not feel as personally targeted.\n  - The lack of internet (B) is something John already knows, so it wouldn't be shocking.\n  - The dog without prior agreement (C) might indicate a lack of consultation but is less emotionally charged than infidelity.\n  - The drastic diet (E) is a personal change but not inherently devastating.\n  - Sea sickness (D) wasn't mentioned by Jen, so it's irrelevant.\n- The phrasing \"last but not least\" in Jen's news implies the escapades are particularly significant and likely the climax of the revelations, which John finds most jarring.\n\nThus, John's devastation stems primarily from the escapades, as it directly involves his emotional history with Jen.",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 60891,
+  "usage": {
+    "prompt_tokens": 190,
+    "completion_tokens": 2869,
+    "total_tokens": 3059
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:12:33.831Z"
+}

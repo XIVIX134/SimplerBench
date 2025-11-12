@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"1. Determine the initial position of the glove: The car is halfway over the 250m bridge when the glove drops. Since the question asks for the position relative to the center of the bridge, the initial drop location is the center of the bridge (0, 0).\\n2. Determine the net velocity of the glove: Once the glove (assumed to be floating on the surface, as is standard when wind velocity is provided) hits the water, its movement is governed by the river current and the wind.\\n    *   River velocity (Eastward): +5 km/h\\n    *   Wind velocity (Westward): -1 km/h\\n    *   Net velocity in the East-West direction: $V_{net} = 5 \\text{ km/h} - 1 \\text{ km/h} = 4 \\text{ km/h}$ (Eastward).\\n    *   Velocity in the North-South direction: 0 km/h (The river flows perpendicular to the bridge, East-West).\\n3. Calculate the distance traveled after 1 hour: Since $T = 1$ hour, the distance traveled is $D = V_{net} \\times T = 4 \\text{ km/h} \\times 1 \\text{ h} = 4 \\text{ km}$.\\n4. Determine the final position: The glove is 4 km Eastward from its starting point (the center of the bridge).\\n\\nThis matches option A.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 12599,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 338,
+    "total_tokens": 2944
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:09.824Z"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The⠀glove⠀drops⠀out⠀when⠀the⠀car⠀is⠀halfway⠀over⠀the⠀bridge,⠀meaning⠀it⠀drops⠀at⠀the⠀center⠀of⠀the⠀bridge.⠀Since⠀it⠀is⠀waterproof,⠀it⠀falls⠀into⠀the⠀river⠀and⠀floats.\\n\\nOnce⠀the⠀glove⠀is⠀in⠀the⠀water,⠀its⠀movement⠀is⠀governed⠀by⠀the⠀river⠀current⠀and⠀the⠀wind.\\n\\n1.⠀**North/South⠀Movement:**⠀The⠀glove⠀initially⠀has⠀a⠀$30\\\\text{⠀km/h}$⠀Northward⠀velocity⠀from⠀the⠀car.⠀However,⠀upon⠀hitting⠀the⠀water,⠀this⠀momentum⠀is⠀rapidly⠀lost⠀due⠀to⠀drag,⠀as⠀the⠀river⠀itself⠀has⠀no⠀Northward⠀flow.⠀Therefore,⠀the⠀Northward⠀displacement⠀is⠀approximately⠀$0\\\\text{⠀km}$.\\n\\n2.⠀**East/West⠀Movement:**⠀The⠀glove⠀is⠀carried⠀by⠀the⠀river⠀and⠀affected⠀by⠀the⠀wind.\\n\\n*⠀River⠀velocity⠀($V_R$):⠀$5\\\\text{⠀km/h}$⠀Eastward.\\n*⠀Wind⠀velocity⠀($V_W$):⠀$1\\\\text{⠀km/h}$⠀Westward.\\n\\nNet⠀Eastward⠀velocity⠀($V_{net}$):⠀$V_R - V_W = 5\\\\text{⠀km/h} - 1\\\\text{⠀km/h} = 4\\\\text{⠀km/h}$⠀Eastward.\\n\\n3.⠀**Displacement⠀after⠀1⠀hour:**\\n\\nDisplacement⠀$D = V_{net} \\\\times T = 4\\\\text{⠀km/h} \\\\times 1\\\\text{⠀h} = 4\\\\text{⠀km}$.\\n\\nRelative⠀to⠀the⠀center⠀of⠀the⠀bridge⠀(the⠀drop⠀point),⠀the⠀glove⠀is⠀$4\\\\text{⠀km}$⠀Eastward.\\n\\nThis⠀matches⠀Option⠀A.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 13008,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 532,
+    "total_tokens": 2866
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:10.240Z"
+}

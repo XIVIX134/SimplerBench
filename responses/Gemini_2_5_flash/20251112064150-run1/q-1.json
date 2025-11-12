@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"First, let's calculate the number of ice cubes placed at the start of the third minute. We are given the number of ice cubes placed at the start of the first minute (4), the second minute (5), and the fourth minute (0). Let 'x' be the number of ice cubes placed at the start of the third minute. The average number of ice cubes placed per minute over four minutes is 5.\\n\\nAverage = (Sum of ice cubes placed) / (Number of minutes)\\n5 = (4 + 5 + x + 0) / 4\\n5 * 4 = 9 + x\\n20 = 9 + x\\nx = 20 - 9\\nx = 11\\n\\nSo, 11 whole ice cubes were placed at the start of the third minute.\\n\\nNow, let's address the core of the question: \\\"how many whole ice cubes can be found in the pan at the end of the third minute?\\\" The problem states that the pan was \\\"frying a crispy egg.\\\" This is a critical detail, as it implies the frying pan is hot. When ice cubes are placed in a hot frying pan, they melt rapidly. The question specifically asks for *whole* ice cubes.\\n\\nGiven that the pan is hot enough to fry an egg, any ice cubes placed at the start of the first, second, or even third minute would have melted completely by the end of the third minute. Therefore, there would be no *whole* ice cubes remaining in the pan.\\n\\nThe number of whole ice cubes in the pan at the end of the third minute would be 0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 6882,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 371,
+    "total_tokens": 1554
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:57.282Z"
+}

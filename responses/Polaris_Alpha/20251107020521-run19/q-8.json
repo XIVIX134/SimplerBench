@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Each student is linked to the fruit matching their scarf color. The red-scarfed boy eats the red pear; the green-scarfed boy eats the green apple plus three other fruits (total 4 fruits). The only fruits are: green apple, red pear, pink peach, yellow banana, purple plum (5 total). Once the red-scarfed boy has eaten the red pear, and the green-scarfed boy has eaten four fruits including the green apple, there is exactly one fruit left unaccounted for. For the color-to-person pattern and counts to be consistent, the pink-scarfed boy is associated with the pink peach and thus must be the one to eat the remaining pink, yellow, and purple fruits together, satisfying both the color link and the total distribution. Thus he will eat the pink peach, yellow banana, and purple plum.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 4826,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 193,
+    "total_tokens": 532
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.668Z"
+}

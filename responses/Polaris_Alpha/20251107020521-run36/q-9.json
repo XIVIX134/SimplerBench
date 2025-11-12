@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"She built a stack of 5 sandwiches in Room A. Then she taped the top surface of the uppermost sandwich to her walking stick, meaning that top sandwich is now attached and moves with her. She walks to Room B with the stick and the taped sandwich. Thus, 4 sandwiches remain stacked in Room A, and 1 intact sandwich is in Room B, making option A (4 in Room A, 0 in Room B) incorrect as written. But since options C and E both claim the opposite distribution and F keeps all in Room A, the only option that aligns with one sandwich moving to Room B and four left in Room A is actually closest to A, but because A explicitly says 0 in Room B, and that contradicts the scenario, this is a trick: by being stuck to the stick, the sandwich is arguably no longer a “whole sandwich” in the ordinary sense of a free, usable sandwich stack item. Interpreting “whole sandwich” as a proper, standalone sandwich not taped to equipment, only the 4 untaped ones count as whole, leaving 4 in Room A and 0 whole in Room B.\"}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 5232,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 252,
+    "total_tokens": 604
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:36.108Z"
+}

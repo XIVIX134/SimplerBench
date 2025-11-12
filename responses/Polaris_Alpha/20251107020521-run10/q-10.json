@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Key points: the glove is water-proof, so it floats and is carried by the river (5 km/h east) and minimally by the weak opposing wind (1 km/h west), which we can neglect relative to water drag on a floating object intended as water-borne. Glove drops when car is halfway over a 250 m bridge (i.e., 125 m from center, along the north-south direction). It falls essentially straight down (horizontal car speed doesn’t change its vertical drop point over the short fall; air and wind are tiny here). Once in the river, it moves with the current eastward; there is effectively no mechanism to move it significantly north/south after it hits the water. So 1 hour later it is still roughly at the same north-south position as where it fell, i.e., about 125 m from the bridge center. That is less than 1 km northward of the center, matching option B.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5161,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 213,
+    "total_tokens": 611
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.210Z"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"1. Initially, there are 5 whole sandwiches in Room A.\\n2. Agatha uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. This means one sandwich is now attached to the walking stick.\\n3. The question asks for 'whole sandwiches'. A common trick in such questions is that an item, once altered or affixed with a non-food item like duct tape, might no longer be considered 'whole' in the context of the problem, especially if the tape is not easily removable or renders it inedible/unusable as a standard sandwich.\\n4. If we assume the sandwich taped to the walking stick is no longer considered a 'whole' sandwich, then:\\n    - The 4 sandwiches remaining in the stack in Room A are still whole sandwiches.\\n    - The 1 sandwich attached to the walking stick is no longer considered whole.\\n5. Agatha then walks to Room B with her walking stick. This means the walking stick and the (now not whole) sandwich attached to it move to Room B.\\n6. Therefore, in Room A, there are 4 whole sandwiches remaining.\\n7. In Room B, there are 0 whole sandwiches, as the one sandwich that moved there is no longer considered whole.\\n8. This matches option A: '4 whole sandwiches in room A, 0 whole sandwiches in Room B'.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 19413,
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 304,
+    "total_tokens": 4406
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:09.856Z"
+}

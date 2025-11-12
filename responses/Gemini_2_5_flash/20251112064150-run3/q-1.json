@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"Let's first determine the number of ice cubes placed at the start of the third minute. The problem states that the average number of ice cubes per minute placed in the pan was five. The placement activity is described for four minutes: 4 in the first, 5 in the second, 'X' in the third, and 0 in the fourth. Therefore, the average should be calculated over these four minutes.\\n\\n(4 + 5 + X + 0) / 4 = 5\\n(9 + X) / 4 = 5\\n9 + X = 5 * 4\\n9 + X = 20\\nX = 20 - 9\\nX = 11\\n\\nSo, 11 whole ice cubes were placed at the start of the third minute.\\n\\nNow, the question asks: 'how many whole ice cubes can be found in the pan at the end of the third minute?'\\n\\nThe crucial information here is that the ice cubes are placed in a 'frying pan' that is 'frying a crispy egg'. A frying pan used to fry an egg is hot. Ice cubes placed in a hot frying pan would melt very quickly, turning into water. The question specifically asks for 'whole ice cubes'. Since all the placed ice cubes would have melted by the end of the third minute due to the heat of the frying pan, there would be no whole ice cubes remaining.\\n\\nTherefore, the number of whole ice cubes found in the pan at the end of the third minute is 0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 17766,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 349,
+    "total_tokens": 3666
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:08.181Z"
+}

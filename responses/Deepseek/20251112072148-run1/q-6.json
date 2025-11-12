@@ -1,0 +1,28 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"John is likely most devastated by the news of Jen's steamy escapades with Jack because, as her ex-partner, he may still have unresolved feelings or emotional attachments. The personal nature of this revelation—indicating she has moved on romantically—would be more immediately shocking and hurtful than the abstract threat of global nuclear war or other less personal news. Jen might have expected him to be more concerned about the international events, but his heightened shock suggests the escapades strike a deeper chord, aligning with real-world emotional responses where personal betrayals or reminders of lost relationships often outweigh even catastrophic external events.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 102705,
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 2337,
+    "total_tokens": 2702,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2198
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 45
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T07:23:30.777Z"
+}

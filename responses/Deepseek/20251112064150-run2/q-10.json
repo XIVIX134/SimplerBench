@@ -1,0 +1,28 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The glove is dropped when the car is at the center of the bridge (y=0). It falls into the river below, and the falling time is short, so the horizontal displacement during the fall is negligible (approximately 12 meters north and less than 1 meter west due to wind, both insignificant compared to the river's effect). Once in the water, the glove is primarily carried by the river current flowing east at 5 km/h. The wind blowing westward at 1 km/h has a minimal effect on the glove's motion in water, reducing the eastward speed slightly to about 4.97 km/h. After 1 hour, the glove is approximately 5 km east of the center of the bridge, with a very small northward component (less than 0.1 km). Thus, it is approximately 5 km or more eastward, matching option F.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 253215,
+  "usage": {
+    "prompt_tokens": 415,
+    "completion_tokens": 5688,
+    "total_tokens": 6103,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5492
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 31
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:46:03.684Z"
+}

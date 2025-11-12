@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"John is presented with several pieces of news upon his return, including a drastic diet, a new dog, a global nuclear war, and his partner's infidelity. While infidelity (escapades) is deeply personal and devastating, the news of a 'fast-approaching global nuclear war' represents an existential threat to humanity, his own life, and the lives of everyone he knows. This 'wider international event' would logically cause the highest level of devastation, as it overshadows all other personal concerns. The question states John is 'far more shocked than Jen could have imagined,' which further supports the idea that the news is of monumental, catastrophic proportions, beyond typical personal upsets. The threat of global annihilation would logically be the most devastating news a person could receive, making all other problems, however serious, seem secondary.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 8403,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 183,
+    "total_tokens": 1780
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:58.783Z"
+}

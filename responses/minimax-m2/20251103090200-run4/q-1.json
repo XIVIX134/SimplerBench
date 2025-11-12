@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The average number of ice cubes per minute placed while frying is given as five. Beth places ice cubes at the start of each minute: 4 at minute 1, 5 at minute 2, \\(X\\) at minute 3, and 0 at minute 4. Since the average is calculated over the frying period and includes minute 4 (where 0 cubes are placed), the total number of cubes placed during frying is \\(4 + 5 + X + 0 = 9 + X\\).\n\nThe average per minute is the total cubes divided by the number of minutes. Assuming the frying includes 4 minutes (from minute 1 to minute 4), the average is:\n\\[\n\\frac{9 + X}{4} = 5\n\\]\nSolving for \\(X\\):\n\\[\n9 + X = 20\n\\]\n\\[\nX = 11\n\\]\nThus, Beth places 11 ice cubes at the start of minute 3.\n\nAt the end of minute 3, the ice cubes in the pan are those placed at minutes 1, 2, and 3, totaling \\(4 + 5 + 11 = 20\\) cubes. Since no melting is mentioned, all 20 cubes are still whole at the end of minute 3.\n\nThis matches option C.\n\n\\boxed{20}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 159435,
+  "usage": {
+    "prompt_tokens": 158,
+    "completion_tokens": 8542,
+    "total_tokens": 8700
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:04:40.191Z"
+}

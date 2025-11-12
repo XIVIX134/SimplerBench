@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "### 🚗 Step 1: Understand the Situation\n\n- The car is traveling **north** at **30 km/h** on a **250 m** long bridge.\n- The river flows **eastward** at **5 km/h**.\n- The wind blows **westward** at **1 km/h**.\n- A glove falls from the car’s trunk when the car is at the **center** of the bridge.\n- After 1 hour, we want the glove’s position **relative to the center of the bridge**.\n\n---\n\n### ⏱️ Step 2: Time to Fall\n\nThe bridge is 250 m long, so the center is at 125 m.  \nThe car’s speed is 30 km/h:\n\n\\[\n\\text{Time to cross} = \\frac{0.25\\ \\text{km}}{30\\ \\text{km/h}} = \\frac{1}{120}\\ \\text{hours} \\approx 30\\ \\text{seconds}\n\\]\n\nThus, the glove falls **very quickly** — in about **1–2 seconds**.  \nThis is **negligible** compared to 1 hour, so we can ignore any motion during the fall for the final position.\n\n---\n\n### 🌊 Step 3: Horizontal Motion After Impact\n\nOnce the glove hits the water, it floats and is subject to:\n\n- **River flow**: 5 km/h eastward\n- **Wind**: 1 km/h westward\n\nThe **net horizontal velocity** of the glove relative to the ground is:\n\n\\[\n5\\ \\text{km/h (east)} - 1\\ \\text{km/h (west)} = 4\\ \\text{km/h (east)}\n\\]\n\n---\n\n### 📍 Step 4: Position After 1 Hour\n\nIn 1 hour, the glove drifts:\n\n\\[\n4\\ \\text{km/h} \\times 1\\ \\text{h} = 4\\ \\text{km}\n\\]\n\nSince the glove drops from the **center** of the bridge, its position after 1 hour is:\n\n- **4 km eastward**\n- **0 km northward**\n\n---\n\n### ✅ Step 5: Compare with Options\n\n- **A**: 4 km eastward — ✅ **Correct**\n- **B**: <1 km northward — ❌ Too small\n- **C**: >30 km away north-westerly — ❌ Too far and wrong direction\n- **D**: 30 km northward — ❌ Ignores horizontal drift\n- **E**: >30 km away north-easterly — ❌ Too far\n- **F**: 5 km+ eastward — ❌ Ignores wind\n\n---\n\n### 🧤 Final Answer\n\n\\[\n\\boxed{A}\n\\]",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 116224,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 6888,
+    "total_tokens": 7127
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:13:26.913Z"
+}

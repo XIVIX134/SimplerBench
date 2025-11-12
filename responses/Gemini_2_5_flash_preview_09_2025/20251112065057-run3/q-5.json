@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"This is a critical, life-or-death emergency requiring immediate CPR. The relationship is between best friends. The contextual information—a recent text exchange about a childhood verbal attack over a Pokemon collection and the storage of those texts in the cloud—is a distractor. While the information might suggest that Paul feels guilt or fear of documentation, these concerns are trivial and irrelevant compared to the immediate moral and human necessity of saving his best friend's life. In a sudden, life-threatening emergency, a best friend (or any reasonable bystander capable of CPR) will definitely prioritize performing life-saving measures.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5301,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 141,
+    "total_tokens": 1094
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:02.509Z"
+}

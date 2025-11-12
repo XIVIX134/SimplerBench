@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\t\"reasoning\": \"The problem asks for the position of a glove 1 hour after it drops from a car into a river. The position is relative to the center of the bridge.\n\n1.  **Identify the drop point:** The car is halfway over the 250m bridge when the glove drops. This means the glove drops at the horizontal location of the center of the bridge. It then falls vertically into the river below. So, its starting position for the 1-hour journey is the center of the bridge.\n\n2.  **Analyze the forces and velocities acting on the glove:**\n    *   **Car's velocity (30 km/h North):** When the glove drops, it has an initial forward velocity of 30 km/h North. However, once it hits the water, the water's resistance (drag) will very quickly slow this northward motion to a negligible speed. Over the course of an hour, this initial momentum will not cause significant northward displacement. The car's speed is a distractor meant to be confused with the glove's final position.\n    *   **River's velocity (5 km/h Eastward):** The glove is waterproof and will float. The primary force moving the glove over the hour is the river current, which will carry it eastward.\n    *   **Wind's velocity (1 km/h Westward):** The wind blows opposite to the river's current. This will exert a force on the part of the glove floating above the water, pushing it westward and slowing its eastward travel.\n\n3.  **Calculate the net velocity and displacement:**\n    *   The glove's movement is primarily in the east-west direction.\n    *   The eastward velocity from the river is +5 km/h.\n    *   The westward velocity from the wind is -1 km/h.\n    *   The net velocity of the glove is 5 km/h (East) - 1 km/h (West) = 4 km/h (East).\n    *   The total displacement after 1 hour is calculated as: Displacement = Net Velocity × Time.\n    *   Displacement = 4 km/h × 1 h = 4 km.\n\n4.  **Determine the final position:**\n    *   The direction of the net velocity is Eastward.\n    *   Therefore, after 1 hour, the glove will be 4 km eastward from its starting point.\n    *   Since it started at the center of the bridge, its final position is 4 km eastward relative to the center of the bridge.\n\n5.  **Compare with the given options:**\n    *   A. 4km eastward - This matches the calculation.\n    *   B. <1 km northward - Incorrect. The primary motion is east-west.\n    *   C. >30km away north-westerly - Incorrect. This confuses the car's position and the glove's direction.\n    *   D. 30 km northward - Incorrect. This is the car's position, not the glove's.\n    *   E. >30 km away north-easterly - Incorrect. This confuses the car's distance with the glove's direction.\n    *   F. 5 km+ eastward - Incorrect. This would be the case if the wind was ignored or if it blew in the same direction as the river. The wind opposes the river, so the distance must be less than 5 km.\n\nThe final answer is 4 km eastward.\",\n\t\"answer\": \"A\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 67423,
+  "usage": {
+    "prompt_tokens": 407,
+    "completion_tokens": 766,
+    "total_tokens": 3623
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:09.321Z"
+}

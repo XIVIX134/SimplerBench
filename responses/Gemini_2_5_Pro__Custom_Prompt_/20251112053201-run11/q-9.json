@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀problem⠀is⠀a⠀trick⠀question⠀that⠀hinges⠀on⠀the⠀interpretation⠀of⠀the⠀word⠀'whole'.⠀Initially,⠀there⠀is⠀a⠀stack⠀of⠀5⠀whole⠀sandwiches⠀in⠀Room⠀A.⠀Agatha⠀uses⠀duct⠀tape⠀on⠀the⠀'uppermost'⠀sandwich.⠀Physically,⠀when⠀she⠀lifts⠀her⠀walking⠀stick,⠀only⠀the⠀top⠀sandwich,⠀which⠀is⠀taped⠀to⠀it,⠀will⠀move⠀with⠀her⠀to⠀Room⠀B.⠀The⠀other⠀four⠀sandwiches,⠀being⠀in⠀a⠀simple⠀stack⠀with⠀no⠀adhesives⠀('no⠀sauces⠀or⠀condiments'),⠀will⠀remain⠀in⠀Room⠀A.⠀The⠀trick⠀is⠀that⠀the⠀sandwich⠀with⠀duct⠀tape⠀stuck⠀to⠀it⠀can⠀no⠀longer⠀be⠀considered⠀a⠀'whole'⠀sandwich⠀in⠀the⠀sense⠀of⠀being⠀a⠀complete,⠀edible⠀food⠀item.⠀It⠀has⠀been⠀ruined.⠀Therefore,⠀at⠀the⠀end,⠀there⠀are⠀4⠀untouched,⠀'whole'⠀sandwiches⠀remaining⠀in⠀Room⠀A,⠀and⠀0⠀'whole'⠀sandwiches⠀in⠀Room⠀B⠀(only⠀one⠀ruined,⠀un-whole⠀sandwich⠀is⠀in⠀Room⠀B).\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 45332,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 354,
+    "total_tokens": 5063
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:32.159Z"
+}

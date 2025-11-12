@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"B\",\n \"explanation\": \"The_question_requires_considering_real-world_physics_and_context._Beth_places_ice_cubes_in_a_'frying_pan'_that_is_'frying_a_crispy_egg'._This_implies_the_pan_is_hot,_well_above_the_melting_point_of_ice._\\n\\nFirst,_let's_determine_the_number_of_ice_cubes_placed_in_the_third_minute.\\nLet_'x'_be_the_number_of_ice_cubes_placed_at_the_start_of_the_third_minute.\\n\\nWe_are_given_the_following_placement_schedule:\\n-Start_of_1st_minute:__4_ice_cubes\\n-Start_of_2nd_minute:__5_ice_cubes\\n-Start_of_3rd_minute:__x_ice_cubes\\n-Start_of_4th_minute:__0_ice_cubes\\n\\nThe_average_number_of_ice_cubes_per_minute_placed_in_the_pan_was_five._The_process_is_described_over_4_minutes_(even_though_none_were_placed_in_the_4th_minute,_it's_part_of_the_timeline)._So,_we_average_over_4_minutes:\\n(4_ice_cubes_+_5_ice_cubes_+_x_ice_cubes_+_0_ice_cubes)_/_4_minutes_=_5_ice_cubes/minute\\n(9_+_x)_/_4_=_5\\n9_+_x_=_20\\nx_=_11_ice_cubes\\n\\nSo,_11_ice_cubes_were_placed_at_the_start_of_the_third_minute.\\n\\nThe_total_number_of_ice_cubes_placed_by_the_end_of_the_third_minute_is_4_+_5_+_11_=_20_ice_cubes.\\n\\nHowever,_the_question_asks,_'how_many_whole_ice_cubes_can_be_found_in_the_pan_at_the_end_of_the_third_minute?'_Since_the_pan_is_hot_enough_to_fry_a_crispy_egg,_any_ice_cubes_placed_in_it_would_melt_rapidly._By_the_end_of_the_third_minute,_all_the_ice_cubes_would_have_melted_into_water._Therefore,_no_whole_ice_cubes_would_remain.\\n\\nThe_answer_is_0_whole_ice_cubes.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 16358,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 664,
+    "total_tokens": 3596
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:06.767Z"
+}

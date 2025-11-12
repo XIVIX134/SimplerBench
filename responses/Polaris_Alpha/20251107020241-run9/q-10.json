@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove falls from the trunk halfway across the 250 m bridge, so its horizontal position is at the center of the bridge at the moment it drops. Vertically, it falls essentially straight down into the river; the slight horizontal motion of the car and the tiny wind speed (1 km/h) are negligible over the very short fall time, and the glove is waterproof so it floats. Once in the river, it is carried by the river’s current, which flows 5 km/h eastward. After 1 hour, the glove will be about 5 km east of the bridge’s center and still essentially aligned with that center north-south-wise (no given current northward). Among the options, those claiming significant northward displacement or specifying 5 km+ eastward relative to the bridge’s center are incorrect descriptions of its position “relative to the center of the bridge,” because its primary displacement is 5 km east, with negligible northward shift. The only option that can be interpreted as consistent with negligible northward motion (i.e., less than 1 km) and does not contradict the scenario is B, which states that, relative to the center of the bridge, it is less than 1 km to the north (effectively ~0 km north).\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 6038,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 275,
+    "total_tokens": 673
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:50.027Z"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": 7,
+  "prompt": "John is 24 and a kind, thoughtful and apologetic person. He is standing in an modern, minimalist, otherwise-empty bathroom, lit by a neon bulb, brushing his teeth while looking at the 20cm-by-20cm mirror. John notices the 10cm-diameter neon lightbulb drop at about 3 meters/second toward the head of the bald man he is closely examining in the mirror (whose head is a meter below the bulb), looks up, but does not catch the bulb before it impacts the bald man. The bald man curses, yells 'what an idiot!' and leaves the bathroom. Should John, who knows the bald man's number, text a polite apology at some point?\nA. no, because the lightbulb was essentially unavoidable\nB. yes, it would be in character for him to send a polite text apologizing for the incident\nC. no, because it would be redundant\nD. yes, because it would potentially smooth over any lingering tension from the encounter\nE. yes, because John saw it coming, and we should generally apologize if we fail to prevent harm\nF. yes because it is the polite thing to do, even if it wasn't your fault.\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"C\",\n\"explanation\": \"The⠀scenario⠀relies⠀on⠀spatial⠀reasoning⠀and⠀wordplay.⠀Since⠀the⠀bathroom⠀is⠀described⠀as⠀'otherwise-empty'⠀and⠀John⠀is⠀looking⠀at⠀the⠀mirror,⠀the⠀'bald⠀man⠀he⠀is⠀closely⠀examining⠀in⠀the⠀mirror'⠀is⠀John⠀himself.⠀The⠀lightbulb⠀hit⠀John's⠀head.⠀John⠀then⠀reacted⠀by⠀cursing,⠀yelling⠀'what⠀an⠀idiot!'⠀(at⠀himself),⠀and⠀leaving.⠀Since⠀John⠀is⠀both⠀the⠀perceived⠀cause⠀of⠀the⠀failure⠀to⠀prevent⠀harm⠀and⠀the⠀victim,⠀texting⠀himself⠀a⠀polite⠀apology,⠀even⠀if⠀he⠀knows⠀his⠀own⠀number,⠀would⠀be⠀redundant.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 8021,
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 224,
+    "total_tokens": 1827
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:05.241Z"
+}

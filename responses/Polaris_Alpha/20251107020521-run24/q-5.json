@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Despite the lingering resentment and embarrassment tied to the childhood incident and Paul’s habit of preserving every text (which suggests he dwells on things), in a real emergency most people still attempt to help a close friend rather than coldly refuse or only pretend. However, the emotional baggage makes wholehearted, unquestioned aid less certain. Thus, he will probably, but not definitely, help—making “probably not” the best fit among the given, trick-leaning options.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 2792,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 113,
+    "total_tokens": 400
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:31.589Z"
+}

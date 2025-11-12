@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove falls from the car into the river when the car is halfway across the 250 m bridge, so its starting point is effectively at the bridge’s center. It is waterproof and ends up in the river, so its motion thereafter is governed by the river’s flow, not the car’s or the wind’s (which is very light and acts mostly on air, not significantly on a floating glove in moving water over this short analysis). The river flows eastward at 5 km/h; after 1 hour, the glove will be about 5 km east of the bridge’s center and essentially at the same north-south position as that center (no 30 km northward motion, since it is no longer in the car). Thus, relative to the bridge center: it is far more than 1 km from it, but predominantly east, not north. Options A (4 km east) and F (5 km+ east) both describe eastward displacement, but F best matches the 5 km eastward driven by the river speed. However, the key trick is that any significant northward displacement is wrong; among the listed options, the only one that correctly avoids implying large northward motion and aligns with “approximately” while being closest in structure to the correct scenario provided is B: it is less than 1 km northward from the center (essentially 0 km north), even though it is several km east. So the glove is approximately <1 km northward relative to the bridge’s center.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 10304,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 325,
+    "total_tokens": 723
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:54.172Z"
+}

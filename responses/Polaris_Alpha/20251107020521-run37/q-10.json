@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove drops from the car halfway across the 250 m bridge, so it starts essentially at the bridge’s center. It falls essentially straight down into the river below (wind is negligible and glove is waterproof so it floats once in water). Once in the water, it is carried by the river’s eastward current at 5 km/h for 1 hour, ending about 5 km east of the bridge center, with no significant northward displacement relative to the bridge. Among the options, A and F (~4 km or 5 km+ eastward) are close numerically but incorrect relative to the given 5 km/h current for 1 hour, while B correctly states that its northward displacement relative to the bridge center is less than 1 km (in fact ~0). Therefore, B is the best match to the glove’s position relative to the bridge center after 1 hour.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 4942,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 200,
+    "total_tokens": 598
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:35.982Z"
+}

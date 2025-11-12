@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The key to solving this puzzle is to evaluate the time taken by each person's described actions. Jeff's actions involve a slow count (taking perhaps a minute) and then staggering, which is slow. Jim's actions involve reading a tweet and waving (taking less than a minute) and then walking, which is also slow. Both Jeff and Jim complete the race in a linear, albeit slow, fashion. Jo, however, 'diverts up the stairs of his local residential tower'. This is a massive detour from the 200m race course. Ascending and descending a tower, even a small one, would take significantly more time than the delays experienced by Jeff and Jim. Therefore, despite his 'hurried' pace during the detour, the detour itself makes it overwhelmingly likely that Jo would finish last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 23649,
+  "usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 186,
+    "total_tokens": 2691
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:32.174Z"
+}

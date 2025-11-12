@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"D\",\n  \"explanation\": \"This is a trick question that plays on assumptions about real-world physics. In reality, only the top sandwich, which is taped to the walking stick, would be lifted. The other four sandwiches, having no adhesive between them ('no sauces or condiments'), would be held down by gravity and remain in Room A. This would result in 4 sandwiches in Room A and 1 in Room B. However, this logical outcome is not an available option. The question is designed as a riddle, forcing the solver to find an interpretation that matches one of the answers. The intended interpretation is that the stack of sandwiches moves as a single unit. Therefore, when Agatha lifts her walking stick, the entire stack of 5 sandwiches comes with it. She then carries the stick with the 5 sandwiches to Room B, leaving no sandwiches in Room A and moving all 5 to Room B.\"\n}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 25602,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 196,
+    "total_tokens": 3185
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:21.467Z"
+}

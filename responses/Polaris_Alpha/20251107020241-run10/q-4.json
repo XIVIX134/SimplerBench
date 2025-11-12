@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Let the paths be Left (L) and Right (R). Assume L is correct. The classic double-question trick works with one truth-teller and one liar; here we instead have a liar (always false) and a ‘mistruth’ speaker (systematically not telling the plain truth). The key is the meta-question in A forces both types, given their roles, to produce the same incorrect description of what the sister would say, which ends up pointing to the wrong path; you then choose the opposite path. Practically, among the options, A is the only structurally valid double-layer question about the other’s response that allows you to deduce the treasure path regardless of which sister you face. The other questions either don’t reference paths (B,E,F), depend on their opinions (D), or don’t robustly cancel their deception. Therefore, A is the correct choice.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4925,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 199,
+    "total_tokens": 537
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:48.765Z"
+}

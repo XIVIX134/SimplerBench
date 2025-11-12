@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Amy always speaks mistruths (answers that are not true, not bound to a specific consistent opposite), and Sam always lies (always gives the false answer). You want a question whose logical structure forces both types, regardless of which sister you ask, to indicate the same (wrongly reported) version of the other’s answer, allowing you to infer the correct path. The classic shortest robust option here is to ask: “What would your sister say if I asked her which path leads to the treasure?” (Option A). Whether you are talking to the liar or the mistruth-teller, the response will indicate the incorrect path, so you then choose the opposite path and find the treasure. The other options either give no information about paths or do not reliably constrain their falsehood behavior to identify the correct path in one question.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4378,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 185,
+    "total_tokens": 523
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:47.912Z"
+}

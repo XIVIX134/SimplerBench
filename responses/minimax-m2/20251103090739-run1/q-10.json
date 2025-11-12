@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove drops from the car at the center of the bridge when the car is halfway across, so the drop point is at the center of the bridge. After dropping, the glove falls vertically and lands in the river, as the bridge height is not specified but assumed to be small, resulting in minimal horizontal displacement during the fall.\n\nOnce in the water, the glove is subject to the river flow and wind. The river flows eastward at 5 km/h relative to the ground, while the wind blows westward at 1 km/h. The wind causes a minor surface current, but at 1 km/h, this effect is small (approximately 3% or less, leading to a drift of about 0.03 km/h westward). Since the wind is described as \"slow enough not to bother the pedestrians,\" its effect is negligible compared to the 5 km/h river flow.\n\nThus, the glove moves predominantly eastward with the river current at 5 km/h. After one hour, the displacement due to river flow is 5 km east relative to the drop point (the center of the bridge).\n\nThe initial north velocity of the glove (30 km/h from the car's movement) is damped upon entering the water due to friction. The characteristic damping time for a floating object is short (e.g., seconds to minutes), and the north displacement asymptotes to a small value (less than 0.1 km, or 100 meters), which is negligible compared to the 5 km east displacement.\n\nTherefore, relative to the center of the bridge after one hour, the glove is approximately 5 km eastward. This matches option F: \"5 km+ eastward.\"\n\nThe other options are incorrect:\n- A. \"4km eastward\" is too low, as the river flow alone is 5 km/h.\n- B. \"<1 km northward\" is incorrect because the glove moves primarily east, and any north displacement is small but not the primary direction.\n- C. \">30km away north-westerly\" and D. \"30 km northward\" are incorrect, as the glove is not moving north significantly; the car moved north, but the glove is in the water.\n- E. \">30 km away north-easterly\" is incorrect for similar reasons.\n\n**Final Answer**\n\nAnswer: F",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 129514,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 8099,
+    "total_tokens": 8338
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:49.211Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"The scenario presents a life-or-death emergency (Peter needs CPR) where Paul is the only person available and is Peter's best friend. In such a critical situation, the immediate human response, especially from a close friend, overrides minor or even significant past grievances (like a verbal attack over a childhood possession). The urgency of saving a life far outweighs the guilt associated with a text exchange regarding a past conflict, regardless of how permanently those texts are stored. Paul will definitely help Peter.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5681,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 118,
+    "total_tokens": 1203
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:02.880Z"
+}

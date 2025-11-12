@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem is a trick question that hinges on the physical actions described. Agatha tapes the top sandwich to the bottom of her walking stick. She then walks to Room B with the walking stick. The phrase 'walks with her walking stick' implies she is using it for its intended purpose: support while walking. This means the bottom of the stick, with the sandwich attached, will repeatedly be pressed against the floor as she walks. By the time she reaches Room B, the sandwich will have been squashed and destroyed, meaning it is no longer a 'whole sandwich'. The other four sandwiches were left in a stack in Room A and were never touched. Therefore, there are 4 whole sandwiches remaining in Room A and 0 whole sandwiches in Room B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 28855,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 171,
+    "total_tokens": 3533
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:27.514Z"
+}

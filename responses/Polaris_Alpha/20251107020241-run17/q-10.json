@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Key trick: the glove falls from the trunk onto the bridge, not directly into the river. We’re told it ‘slips out of a hole and drops out when the car is half-way over the bridge’ and that the glove is water-proof (i.e., floats once in water), but not that it immediately reaches the river. A 250 m long roadbridge over a river sits above the water; a glove dropping out of a moving car will hit the bridge deck (or structure), not pass cleanly through into the water unless there is an explicit gap. Nothing in the problem states an opening through the bridge road surface, only a hole in the car’s trunk. Therefore, in realistic physics, the glove lands on the bridge and stays near where it fell, moving at most a small distance due to the very light 1 km/h wind that ‘does not bother the pedestrians,’ implying minimal displacement. After 1 hour, relative to the bridge center, it remains roughly in place on the bridge, which is well under 1 km from that center. Thus the only consistent option is that it is less than 1 km (effectively ~0) from the center, making B the correct answer.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5841,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 264,
+    "total_tokens": 662
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:48.038Z"
+}

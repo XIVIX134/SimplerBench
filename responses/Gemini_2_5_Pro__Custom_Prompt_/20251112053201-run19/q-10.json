@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"1. **Initial State:** The glove is in a car moving North at 30 km/h. It drops when the car is at the center of the 250m bridge. Therefore, the glove starts its fall directly over the center point of the bridge from the perspective of an observer on the bridge.\\n\\n2. **The Fall:** The glove falls from the bridge into the river. During its brief fall through the air (which would only take a few seconds), it retains the car's northward velocity (30 km/h) and is also pushed by the westward wind (1 km/h). However, this airborne phase is very short. Once the glove hits the water, its significant northward momentum is quickly dissipated by the water's resistance (drag).\\n\\n3. **In the Water:** The waterproof glove floats. For the next hour, its movement is primarily dictated by the horizontal forces acting on it. \\n   - The river current carries it East at 5 km/h.\\n   - The wind blows West at 1 km/h, pushing against the glove and the surface of the water, creating a westward drag.\\n\\n4. **Calculating Net Velocity:** In simplified physics problems of this nature, we assume the given velocities are directly additive. The glove's net horizontal velocity is the vector sum of the river's velocity and the wind's velocity.\\n   - Velocity = (5 km/h East) + (1 km/h West)\\n   - Since they are in opposite directions, we subtract their magnitudes: 5 km/h - 1 km/h = 4 km/h.\\n   - The resulting direction is East, as the river's current is stronger than the wind.\\n\\n5. **Calculating Final Position:** The question asks for the glove's position 1 hour after it drops. The time spent falling is negligible compared to the 1-hour duration.\\n   - Distance = Net Velocity × Time\\n   - Distance = 4 km/h × 1 hour = 4 km.\\n   - The final position of the glove, relative to the center of the bridge where it dropped, is approximately 4 km eastward.\\n\\n6. **Evaluating Other Factors:**\\n   - The car's speed and continued northward travel (30 km/h North) is a distractor. The glove does not continue to travel north after hitting the water.\\n   - The bridge's length (250m) is only relevant to establish the starting point at its center.\\n   - The pedestrians are distractors.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 36740,
+  "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 565,
+    "total_tokens": 4869
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:36:34.981Z"
+}

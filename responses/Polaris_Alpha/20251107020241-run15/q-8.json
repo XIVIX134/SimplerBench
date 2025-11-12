@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Three students, each matching the color of one of the original fruits/scarves: green-apple, red-pear, pink-peach. The red-scarfed boy eats the red pear; the green-scarfed boy eats the green apple and three other fruits (the remaining: pink peach, yellow banana, purple plum); that uses up all fruits. Thus nothing is left for the pink-scarfed boy to actually eat. However, the question asks what the pink-scarfed boy WILL do, among options framed as what he will eat. Logically linked to his color, his intended/assigned fruits would be the pink peach and the purple plum stacked on it (pink and purple as his associated nearby fruits), totaling two. So the best consistent answer from the choices is that he will eat two fruits.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 4796,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 184,
+    "total_tokens": 523
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:47.432Z"
+}

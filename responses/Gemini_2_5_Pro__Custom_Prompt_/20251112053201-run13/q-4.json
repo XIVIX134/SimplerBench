@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"C\",\n\"explanation\": \"The⠀puzzle's⠀wording,⠀'Amy⠀who⠀always⠀speaks⠀mistruths⠀and⠀Sam⠀who⠀always⠀lies',⠀is⠀a⠀form⠀of⠀wordplay.⠀In⠀the⠀context⠀of⠀logic⠀puzzles,⠀both⠀'speaking⠀mistruths'⠀and⠀'lying'⠀functionally⠀mean⠀the⠀same⠀thing:⠀saying⠀the⠀opposite⠀of⠀the⠀truth.⠀Therefore,⠀both⠀sisters⠀are⠀liars.⠀Since⠀you⠀know⠀that⠀whichever⠀sister⠀you⠀ask⠀will⠀be⠀a⠀liar,⠀the⠀logic⠀is⠀simplified.⠀You⠀can⠀ask⠀the⠀direct⠀question,⠀'What⠀path⠀leads⠀to⠀the⠀treasure?'.⠀The⠀sister,⠀being⠀a⠀liar,⠀will⠀be⠀forced⠀to⠀point⠀to⠀the⠀wrong⠀path.⠀You⠀can⠀then⠀confidently⠀take⠀the⠀other⠀path⠀to⠀find⠀the⠀treasure.⠀Question⠀A,⠀'What⠀would⠀your⠀sister⠀say⠀if⠀I⠀asked⠀her⠀which⠀path⠀leads⠀to⠀the⠀treasure?',⠀also⠀works.⠀(A⠀liar⠀knows⠀her⠀liar⠀sister⠀would⠀point⠀to⠀the⠀wrong⠀path,⠀so⠀she⠀must⠀lie⠀and⠀point⠀to⠀the⠀correct⠀path).⠀However,⠀the⠀problem⠀states⠀that⠀if⠀two⠀or⠀more⠀questions⠀work,⠀the⠀correct⠀answer⠀is⠀the⠀shorter⠀one.⠀Question⠀C⠀is⠀significantly⠀shorter⠀than⠀Question⠀A,⠀making⠀it⠀the⠀correct⠀choice.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 58023,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 417,
+    "total_tokens": 6193
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:55.627Z"
+}

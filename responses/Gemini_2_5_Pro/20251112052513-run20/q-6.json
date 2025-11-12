@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The scenario presents several pieces of news, but the announcement of a 'fast-approaching global nuclear war' is an existential threat that fundamentally outweighs any personal drama. John has been completely disconnected from the world on a boat. For him, this isn't just another headline; it's a sudden, terrifying revelation that the world he is returning to is on the brink of annihilation. While news about an ex-partner's new life can be upsetting, it pales in comparison to the complete and utter devastation of a nuclear apocalypse. Jen's surprise at his level of shock ('far more shocked than Jen could have imagined') is best explained by her own potential desensitization or self-absorption, where she casually includes world-ending news in a list of personal updates. She might have expected him to be jealous or sad about her new partner, but she underestimated the sheer horror he would feel upon learning about the impending end of the world, a far more rational and profound reason for devastation.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 34532,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 221,
+    "total_tokens": 4116
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:55.422Z"
+}

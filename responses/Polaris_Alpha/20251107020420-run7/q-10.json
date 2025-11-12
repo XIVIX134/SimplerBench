@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"At the halfway point of the bridge, the glove drops and lands in the river below. Once in the water, it moves with the river’s flow at 5 km/h eastward; the weak 1 km/h westward wind does not overcome or cancel out the river’s current for a floating object like a waterproof glove. In 1 hour, the glove drifts about 5 km east of the drop point. However, the answer choices are measured relative to the center of the bridge, and only option B concerns northward displacement; since the glove has no mechanism to move north or south once it’s in the river, its northward displacement relative to the bridge center after 1 hour is effectively zero, which fits choice B: it is less than 1 km northward (indeed, 0 km). The other options describing large northward or directional distances are inconsistent with the glove’s actual motion.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 6600,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 204,
+    "total_tokens": 602
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:27.433Z"
+}

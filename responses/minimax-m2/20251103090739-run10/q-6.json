@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "John is likely most devastated by F. the escapades.\n\n### Reasoning:\n- Jen relays multiple pieces of news upon John's return from being on a boat with no internet access for weeks, including her drastic Keto diet, a new bouncy dog, a fast-approaching global nuclear war, and her steamy escapades with Jack.\n- Since Jen and John are ex-partners, John's emotional response to the news of Jen's affair with Jack is likely the most personal and devastating betrayal, as it directly relates to their shared past and any unresolved feelings John might have. The affair symbolizes Jen moving on without him, which could be deeply hurtful.\n- While the prospect of global nuclear war (option A) might cause widespread shock and fear, Jen presents it as a certainty, making it more of an existential threat than a personal betrayal. Similarly, the other options (B, C, D, E) are less likely to cause such intense emotional devastation:\n  - B. The lack of internet: John already knows about his lack of internet access while on the boat, so it's not news and cannot devastate him.\n  - C. The dog without prior agreement: This might be surprising, but it lacks the emotional weight of the affair, and since they are ex-partners, prior agreements about pets may not carry the same significance.\n  - D. Sea sickness: There is no indication that John experienced sea sickness, making this irrelevant.\n  - E. The drastic diet: While a significant lifestyle change, it is not presented as something that directly impacts John personally or devastates him emotionally.\n\nJohn is \"far more shocked than Jen could have imagined,\" indicating that Jen might not have fully anticipated the intensity of John's reaction to her infidelity. This suggests that the escapades are the most personal and emotionally devastating element of Jen's news for John, as it involves betrayal and the realization of Jen's new relationship, which he had no knowledge of during his absence.",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 65900,
+  "usage": {
+    "prompt_tokens": 190,
+    "completion_tokens": 3544,
+    "total_tokens": 3734
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:45.601Z"
+}

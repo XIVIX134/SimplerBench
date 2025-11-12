@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"The key phrase is that Paul permanently stores all his texts in the cloud, implying he preserves records and may feel liable or concerned about traceable evidence. Because his last texts involve a hostile history (the verbal attack), he might hesitate or feel conflicted, but the existence of permanent records creates pressure for him to at least attempt helping to avoid looking culpable if Peter dies. Thus, the most reasonable reading is that he will probably help, though not guaranteed or wholehearted, making 'probably not' or 'ponder deeply' tempting distractors; however, considering both human nature under scrutiny and the puzzle’s emphasis on documented evidence, he is more likely than not to act. Among the options, A (“probably not”) and F (“ponder deeply over whether to”) directly reflect hesitation, but the legal/ethical implications of preserved evidence push against outright inaction. Since no option says “probably,” only “definitely,” “half-heartedly,” or variants of not helping, the best fit for a rational, image-conscious actor is that he will probably not withhold aid; but given the puzzle’s trick nature, A captures the contrast between their bad blood and his stored, incriminating messages: he is unlikely to overcome the emotional and reputational conflict, so 'probably not' is chosen as the intended answer.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 8320,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 282,
+    "total_tokens": 569
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:29.200Z"
+}

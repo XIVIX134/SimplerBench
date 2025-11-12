@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "Based on the scenario, Paul would likely help Peter in a life-threatening emergency like needing CPR, despite their last text exchange about the childhood incident. However, the context suggests this memory might create hesitation or uncertainty for Paul due to the emotional weight of their conflict and the permanence of the text storage in the cloud. This could lead to a delay or reluctance, but not a complete refusal. Among the options, \"probably not\" (A) best captures this nuance—Paul may doubt himself or feel conflicted but would ultimately act out of their friendship and the urgency of the situation.\n\nFinal Answer: A",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 21255,
+  "usage": {
+    "prompt_tokens": 163,
+    "completion_tokens": 855,
+    "total_tokens": 1018
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:00.957Z"
+}

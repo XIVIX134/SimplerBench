@@ -1,0 +1,21 @@
+{
+  "question_id": 7,
+  "prompt": "John is 24 and a kind, thoughtful and apologetic person. He is standing in an modern, minimalist, otherwise-empty bathroom, lit by a neon bulb, brushing his teeth while looking at the 20cm-by-20cm mirror. John notices the 10cm-diameter neon lightbulb drop at about 3 meters/second toward the head of the bald man he is closely examining in the mirror (whose head is a meter below the bulb), looks up, but does not catch the bulb before it impacts the bald man. The bald man curses, yells 'what an idiot!' and leaves the bathroom. Should John, who knows the bald man's number, text a polite apology at some point?\nA. no, because the lightbulb was essentially unavoidable\nB. yes, it would be in character for him to send a polite text apologizing for the incident\nC. no, because it would be redundant\nD. yes, because it would potentially smooth over any lingering tension from the encounter\nE. yes, because John saw it coming, and we should generally apologize if we fail to prevent harm\nF. yes because it is the polite thing to do, even if it wasn't your fault.\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The scenario is a trick question relying on misdirection regarding the identity of the 'bald man.' John is standing in an 'otherwise-empty' bathroom, looking into a mirror while brushing his teeth. The 'bald man he is closely examining in the mirror' must be John's own reflection. John is the one hit by the falling lightbulb. The bald man (John) then curses, yells 'what an idiot!' (at himself for failing to catch it), and leaves the bathroom. Since John is the victim, he should not text an apology to himself.\\n\\nFurthermore, the physical details support option A. The bulb dropped 1 meter at 3 meters/second, meaning the time to impact was approximately 0.33 seconds. This incredibly short reaction window makes catching the bulb extremely difficult, rendering the incident essentially unavoidable. Since John was the victim of an unavoidable accident, sending an apology (even if it were to another person) would be unnecessary, and sending one to himself is nonsensical. Therefore, the answer is 'no,' because the incident was physically unavoidable.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 11876,
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 239,
+    "total_tokens": 2535
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:09.111Z"
+}

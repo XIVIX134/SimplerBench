@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The core of the question lies in identifying the most devastating piece of news from a list of items with vastly different scales of impact. John has been completely isolated from the world for weeks. The news items are: a diet, a new dog, a new boyfriend for his ex-partner, and an impending global nuclear war. While news of an ex-partner moving on can be emotionally painful, it pales in comparison to the existential threat of global annihilation. A person returning from total isolation would be monumentally shocked and devastated by the news that the world is ending. The other personal life updates, while new to him, are trivial by comparison. His shock being 'far more than Jen could have imagined' is also best explained by this; she may have become somewhat desensitized to the escalating global crisis, but for John, the news is a sudden, world-shattering bombshell.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 28293,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 198,
+    "total_tokens": 2981
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:41.357Z"
+}

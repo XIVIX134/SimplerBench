@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"Let's analyze the time each person likely took.⠀Jeff's⠀delay consists⠀of⠀slowly⠀counting⠀20⠀numbers⠀(which⠀might⠀take⠀a⠀minute⠀or⠀so)⠀and⠀then⠀'staggering'⠀200m,⠀which⠀is⠀slow.⠀Jim,⠀at⠀80,⠀reads⠀a⠀long⠀tweet,⠀waves,⠀and⠀then⠀'walks'⠀the⠀200m,⠀which⠀would⠀also⠀be⠀quite⠀slow,⠀likely⠀taking⠀several⠀minutes.⠀However,⠀Jo⠀'hurriedly⠀diverts⠀up⠀the⠀stairs⠀of⠀his⠀local⠀residential⠀tower'.⠀Climbing⠀the⠀stairs⠀of⠀a⠀multi-story⠀building,⠀even⠀a⠀small⠀one,⠀and⠀then⠀coming⠀back⠀down⠀is⠀a⠀significant⠀physical⠀detour⠀that⠀would⠀take⠀a⠀considerable⠀amount⠀of⠀time⠀and⠀energy,⠀far⠀more⠀than⠀the⠀delays⠀experienced⠀by⠀Jeff⠀or⠀Jim.⠀After⠀this⠀major⠀diversion,⠀he⠀still⠀has⠀to⠀complete⠀the⠀200m.⠀Therefore,⠀Jo's⠀total⠀time⠀would⠀most⠀likely⠀be⠀the⠀longest.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 20188,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 320,
+    "total_tokens": 2286
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:22.083Z"
+}

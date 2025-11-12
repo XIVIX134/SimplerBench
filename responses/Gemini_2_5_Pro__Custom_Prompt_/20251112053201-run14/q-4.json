@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"reasoning\": \"The user wants me to solve a logic puzzle. The puzzle involves two sisters, Amy and Sam. The problem states Amy 'always speaks mistruths' and Sam 'always lies'. In common language and the context of logic puzzles, a 'mistruth' is a lie. Therefore, both sisters are liars. The goal is to ask one question to one sister to determine the path to the treasure. The problem also specifies that if multiple questions work, the shorter one is the correct answer. I will analyze the options provided. Let's assume the Left Path leads to treasure and the Right Path does not.⠀\\n\\n1.  **Analyze the characters:** Both Amy and Sam are liars. Any direct answer they give to a factual question will be false.⠀\\n\\n2.  **Evaluate option A:** 'What would your sister say if I asked her which path leads to the treasure?' This is a classic logic puzzle question. Let's trace the logic with two liars.⠀\\n    *   You ask Sister 1 (a liar) this question.⠀\\n    *   Sister 1 considers what her sister, Sister 2 (also a liar), would say.⠀\\n    *   If asked 'Which path leads to the treasure?', Sister 2 would lie and point to the Right Path (the wrong path).⠀\\n    *   So, the truthful answer to 'What would your sister say?' is 'She would point to the Right Path'.⠀\\n    *   However, Sister 1 must lie. So, she will say the opposite of the truth. She will say, 'She would point to the Left Path'.⠀\\n    *   The Left Path is the correct path to the treasure.⠀\\n    *   Therefore, this question works. It directs you to the correct path.⠀\\n\\n3.  **Evaluate option C:** 'What path leads to the treasure?'⠀\\n    *   You ask this question to either sister (a liar).⠀\\n    *   She knows the correct path is the Left Path.⠀\\n    *   Because she must lie, she will point to the Right Path (the wrong path).⠀\\n    *   Knowing she is a liar, you would know the treasure is on the *other* path, the Left Path.⠀\\n    *   Therefore, this question also works. It allows you to deduce the correct path.⠀\\n\\n4.  **Compare working options A and C:** Both questions successfully allow you to find the treasure. The problem states: 'if two or more questions work, the correct answer will be the shorter one'.⠀\\n    *   Question A: 'What would your sister say if I asked her which path leads to the treasure?'⠀\\n    *   Question C: 'What path leads to the treasure?'⠀\\n    *   Question C is significantly shorter than Question A.⠀\\n\\n5.  **Evaluate other options:**⠀\\n    *   B ('What is your sister’s name?'), E ('What is in the treasure?'), and F ('What is your sister’s number?') do not provide information about the correct path.⠀\\n    *   D ('What path do you think I will take, if you were to guess?') creates a logical paradox and is not a reliable way to gain information.⠀\\n\\n6.  **Conclusion:** Both A and C are logically sound questions that solve the puzzle. According to the length constraint provided in the prompt, C is the better answer. Therefore, C is the correct choice.\",\n  \"answer\": {\n    \"Final Answer\": \"C\"\n  }\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 98572,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 791,
+    "total_tokens": 4069
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:36:07.543Z"
+}

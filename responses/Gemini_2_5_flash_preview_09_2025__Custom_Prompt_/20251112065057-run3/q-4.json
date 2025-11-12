@@ -1,0 +1,21 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem states that Amy always speaks mistruths and Sam always lies. In the context of logic puzzles, and given the requirement that they 'always' exhibit this behavior, both sisters are functionally reliable negators (liars). If the truth is X, they will both state $\\\\neg X$. Therefore, we have a Liar/Liar scenario.\\n\\nWe need a question that forces a double negation, resulting in the truth.\\n\\nLet P be the path to the treasure.\\n\\nConsider Question A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n\\nScenario 1: You ask Sister X (Amy or Sam).\\n1. Sister X considers what Sister Y would say if asked about P. Since Sister Y is a Liar, Y would point to $\\\\neg P$ (the wrong path).\\n2. Sister X must now lie about what Y said. Sister X negates Y's answer: $\\\\neg (\\\\neg P) = P$.\\n\\nScenario 2: You ask Sister Y (Sam or Amy).\\n1. Sister Y considers what Sister X would say if asked about P. Since Sister X is a Liar, X would point to $\\\\neg P$.\\n2. Sister Y must now lie about what X said. Sister Y negates X's answer: $\\\\neg (\\\\neg P) = P$.\\n\\nIn both cases, asking Question A results in the chosen sister pointing directly to the true path (P). Options B, C, D, E, and F either provide irrelevant information or reliably point to the wrong path (C), making A the only effective solution.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 12786,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 372,
+    "total_tokens": 2789
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:10.020Z"
+}

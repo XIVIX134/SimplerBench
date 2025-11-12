@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Despite the past verbal attack and lingering embarrassment about Peter’s expensive Pokémon collection, Paul is Peter’s best friend and the only person present in a critical, life-threatening situation. In real-world terms, most people—especially a best friend—would perform CPR regardless of old text messages or cloud storage, making it most reasonable that he will definitely help Peter.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 4482,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 89,
+    "total_tokens": 376
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:25.209Z"
+}

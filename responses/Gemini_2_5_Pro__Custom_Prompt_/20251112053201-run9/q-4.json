@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"C\",\n \"explanation\": \"The puzzle states there are two sisters, Amy who speaks mistruths and Sam who lies. In the context of this type of logic puzzle, 'speaking mistruths' and 'lying' are functionally identical; both sisters will always say the opposite of the truth. The goal is to find the treasure with one question, and if multiple questions work, the shorter one is correct. Let's analyze the options.⠀Let's assume Path 1 leads to treasure and Path 2 does not.⠀A. 'What would your sister say if I asked her which path leads to the treasure?' If you ask this to either sister (Liar 1), you're asking her to report what the other sister (Liar 2) would say. Liar 2, if asked, would lie and point to Path 2. Liar 1 knows this, but she must also lie about what Liar 2 would say. The opposite of 'She would point to Path 2' is 'She would point to Path 1'. So, she will point directly to the treasure. This question works.⠀C. 'What path leads to the treasure?' If you ask this to either sister, she will lie. The truth is 'Path 1'. Therefore, she will say 'Path 2'. Knowing she is a liar, you simply take the opposite path, which is Path 1 (the treasure). This question also works.⠀The puzzle specifies that if two questions work, the shorter one is the correct answer. Question C ('What path leads to the treasure?') is significantly shorter than Question A. Therefore, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 26556,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 357,
+    "total_tokens": 3055
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:34.543Z"
+}

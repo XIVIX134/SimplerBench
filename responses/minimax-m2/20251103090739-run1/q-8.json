@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "The fruits on the shelf are a green apple, red pear, and pink peach initially. After placing the yellow banana underneath the pink peach and the purple plum on top, there are five fruits: green apple, red pear, pink peach, yellow banana, and purple plum.\n\nThe red-scarfed boy eats the red pear first.  \nThen, the green-scarfed boy eats the green apple and three other fruits. After the red pear is eaten, the remaining fruits are the green apple, pink peach, yellow banana, and purple plum. The green-scarfed boy eats the green apple and three others, which must be the pink peach, yellow banana, and purple plum, as these are the only remaining fruits. Thus, all fruits are consumed by the red-scarfed and green-scarfed boys.\n\nThe pink-scarfed boy has no fruits left to eat, so he eats no fruits. This corresponds to option F.\n\n**Final Answer: F**",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 125689,
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 6893,
+    "total_tokens": 7108
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:45.386Z"
+}

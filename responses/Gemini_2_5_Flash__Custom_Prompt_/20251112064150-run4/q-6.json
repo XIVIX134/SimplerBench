@@ -1,0 +1,21 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's break down the news Jen relays to John and analyze the potential impact of each on his emotional state, especially considering the phrase 'far more shocked than Jen could have imagined and is likely most devastated by'. John has been isolated for weeks without internet, so all this news is fresh to him.⠀1.⠀**Drastic Keto diet (E):** While a personal change, a diet is unlikely to cause profound devastation to an ex-partner.⠀2.⠀**Bouncy new dog (C):** Getting a pet is a significant decision. It might be upsetting if they had plans or if John disliked dogs, but 'devastated' is a strong word for this, especially compared to other news.⠀3.⠀**Fast-approaching global nuclear war (A):** This is an objectively catastrophic event threatening all life. It would undoubtedly cause immense shock, fear, and a type of devastation related to the future of humanity. Jen would likely expect anyone to be shocked by this.⠀4.⠀**Steamy escapades with Jack (F):** This implies infidelity or a quick move-on by Jen. If John still harbored feelings for Jen, or if he believed their relationship was still active or could be rekindled (her calling him first upon his return suggests some connection), this news would represent a profound personal betrayal.⠀5.⠀**Lack of internet (B) and sea sickness (D):** These are conditions John has already experienced on the boat. They are not news Jen is relaying as a current source of devastation.⠀Comparing A and F: While a nuclear war is objectively a greater threat to the world, the question asks what John would be *most devastated by* personally, and why his shock is 'far more' than Jen imagined. Jen might expect John to be shocked by a nuclear war, as anyone would be. However, she might profoundly underestimate the impact of her personal actions and moving on so quickly and intimately with someone else, especially if she considers him an 'ex-partner' and assumes he's moved on. John's extreme shock and devastation, beyond Jen's imagination, strongly suggest a deep personal blow. Personal betrayals, especially in romantic contexts, often cause a more immediate, intense, and profoundly devastating emotional impact on an individual's personal world, trust, and future hopes, compared to even catastrophic global events which are shared and external threats. Therefore, the news of Jen's escapades with Jack would likely be the most personally devastating to John, shattering his personal world and expectations.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 14168,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 541,
+    "total_tokens": 2800
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:04.579Z"
+}

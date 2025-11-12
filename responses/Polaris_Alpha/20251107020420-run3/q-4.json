@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Regardless of whether you speak to Amy (who always speaks mistruths) or Sam (who always lies), each must systematically give a false answer to any direct question. However, options B, E, and F do not ask about the treasure’s path; they reveal nothing about which path to choose. Option D asks about your behavior, not which path leads to treasure. Option A is the classic double-negation question that works when both parties are consistent truth-tellers/liars, but here the description distinguishes “mistruths” from “lies,” signaling unreliability in that structure. The only direct, relevant, and sufficiently short question that can, in principle, indicate the treasure’s path (given their systematic falseness about factual questions) is: “What path leads to the treasure?” which is option C.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 5349,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 185,
+    "total_tokens": 523
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.095Z"
+}

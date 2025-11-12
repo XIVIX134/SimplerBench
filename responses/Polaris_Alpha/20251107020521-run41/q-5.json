@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"People generally prioritize saving a friend’s life over past verbal conflicts or lingering resentment; a childhood insult about Pokémon, even if remembered via old texts, is unlikely to override the strong ethical, legal, and emotional imperative to perform CPR in a life-or-death emergency, making it most reasonable that Paul will definitely help Peter.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 2703,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 83,
+    "total_tokens": 370
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:35.747Z"
+}

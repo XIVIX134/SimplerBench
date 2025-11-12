@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's break down the glove's movement after it drops from the car at the center of the bridge.\n\n1.  **Initial Velocity:** When the glove drops, it has the car's horizontal velocity, which is 30 km/h northward. It has zero initial east-west velocity.\n\n2.  **Falling Phase:** The glove falls from the bridge into the river. This fall will take only a few seconds. During this brief period:\n    *   It continues to move north due to its initial velocity.\n    *   It is pushed westward by the 1 km/h wind.\n    *   The distances covered during this short fall (a few meters north, less than a meter west) are negligible compared to the distances covered over the next hour.\n\n3.  **River Phase:** Once the waterproof glove hits the water, it stops moving north (as it's no longer propelled by the car's momentum) and is instead carried by the river's current.\n    *   The river flows eastward at 5 km/h.\n    *   This is the dominant force acting on the glove for the entire hour (minus the few seconds of falling).\n\n4.  **Position after 1 hour:**\n    *   **North-South Position:** The glove's northward movement effectively ceases when it hits the water. Its final position will be only a few meters north of the bridge's center, which is significantly less than 1 km.\n    *   **East-West Position:** The glove is carried eastward by the river. In one hour, it will travel a distance of: Speed × Time = 5 km/h × 1 h = 5 km.\n\n5.  **Conclusion:** The glove's final position relative to the center of the bridge is approximately 5 km to the east, with a negligible northward displacement.\n\n6.  **Evaluating the Options:**\n    *   A. 4km eastward: Incorrect speed.\n    *   B. <1 km northward: This is true for the northward component, but it ignores the much larger eastward displacement, making it an incomplete and misleading description of the final position.\n    *   C, D, E: These options are distractors based on the car's position, which would be 30 km north of the drop point after one hour. The question asks for the glove's position.\n    *   F. 5 km+ eastward: This is the most accurate description. The glove travels almost exactly 5 km in the eastward direction. The '+' can be interpreted as 'approximately' or acknowledging the minor northward component, but the key information (5 km, eastward) is correct.\"\n    correct.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 32711,
+  "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 587,
+    "total_tokens": 4039
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:34.604Z"
+}

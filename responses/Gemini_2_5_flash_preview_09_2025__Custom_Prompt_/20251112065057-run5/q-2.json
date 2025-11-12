@@ -1,0 +1,21 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The\\u2800scenario\\u2800describes\\u2800a\\u2800juggler\\u2800throwing\\u2800two\\u2800solid\\u2800balls\\u2800(blue\\u2800and\\u2800purple)\\u2800and\\u2800then\\u2800climbing\\u2800a\\u2800tall\\u2800ladder.\\u2800Climbing\\u2800a\\u2800tall\\u2800ladder\\u2800carefully\\u2800is\\u2800a\\u2800process\\u2800that\\u2800takes\\u2800a\\u2800significant\\u2800amount\\u2800of\\u2800time\\u2800(likely\\u2800many\\u2800seconds).\\u2800Since\\u2800the\\u2800balls\\u2800were\\u2800thrown\\u2800only\\u28001\\u2800meter\\u2800and\\u28002\\u2800meters\\u2800high,\\u2800their\\u2800total\\u2800flight\\u2800times\\u2800are\\u2800short\\u2800(less\\u2800than\\u28001.3\\u2800seconds\\u2800for\\u2800the\\u2800highest\\u2800ball).\\u2800Assuming\\u2800real-world\\u2800physics,\\u2800both\\u2800balls\\u2800would\\u2800have\\u2800fallen\\u2800back\\u2800to\\u2800the\\u2800ground\\u2800long\\u2800before\\u2800the\\u2800juggler\\u2800reached\\u2800the\\u2800top\\u2800of\\u2800the\\u2800ladder.\\u2800If\\u2800both\\u2800balls\\u2800are\\u2800resting\\u2800on\\u2800the\\u2800ground,\\u2800they\\u2800are\\u2800at\\u2800the\\u2800same\\u2800height\\u2800relative\\u2800to\\u2800each\\u2800other.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 10567,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 741,
+    "total_tokens": 2340
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:07.797Z"
+}

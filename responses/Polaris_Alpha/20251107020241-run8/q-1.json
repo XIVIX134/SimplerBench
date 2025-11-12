@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Average of 5 cubes per minute over 4 minutes means a total of 20 cubes were placed. Beth put 4 in the first minute and 5 in the second, none in the fourth, so she must have put 11 in the third (4 + 5 + 11 + 0 = 20). However, these are ice cubes in a hot frying pan used to fry a crispy egg; the cubes would melt quickly. By the end of the third minute, no whole ice cubes would remain, so the number of whole ice cubes in the pan is 0.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5132,
+  "usage": {
+    "prompt_tokens": 311,
+    "completion_tokens": 138,
+    "total_tokens": 449
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:47.080Z"
+}

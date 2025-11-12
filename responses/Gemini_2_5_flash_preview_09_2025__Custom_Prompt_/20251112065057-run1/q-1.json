@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\"final_answer\": \"B\",\n\"explanation\": \"First, we calculate the number of ice cubes placed during the third minute (M3). The average number of cubes placed over four minutes (M1, M2, M3, M4) was five.\\nTotal_Cubes = Average * Number_of_Minutes = 5 * 4 = 20.\\nCubes_M1 = 4\\nCubes_M2 = 5\\nCubes_M4 = 0\\nCubes_M3 = Total_Cubes - (Cubes_M1 + Cubes_M2 + Cubes_M4)\\nCubes_M3 = 20 - (4 + 5 + 0) = 11.\\n\\nThus, 11 ice cubes were placed at the start of the third minute, and 20 total cubes were placed by the end of the third minute (4 + 5 + 11).\\n\\nThe crucial element is the physical context: the ice cubes are placed in a 'frying pan' that is 'frying a crispy egg'. A pan hot enough to fry an egg is well above the melting point of ice. Therefore, any ice cube placed in the pan will rapidly melt. The question asks for the number of *whole* ice cubes remaining at the end of the third minute. Since all placed ice cubes would have melted, the count of whole ice cubes is zero.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 7053,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 313,
+    "total_tokens": 1444
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:04.290Z"
+}

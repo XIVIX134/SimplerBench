@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"C\",\n\"explanation\": \"The⠀problem⠀states⠀that⠀both⠀sisters⠀are⠀liars⠀(Amy⠀speaks⠀'mistruths'⠀and⠀Sam⠀'lies',⠀which⠀are functionally⠀the⠀same⠀in⠀this⠀context).⠀Therefore,⠀if⠀you⠀ask⠀either⠀sister,⠀'What⠀path⠀leads⠀to⠀the⠀treasure?',⠀she⠀is⠀compelled⠀to⠀lie.⠀She⠀will⠀point⠀to⠀the⠀path⠀that⠀does⠀*not*⠀lead⠀to⠀the⠀treasure.⠀Knowing⠀this,⠀you⠀can⠀simply⠀take⠀the⠀other⠀path.⠀This⠀question⠀successfully⠀allows⠀you⠀to⠀determine⠀the⠀correct⠀path.⠀Question⠀A⠀also⠀works⠀(a⠀liar⠀lying⠀about⠀what⠀another⠀liar⠀would⠀say⠀results⠀in⠀the⠀truth),⠀but⠀the⠀problem⠀specifies⠀that⠀if⠀multiple⠀questions⠀work,⠀the⠀shorter⠀one⠀is⠀the⠀correct⠀answer.⠀Question⠀C⠀is⠀significantly⠀shorter⠀than⠀Question⠀A.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 23206,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 273,
+    "total_tokens": 2806
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:19.003Z"
+}

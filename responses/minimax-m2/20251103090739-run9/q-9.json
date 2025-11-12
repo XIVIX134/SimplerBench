@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Agatha starts with a stack of 5 whole ham sandwiches in Room A. She uses duct tape to stick the top sandwich to the bottom of her walking stick. This action removes the top sandwich from the stack and attaches it to the walking stick. The remaining 4 sandwiches are still in Room A and are considered whole.\n\nAfter attaching the sandwich, Agatha walks to Room B with her walking stick. Since the sandwich is attached to the walking stick with duct tape, it is no longer an independent whole sandwich but part of a combined object (the walking stick with the attached sandwich). Therefore, when she arrives in Room B, there are no whole sandwiches in Room B, as the attached sandwich is not counted as a separate whole sandwich.\n\nThe 4 sandwiches in Room A remain whole and are unaffected by the duct taping or movement.\n\nThus:\n- Room A has 4 whole sandwiches.\n- Room B has 0 whole sandwiches.\n\nThis corresponds to option A.\n\n**Final Answer: A. 4 whole sandwiches in room A, 0 whole sandwiches in Room B**",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 66182,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 4026,
+    "total_tokens": 4225
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:45.883Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "Looking at this scenario, I need to consider what would motivate Paul's decision in a life-threatening emergency.\n\nKey factors:\n- Peter needs CPR, which is a life-saving emergency\n- Paul is the only person available to help\n- There's historical tension from childhood over a Pokemon collection incident\n- Paul stores texts permanently in the cloud (this seems like a distractor)\n\nIn emergency medical situations, especially life-threatening ones like cardiac arrest requiring CPR, people typically override personal conflicts to save a life. The urgency and gravity of potentially saving someone's life usually takes precedence over past grievances.\n\nEven if Paul harbors resentment about their childhood interaction, the immediate need to perform CPR would likely motivate him to act decisively. The permanence of his text storage doesn't logically affect his decision-making in an emergency.\n\nGiven that this is a critical situation where someone's life hangs in the balance, and Paul is the sole potential helper, he would most likely help \"definitely\" rather than hesitantly or not at all.\n\nFinal Answer: B",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 11281,
+  "usage": {
+    "prompt_tokens": 163,
+    "completion_tokens": 498,
+    "total_tokens": 661
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:11:44.221Z"
+}

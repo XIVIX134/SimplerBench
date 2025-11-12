@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\t\"final_answer\": \"A\",\n\t\"explanation\": \"This is a variation of a classic logic puzzle. The key is the potential distinction between 'mistruths' and 'lies'.\\n\\n1.  **Assumption 1: 'Mistruth' and 'Lie' mean the same thing.**\\n    If both sisters always give the logical opposite of the truth, then you know that whichever sister you ask is a liar.\\n    *   If you ask Question C ('What path leads to the treasure?'), the liar will point to the wrong path. Knowing this, you can take the opposite path to find the treasure. So, Question C works.\\n    *   If you ask Question A ('What would your sister say...?'), you are asking one liar about what another liar would say. The first lie (from the sister being asked about) would point to the wrong path. The second lie (from the sister you are speaking to, who is lying about what her sister would say) cancels out the first lie, pointing you to the correct path. So, Question A also works.\\n    *   The puzzle states that if two questions work, the shorter one is correct. Question C is shorter than Question A. Under this assumption, C would be the answer.\\n\\n2.  **Assumption 2: 'Mistruth' and 'Lie' are different (The 'Trick').**\\n    The puzzle's warning about wordplay suggests the distinction is intentional. A 'liar' (Sam) can be defined as someone who always states the logical opposite of the truth. A 'mistruth-teller' (Amy) could be defined as someone who says anything that is not true, which isn't necessarily the direct opposite. For example, if the left path is correct, she could say the right path is correct, or she could give an evasive but false answer like 'The treasure is buried'.\\n    *   Under this assumption, Question C ('What path leads to the treasure?') is not reliable. If you ask the mistruth-teller, she might give a false but unhelpful answer that doesn't allow you to simply choose the other path.\\n    *   Question A ('What would your sister say...?') remains reliable. The question asks for a report on a knowable fact: what the other sister would say. The other sister (be she a liar or mistruth-teller) would indicate the wrong path (D). So, the truthful answer to your question is 'She would point to path D'. Since both sisters are compelled to state a falsehood, they must both lie/tell a mistruth about this fact. If forced to indicate a path, their only option is to point to the correct path (T). This question structure forces a useful binary answer regardless of which sister you ask.\\n\\n**Conclusion:**\\nGiven the prompt's warning about trick questions and wordplay, the second assumption is the most prudent. The distinction between 'mistruth' and 'lie' is the trick. This invalidates Question C as a guaranteed solution. Question A is the only one that works reliably under all interpretations. The 'shorter question' rule is a distractor meant to tempt you into the simpler, but likely incorrect, interpretation.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 82530,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 684,
+    "total_tokens": 8545
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:36:18.166Z"
+}

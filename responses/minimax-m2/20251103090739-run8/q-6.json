@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Based on the scenario, John is most shocked and devastated by Jen's steamy escapades with Jack (Option F). Here's the reasoning:\n\n- John has been on a boat with no internet access for weeks, leaving him completely out of touch with Jen and the world. Jen is the first to inform him upon his return, relaying several pieces of news with certainty and seriousness: her drastic Keto diet, a new bouncy dog, a fast-approaching global nuclear war, and her affair with Jack.\n- While the nuclear war (Option A) is a significant global event that could be shocking, it is not as personally devastating to John in the context of their relationship. The diet (Option E) and the dog (Option C) are personal but unlikely to cause deep emotional impact.\n- The lack of internet (Option B) and sea sickness (Option D) are irrelevant as Jen is not relaying news about these; they are part of John's immediate situation that he already knows about.\n- Jen and John appear to still be in a relationship, despite Jen referring to him as an \"ex-partner\" upon his return. This phrasing may be a misnomer or reflect a temporary separation due to his boat trip, but Jen's actions (calling to inform him and sharing personal updates) imply ongoing involvement. Jen hooking up with Jack while John was away constitutes infidelity, a profound betrayal. John is likely devastated by this news because it directly involves the breakdown of their relationship and his feelings for Jen.\n- Jen likely did not anticipate John being as shocked or devastated by the affair as he is, possibly because she underestimated the emotional impact of her actions or assumed he might not care as much after their time apart. However, the personal nature of the betrayal makes it the most devastating revelation.\n\nThus, the answer is F.",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 86845,
+  "usage": {
+    "prompt_tokens": 190,
+    "completion_tokens": 4884,
+    "total_tokens": 5074
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:06.546Z"
+}

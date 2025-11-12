@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The⠀problem⠀is⠀a⠀riddle⠀that⠀relies⠀on⠀a⠀close⠀reading⠀of⠀the⠀text⠀and⠀applying⠀real-world⠀physics.⠀Here's⠀the⠀step-by-step⠀breakdown:⠀1.⠀Agatha⠀starts⠀with⠀a⠀stack⠀of⠀5⠀sandwiches⠀in⠀Room⠀A.⠀2.⠀The⠀sandwiches⠀are⠀described⠀as⠀'cold,⠀fresh'⠀and⠀without⠀condiments,⠀which⠀implies⠀they⠀are⠀not⠀stuck⠀together.⠀3.⠀She⠀tapes⠀only⠀the⠀'uppermost⠀sandwich'⠀to⠀her⠀walking⠀stick.⠀4.⠀When⠀she⠀lifts⠀the⠀walking⠀stick,⠀only⠀the⠀top⠀sandwich,⠀which⠀is⠀taped⠀to⠀it,⠀is⠀lifted.⠀The⠀other⠀4⠀sandwiches,⠀not⠀being⠀attached,⠀remain⠀on⠀the⠀stack⠀in⠀Room⠀A.⠀5.⠀The⠀crucial⠀trick⠀is⠀in⠀the⠀object⠀used:⠀a⠀'walking⠀stick'.⠀She⠀tapes⠀the⠀sandwich⠀to⠀the⠀'bottom'⠀of⠀the⠀stick.⠀When⠀she⠀'walks'⠀to⠀Room⠀B,⠀she⠀would⠀use⠀the⠀walking⠀stick⠀for⠀its⠀intended⠀purpose,⠀meaning⠀the⠀bottom⠀of⠀the⠀stick—and⠀the⠀attached⠀sandwich—would⠀repeatedly⠀hit⠀the⠀floor.⠀6.⠀This⠀action⠀would⠀destroy⠀the⠀sandwich,⠀smashing⠀it⠀into⠀pieces.⠀Therefore,⠀it⠀would⠀no⠀longer⠀be⠀a⠀'whole⠀sandwich'⠀by⠀the⠀time⠀she⠀arrives⠀in⠀Room⠀B.⠀7.⠀The⠀final⠀count⠀is⠀the⠀4⠀untouched,⠀whole⠀sandwiches⠀left⠀in⠀Room⠀A,⠀and⠀0⠀whole⠀sandwiches⠀in⠀Room⠀B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 35621,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 485,
+    "total_tokens": 4255
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:37.508Z"
+}

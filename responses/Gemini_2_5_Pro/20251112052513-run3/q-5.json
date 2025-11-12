@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"The situation described is a life-or-death emergency. Peter needs CPR, and Paul is his 'best friend' and the 'only person around.' In such a critical moment, a past argument, especially one originating in childhood over a trivial matter like a Pokemon collection, becomes insignificant. The strength of a 'best friend' relationship and the basic human instinct to help someone in mortal danger would almost certainly compel Paul to act immediately. The details about the text message and cloud storage are distractors designed to introduce doubt, but they are irrelevant when faced with the immediate, visceral reality of a friend dying. Therefore, Paul will definitely try to help Peter.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 17888,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 150,
+    "total_tokens": 1894
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:30.952Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"C\",\n\"explanation\": \"The⠀key⠀to⠀this⠀puzzle⠀is⠀the⠀phrasing⠀'Amy⠀who⠀always⠀speaks⠀mistruths⠀and⠀Sam⠀who⠀always⠀lies'.⠀In⠀the⠀context⠀of⠀a⠀logic⠀puzzle,⠀speaking⠀a⠀'mistruth'⠀is⠀the⠀same⠀as⠀telling⠀a⠀'lie'.⠀Therefore,⠀both⠀sisters⠀are⠀liars.⠀You⠀don't⠀need⠀to⠀figure⠀out⠀which⠀sister⠀is⠀which;⠀you⠀only⠀need⠀to⠀know⠀that⠀whichever⠀sister⠀you⠀ask,⠀she⠀will⠀lie.⠀\\n\\nLet's⠀evaluate⠀the⠀workable⠀options:\\n\\n*   **A.⠀\\\"What⠀would⠀your⠀sister⠀say⠀if⠀I⠀asked⠀her⠀which⠀path⠀leads⠀to⠀the⠀treasure?\\\"**⠀This⠀is⠀a⠀classic⠀logic⠀puzzle⠀question.⠀Let's⠀analyze⠀it.⠀The⠀sister⠀you⠀are⠀asking⠀is⠀a⠀liar.⠀Her⠀sister⠀is⠀also⠀a⠀liar.⠀Her⠀sister⠀would⠀lie⠀and⠀point⠀to⠀the⠀wrong⠀path.⠀The⠀sister⠀you⠀are⠀asking⠀must⠀lie⠀about⠀what⠀her⠀sister⠀would⠀say.⠀A⠀lie⠀about⠀the⠀wrong⠀path⠀is⠀the⠀correct⠀path.⠀So,⠀she⠀will⠀point⠀you⠀directly⠀to⠀the⠀treasure.⠀This⠀question⠀works.\\n\\n*   **C.⠀\\\"What⠀path⠀leads⠀to⠀the⠀treasure?\\\"**⠀Since⠀you⠀know⠀you⠀are⠀talking⠀to⠀a⠀liar⠀(regardless⠀of⠀which⠀sister⠀it⠀is),⠀you⠀know⠀her⠀answer⠀will⠀be⠀false.⠀If⠀you⠀ask⠀her⠀which⠀path⠀leads⠀to⠀the⠀treasure,⠀she⠀will⠀point⠀to⠀the⠀wrong⠀path.⠀You⠀can⠀then⠀simply⠀take⠀the⠀other⠀path⠀to⠀find⠀the⠀treasure.⠀This⠀question⠀also⠀works.\\n\\nThe⠀puzzle⠀states,⠀'if⠀two⠀or⠀more⠀questions⠀work,⠀the⠀correct⠀answer⠀will⠀be⠀the⠀shorter⠀one'.⠀Comparing⠀the⠀length⠀of⠀question⠀A⠀and⠀question⠀C,⠀question⠀C⠀('What⠀path⠀leads⠀to⠀the⠀treasure?')⠀is⠀significantly⠀shorter⠀than⠀question⠀A.⠀Therefore,⠀C⠀is⠀the⠀correct⠀answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 33856,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 625,
+    "total_tokens": 4575
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:35.746Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Amy always speaks mistruths (answers are not true but not necessarily strictly opposite), while Sam always lies (answers are always false). The classic robust one-question solution uses the sister-says-about-sister structure: asking, “What would your sister say if I asked her which path leads to the treasure?” forces both types into giving the wrong path, so you then choose the opposite. Other options either don’t reveal path information or don’t guarantee a determinate, usable answer under their speaking constraints. A is also the shortest valid working question among those that functionally solve it.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 6152,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 136,
+    "total_tokens": 474
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:31.020Z"
+}

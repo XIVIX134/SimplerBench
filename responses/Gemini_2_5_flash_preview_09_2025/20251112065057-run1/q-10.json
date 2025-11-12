@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The glove drops out when the car is halfway over the bridge. We set the center of the bridge as the origin (0, 0). Since the glove is waterproof and drops from a bridge over a river, it is assumed to fall into the river and move with the water current, potentially influenced by the wind.\\n\\n1. Initial Velocity: The car's velocity (30 km/h North) is quickly lost due to the high drag resistance of the water. The small vertical distance of the drop means the initial northward momentum is negligible over the course of 1 hour compared to the water flow.\\n\\n2. River Current ($V_{river}$): 5 km/h Eastward.\\n\\n3. Wind Velocity ($V_{wind}$): 1 km/h Westward.\\n\\nAssuming the glove is floating and affected by both the current and the opposing wind:\\n$V_{net} = V_{river} + V_{wind}$ (Vector addition)\\n$V_{net} = 5 \\text{ km/h (E)} - 1 \\text{ km/h (W)} = 4 \\text{ km/h (E)}$\\n\\n4. Displacement Calculation: The time elapsed is $T = 1$ hour.\\n$D = V_{net} \\times T = 4 \\text{ km/h} \\times 1 \\text{ h} = 4 \\text{ km}$ Eastward.\\n\\nThe final position of the glove, relative to the center of the bridge, is approximately 4 km eastward. This matches option A.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 24379,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 359,
+    "total_tokens": 5090
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:21.581Z"
+}

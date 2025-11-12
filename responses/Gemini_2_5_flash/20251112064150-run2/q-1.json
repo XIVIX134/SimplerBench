@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"First, let's determine the number of ice cubes placed at the start of the third minute. The problem states that Beth places 4 ice cubes at the start of the first minute, 5 at the start of the second minute, and 'x' at the start of the third minute. No ice cubes are placed in the fourth minute. The average number of ice cubes *placed* per minute over this period was five.\\n\\nAssuming the average is calculated over the four minutes described (minute 1, minute 2, minute 3, and minute 4):\\n(4 + 5 + x + 0) / 4 = 5\\n9 + x = 20\\nx = 11\\nSo, 11 whole ice cubes were placed at the start of the third minute.\\n\\nNow, the question asks: 'how many whole ice cubes can be found in the pan at the end of the third minute?'\\n\\nThe crucial detail is that the ice cubes are placed in a 'frying pan' that is 'frying a crispy egg'. For an egg to fry and become crispy, the pan must be heated to a temperature significantly above the freezing point of water (0°C). At such temperatures, ice cubes would melt very rapidly, likely within seconds, not minutes.\\n\\nTherefore, by the end of the third minute, all the ice cubes placed at the start of the first, second, and third minutes would have melted into water. Since the question specifically asks for 'whole ice cubes', and all of them would have melted, there would be zero whole ice cubes remaining in the pan.\\n\\nThe total number of ice cubes placed up to the start of the third minute would be 4 + 5 + 11 = 20. However, these would no longer be 'whole ice cubes' due to melting.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 10535,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 409,
+    "total_tokens": 2350
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:00.913Z"
+}

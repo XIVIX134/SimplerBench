@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Initially, there is a green apple, red pear, and pink peach on the shelf. A yellow banana is placed underneath the pink peach, and a purple plum is placed on top of the pink peach. So, the fruits present are: green apple, red pear, pink peach, yellow banana, and purple plum.\\n\\n1. The red-scarfed boy eats the red pear. This leaves: green apple, pink peach, yellow banana, and purple plum.\\n\\n2. The green-scarfed boy eats the green apple AND three other fruits. Since there are exactly three other fruits remaining (pink peach, yellow banana, and purple plum), he eats all of them. Therefore, the green-scarfed boy eats the green apple, pink peach, yellow banana, and purple plum.\\n\\nAfter these actions, all the fruits have been eaten. There are no fruits left for the pink-scarfed boy to eat.\\n\\nThus, the pink-scarfed boy will eat no fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 6796,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 226,
+    "total_tokens": 1570
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:57.182Z"
+}

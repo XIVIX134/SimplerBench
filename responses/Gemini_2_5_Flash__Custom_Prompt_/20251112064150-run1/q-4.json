@@ -1,0 +1,21 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The problem presents two sisters: Amy, who always speaks mistruths, and Sam, who always lies. In logic puzzles, 'speaking mistruths' and 'always lying' are generally synonymous, meaning both individuals always state the logical opposite of the truth. Therefore, we can assume both Amy and Sam are liars.\\n\\nLet's analyze each option under the assumption that both sisters always lie:\\n\\n*   **A. 'What would your sister say if I asked her which path leads to the treasure?'**\\n    Let's assume the true path to the treasure is 'P'.\\n    1.  The sister you ask considers what her sister (also a liar) would say if asked 'Which path leads to the treasure?'.\\n    2.  Her sister, being a liar, would lie and point to 'NOT P' (the wrong path).\\n    3.  So, the sister you are asking knows that the statement 'My sister would say NOT P' is true.\\n    4.  Now, the sister you are asking must answer *your* question. Your question is 'What would your sister say if I asked her which path leads to the treasure?'. The true answer to *this* question is 'NOT P'.\\n    5.  Since the sister you are asking is a liar, she must lie about the true answer 'NOT P'.\\n    6.  Therefore, she will say the opposite of 'NOT P', which is 'P'.\\n    This means that by asking question A, either sister will point directly to the correct path to the treasure. This question works.\\n\\n*   **B. 'What is your sister’s name?'**\\n    If you ask Amy, she knows her sister's name is Sam. Being a liar, she would lie and say something other than Sam (e.g., 'Amy' or a random name). This does not help find the treasure.\\n\\n*   **C. 'What path leads to the treasure?'**\\n    Both sisters are liars, so they would lie and point to 'NOT P' (the wrong path). This does not help find the treasure.\\n\\n*   **D. 'What path do you think I will take, if you were to guess?'**\\n    This question is too ambiguous. The sister would have to lie about her guess, which doesn't reliably lead to identifying the treasure path.\\n\\n*   **E. 'What is in the treasure?'**\\n    Both sisters are liars, so they would describe something that is not in the treasure. This does not help find the treasure path.\\n\\n*   **F. 'What is your sister’s number?'**\\n    This question is irrelevant to finding the treasure path and assumes sisters have numbers, which is not stated.\\n\\nBased on this analysis, only question A reliably leads to finding the treasure path, under the most literal interpretation of the problem (both sisters are liars). The rule about choosing the shorter question only applies if multiple questions work. Since only A works among the given options, it is the correct answer.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 36351,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 687,
+    "total_tokens": 7387
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:26.792Z"
+}

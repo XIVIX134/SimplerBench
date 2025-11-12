@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "John is most devastated by the news of the fast-approaching global nuclear war, which represents wider international events, as it poses an existential threat that overwhelms the personal revelations Jen shared. This event would be the most shocking and devastating to someone who has been isolated with no internet access and thus unaware of global developments, making it more significant than the personal changes or Jen's new relationship.\n\nThe other options are less central:\n- **B. the lack of internet**: This is John's existing situation and not new information relayed by Jen, so it cannot be devastating news.\n- **C. the dog without prior agreement**: Since Jen and John are ex-partners, prior agreement is unlikely to be a concern, and Jen's personal pet choice is minor compared to global threats.\n- **D. sea sickness**: Not mentioned in Jen's news or John's context, so it is irrelevant.\n- **E. the drastic diet**: This is a personal lifestyle choice, not devastating news.\n- **F. the escapades**: While Jen's new relationship might be emotionally hurtful, it is less impactful than an impending global catastrophe.\n\nThus, John is most devastated by wider international events (A).\n\nFinal Answer: A",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 85600,
+  "usage": {
+    "prompt_tokens": 219,
+    "completion_tokens": 3136,
+    "total_tokens": 3355
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:12:11.657Z"
+}

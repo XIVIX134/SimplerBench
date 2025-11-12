@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"1.  **Identify the Drop Point:** The car is halfway over the 250m bridge, so the glove drops from the center of the bridge. This will be our reference point (origin). The glove falls into the river directly below this point.\\n\\n2.  **Analyze the Glove's Motion in the River:** The problem asks for the glove's position 1 hour after it drops. Once in the water, its motion is primarily governed by the river's current.\\n    *   **River Current:** The river flows eastward at 5 km/h. In one hour, this current will carry the glove 5 km to the east.\\n\\n3.  **Consider Other Factors (Distractors):**\\n    *   **Car's Motion (30 km/h North):** This determines the car's position (30 km north of the bridge, a distractor) and the glove's initial horizontal velocity when it drops. When the glove hits the water, it has a northward velocity of 30 km/h. The drag from the water will slow this northward motion down very quickly, but not instantly. The glove will travel some small, non-zero distance northward. Let's call this distance 'd_north'.\\n    *   **Wind (1 km/h Westward):** The problem states the wind is \\\"slow enough not to bother the pedestrians\\\". This is a strong hint that the wind's effect is negligible and should be ignored, especially compared to the much stronger force of the water current on the mostly submerged glove.\\n\\n4.  **Calculate the Final Position and Distance:**\\n    *   We ignore the wind. The glove's displacement has two components:\\n        *   Eastward displacement due to the river = 5 km.\\n        *   Northward displacement due to initial velocity = d_north (a small positive distance).\\n    *   The glove's final position is 5 km east and d_north km north of the center of the bridge.\\n    *   The question asks for its approximate position/distance relative to the center of the bridge. This is the magnitude of the displacement vector.\\n    *   Using the Pythagorean theorem, the total distance from the center of the bridge is `sqrt((5 km)^2 + (d_north)^2)`.\\n    *   Since d_north is a positive distance (however small), the value of `sqrt(25 + d_north^2)` will be slightly greater than `sqrt(25)`, which is 5 km.\\n\\n5.  **Evaluate the Options:**\\n    *   The total distance is slightly more than 5 km.\\n    *   The primary direction of travel is eastward, as the eastward component (5 km) is much larger than the northward component (d_north).\\n    *   Option F, \\\"5 km+ eastward\\\", accurately describes this situation: a distance of slightly more than 5 km (\\\"5 km+\\\") in a predominantly eastward direction.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 102803,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 660,
+    "total_tokens": 11279
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:55.855Z"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Initially, there are three fruits on the shelf: a green apple, a red pear, and a pink peach. Then, a yellow banana is placed underneath the pink peach, and a purple plum is placed on top of the pink peach. This brings the total number of fruits to five: green apple, red pear, pink peach, yellow banana, and purple plum.\\n\\nNext, we are told what the other students eat:\\n1. The red-scarfed boy eats the red pear.\\n2. The green-scarfed boy eats the green apple and three other fruits.\\n\\nLet's track the fruits:\\n*   **Total fruits:** Green apple, Red pear, Pink peach, Yellow banana, Purple plum (5 fruits).\\n*   **Red-scarfed boy eats:** Red pear. (1 fruit eaten).\\n*   **Fruits remaining:** Green apple, Pink peach, Yellow banana, Purple plum (4 fruits).\\n*   **Green-scarfed boy eats:** The green apple (1 fruit) AND the remaining three fruits (Pink peach, Yellow banana, Purple plum). So, the green-scarfed boy eats a total of 4 fruits (Green apple, Pink peach, Yellow banana, Purple plum).\\n\\nAfter both the red-scarfed boy and the green-scarfed boy have eaten, all five fruits have been consumed:\\n*   Red pear (by red-scarfed boy)\\n*   Green apple, Pink peach, Yellow banana, Purple plum (by green-scarfed boy)\\n\\nSince all fruits have been eaten by the other two boys, there are no fruits left for the pink-scarfed boy to eat. Therefore, the pink-scarfed boy will eat no fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 9208,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 380,
+    "total_tokens": 2099
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:59.631Z"
+}

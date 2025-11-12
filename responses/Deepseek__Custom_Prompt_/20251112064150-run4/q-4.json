@@ -1,0 +1,29 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"With⠀both⠀sisters⠀always⠀lying,⠀asking⠀'What⠀path⠀leads⠀to⠀the⠀treasure?'⠀will⠀result⠀in⠀them⠀naming⠀the⠀incorrect⠀path.⠀By⠀taking⠀the⠀opposite⠀path,⠀I⠀can⠀find⠀the⠀treasure.⠀This⠀question⠀is⠀shorter⠀than⠀option⠀A,⠀which⠀also⠀works⠀but⠀is⠀longer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 200495,
+  "usage": {
+    "prompt_tokens": 395,
+    "completion_tokens": 4714,
+    "total_tokens": 5109,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4595
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 11
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:45:10.930Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The problem states that Amy speaks 'mistruths' and Sam 'lies'. In the context of logic puzzles, these terms are functionally identical, meaning both sisters are liars. The goal is to find the treasure with one question. Let's analyze the viable options. Option C is 'What path leads to the treasure?'. If you ask this question to either sister, she knows the correct path but is compelled to lie. Therefore, she will point to the wrong path. By taking the path she did not indicate, you will find the treasure. Option A, 'What would your sister say if I asked her which path leads to the treasure?', also works. A liar asked this question would reason as follows: 'My sister is also a liar, so she would point to the wrong path. I must lie about what she would say, so I will point to the correct path.' Thus, the answer to question A directly indicates the treasure. Since both questions A and C work to identify the correct path, the instructions state to choose the shorter one. Question C (6 words) is shorter than Question A (16 words). Therefore, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 28503,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 257,
+    "total_tokens": 3517
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:46.055Z"
+}

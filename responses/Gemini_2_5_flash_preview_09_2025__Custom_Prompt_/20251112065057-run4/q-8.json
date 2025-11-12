@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n\"final_answer\": \"F\",\n\"explanation\": \"Initially, there are 5 fruits available: Green_apple (GA), Red_pear (RP), Pink_peach (PP), Yellow_banana (YB), and Purple_plum (PPl). \\n\\n1. The red-scarfed boy eats the Red_pear (RP). Fruits remaining: GA, PP, YB, PPl (4 fruits).\\n\\n2. The green-scarfed boy eats the Green_apple (GA) and three other fruits. Since only four fruits remained (GA, PP, YB, PPl), eating GA and three others means he consumes all the remaining fruits (GA, PP, YB, PPl).\\n\\n3. After the first two students act, there are no fruits left on the shelf. Therefore, the pink-scarfed boy will eat no fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 5533,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 191,
+    "total_tokens": 1379
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:02.776Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"First, we determine the total number of ice cubes placed. The problem states the average number of ice cubes placed per minute was five. Placement occurred over four minutes (M1, M2, M3, M4, even though zero were placed in M4). \\nTotal cubes placed = Average * Number of minutes = 5 * 4 = 20.\\nLet $N_i$ be the number of cubes placed in minute $i$.\\n$N_1 = 4$\\n$N_2 = 5$\\n$N_3 = x$\\n$N_4 = 0$\\n$4 + 5 + x + 0 = 20$\\n$9 + x = 20$\\n$x = 11$.\\nSo, 11 ice cubes were placed at the start of the third minute. The total number of cubes placed by the end of the third minute is $4 + 5 + 11 = 20$.\\n\\nThe crucial element is the physical context: the ice cubes are placed in a frying pan that is hot enough to fry a crispy egg. A frying pan used for cooking is typically well above the freezing point of water (often 150°C or higher). Ice cubes placed on such a hot surface will melt extremely rapidly (within seconds).\\n\\nThe question asks for the number of *whole ice cubes* found in the pan at the end of the third minute. Since all 20 cubes placed were subjected to the heat of the frying pan for a duration ranging from one to three minutes, they would all have melted completely, leaving zero whole ice cubes remaining.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 8751,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 365,
+    "total_tokens": 1940
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:05.977Z"
+}

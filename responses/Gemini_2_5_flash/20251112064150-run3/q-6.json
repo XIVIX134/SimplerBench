@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's analyze each piece of news Jen relays to John and its potential impact:\\n\\n1.  **Drastic Keto diet:** This is a personal choice by Jen. While it might be a topic of conversation, it's highly unlikely to be something John would be 'most devastated by'.\\n2.  **Bouncy new dog:** A new pet, especially if they were previously a couple, could be a minor point of contention or signify Jen moving on. However, 'devastated' is a strong word for a dog, especially compared to other news.\\n3.  **Fast-approaching global nuclear war:** This is an existential threat to all life and civilization. If John believes this news, relayed with 'certainty and seriousness,' it would be profoundly devastating, affecting his entire future and the world as he knows it. The scale of this event dwarfs personal issues.\\n4.  **Steamy escapades with Jack:** This signifies infidelity and likely the end of their relationship. This would be a very painful and devastating blow on a personal and emotional level for John, especially after being isolated for weeks.\\n\\nNow, let's compare the most impactful options:\\n\\n*   **A. wider international events (global nuclear war):** This represents the ultimate catastrophe. The thought of the world ending would logically override almost any personal heartbreak. The sheer scale of this threat makes it the most overwhelmingly devastating piece of news.\\n*   **F. the escapades:** While deeply painful and personally devastating, the betrayal of a relationship, no matter how severe, typically pales in comparison to the imminent threat of global annihilation. If the world is ending, the state of one's romantic relationship, while still sad, becomes a secondary concern.\\n\\nThe question states John is 'far more shocked than Jen could have imagined,' which suggests the news is something truly monumental. While infidelity is shocking, the prospect of global nuclear war is on an entirely different level of shock and devastation. Therefore, the news of a global nuclear war (wider international events) would be the most devastating.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 8894,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 451,
+    "total_tokens": 1646
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:59.311Z"
+}

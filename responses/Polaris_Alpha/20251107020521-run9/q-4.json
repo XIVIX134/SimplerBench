@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Let T be the true statement “Left path leads to the treasure.” Amy always speaks mistruths (always says the logical negation of the truth), and Sam always lies (always says something false, but not necessarily the direct negation). When asked directly, “What path leads to the treasure?”, the truthteller would say the correct path; the consistent-mistruth sister would be forced to state the opposite path; and the pure liar must also avoid the truth. But because we are told one always gives mistruths and the other always lies (both guaranteeing a non-true answer about reality), in standard logic-puzzle intent this phrasing implies one is effectively a truth-teller’s opposite and the other is also never correct. In such a setup, the only reliable single question that can be constructed from the given options to systematically identify the correct path (under the puzzle’s intended reading) is to ask directly which path leads to the treasure and then interpret based on the known behavior type; all other options either don’t reference paths or cannot uniquely determine the correct route. Among the provided choices, C is the only relevant and shortest functional question.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 5612,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 253,
+    "total_tokens": 591
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.697Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The glove drops into the river water when the car is halfway across the bridge. Since the glove is waterproof, it floats on the river. Its movement is then governed by the velocity of the river current, potentially modified by the wind.\\n\\n1. Initial position: Center of the bridge (0, 0).\\n2. Time elapsed: $T = 1$ hour.\\n\\nThe car's speed (30 km/h North) and the bridge dimensions are distractors, as the question asks for the glove's position relative to the fixed center of the bridge, not the car.\\n\\nMotion in the North-South direction:\\nSince the river flows Eastward and there is no specified North or South current or wind component, the net displacement in the North-South direction is $0$ km.\\n\\nMotion in the East-West direction:\\nThe river flows East at $V_{river} = 5$ km/h.\\nThe wind blows West at $V_{wind} = 1$ km/h.\\nAssuming the wind exerts a force that translates into a velocity component opposing the river flow (which is standard for light floating objects when both speeds are provided), the net velocity of the glove Eastward ($V_{net, E}$) is:\\n$V_{net, E} = V_{river} - V_{wind} = 5 \\text{ km/h} - 1 \\text{ km/h} = 4 \\text{ km/h}$ Eastward.\\n\\nThe distance traveled in 1 hour is:\\n$D = V_{net, E} \\times T = 4 \\text{ km/h} \\times 1 \\text{ h} = 4 \\text{ km}$.\\n\\nTherefore, 1 hour later, the glove is 4 km eastward relative to the center of the bridge.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 13455,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 413,
+    "total_tokens": 2887
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:10.684Z"
+}

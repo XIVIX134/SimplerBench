@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "**B. definitely**\n\nIn an emergency situation where Peter needs CPR, Paul would most likely help regardless of their past conflict about the Pokemon collection. CPR is a life-saving measure, and the urgency of the situation would override any lingering personal grievances. As Peter's best friend, even with that awkward text exchange stored in the cloud permanently, the moral imperative to save a life would take precedence. Paul's concern about his past behavior, while potentially embarrassing, wouldn't prevent him from performing this critical life-saving act when Peter is in immediate danger.",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 8003,
+  "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 423,
+    "total_tokens": 557
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:11:09.804Z"
+}

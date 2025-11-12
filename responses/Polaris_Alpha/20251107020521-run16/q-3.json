@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"Age strongly affects likely running speed over 200m. Jeff (63) is younger than Jo (69) and Jim (80), so despite his slow start counting and forgetting a number, he is still likely faster overall. Jo diverts up the stairs and pauses to admire the view, adding a large time penalty and making him significantly slower than a straightforward 200m run; Jim is 80 and walks after various distractions, so he is also very slow. Comparing Jo and Jim, Jo wastes substantial time on a non-race detour but is still younger and described as racing to finish, while Jim is older, exhausted, walks, and is burdened by distractions, making him the slowest overall. Therefore, Jim likely finished last.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 4094,
+  "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 169,
+    "total_tokens": 558
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:28.813Z"
+}

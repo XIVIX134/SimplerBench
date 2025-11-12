@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Based on the scenario provided, John is most likely devastated by **F. the escapades**.  \n\n### Reasoning:\n1. **Emotional Impact**: Jen’s news about her \"steamy escapades with Jack\" directly involves infidelity, which is a deeply personal betrayal and a profound violation of trust in a romantic relationship. This would likely cause emotional shock, feelings of betrayal, and heartbreak far exceeding the other news items.  \n   \n2. **Contrast with Other News**:  \n   - **A. Wider international events**: While a nuclear war is alarming, it is a global, impersonal crisis rather than a direct betrayal. Jen relays it with \"certainty and seriousness,\" but it lacks the personal intimacy that would devastate John on an individual level.  \n   - **B. The lack of internet**: This describes John’s own situation (being on a boat), not something Jen is telling him. It is irrelevant to Jen’s list of updates.  \n   - **C. The dog without prior agreement**: Acquiring a pet without consultation might cause conflict, but it is a manageable issue and not typically \"devastating\" compared to infidelity.  \n   - **D. Sea sickness**: This is never mentioned in Jen’s news. It does not relate to her calls or items of certainty/seriousness.  \n   - **E. The drastic diet**: A change in diet, even \"drastic,\" is a minor personal decision. While surprising, it lacks the emotional weight to cause severe devastation.  \n\n3. **Narrative Context**: The scenario emphasizes Jen’s actions as the catalyst for John’s reaction (\"she hooked-up with Jack\"), and the phrasing \"steamy escapades\" underscores the intimate, betrayal-focused nature of this news. John’s shock being \"far more than Jen could have imagined\" aligns with the private, damaging revelation of infidelity.\n\nThus, Jen’s infidelity (F) is the most plausible source of John’s devastation, as it targets his core emotional bonds in a way the other options do not.",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 22212,
+  "usage": {
+    "prompt_tokens": 190,
+    "completion_tokens": 817,
+    "total_tokens": 1007
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:01.915Z"
+}

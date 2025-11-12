@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"The puzzle’s twist is that Amy “speaks mistruths” (statements that are wrong but plausibly close to truth) and Sam “always lies” (statements that are simply false), so they are not guaranteed to behave identically under the classic double-negation trick in option A. That trick assumes both consistently invert truth in the same strict way, which is not stated and is contradicted by the wording difference (“mistruths” vs “lies”). To reliably get the treasure with one question, you must ask something whose answer directly identifies the correct path regardless of which sister you’re speaking to and without depending on subtle differences in their lying styles. The only viable approach is to ask directly which path leads to the treasure; among the given options, C is the only question that can (under the puzzle’s constraints) point to a path, and it is also the shortest candidate that does so.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 4314,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 204,
+    "total_tokens": 542
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.968Z"
+}

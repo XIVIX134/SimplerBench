@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"With one sister who always speaks mistruths (gives incorrect statements) and another who always lies (says the negation of the truth), only a direct question about the correct path lets you deduce the treasure’s location. For A, asking what the other would say compounds two different forms of untruth unpredictably, making it impossible to decode. Questions B, E, and F are irrelevant to choosing a path. D asks about your hypothetical choice, not the treasure’s location. By asking either sister directly, “What path leads to the treasure?”, you know that her answer will be wrong in a systematic way: take the opposite path she indicates to reliably find the treasure. C is also the shortest effective question that concerns the paths directly, matching the tie-break condition.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 3775,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 176,
+    "total_tokens": 514
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:39.256Z"
+}

@@ -1,0 +1,29 @@
+{
+  "question_id": 7,
+  "prompt": "John is 24 and a kind, thoughtful and apologetic person. He is standing in an modern, minimalist, otherwise-empty bathroom, lit by a neon bulb, brushing his teeth while looking at the 20cm-by-20cm mirror. John notices the 10cm-diameter neon lightbulb drop at about 3 meters/second toward the head of the bald man he is closely examining in the mirror (whose head is a meter below the bulb), looks up, but does not catch the bulb before it impacts the bald man. The bald man curses, yells 'what an idiot!' and leaves the bathroom. Should John, who knows the bald man's number, text a polite apology at some point?\nA. no, because the lightbulb was essentially unavoidable\nB. yes, it would be in character for him to send a polite text apologizing for the incident\nC. no, because it would be redundant\nD. yes, because it would potentially smooth over any lingering tension from the encounter\nE. yes, because John saw it coming, and we should generally apologize if we fail to prevent harm\nF. yes because it is the polite thing to do, even if it wasn't your fault.\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Since⠀John⠀is⠀the⠀bald⠀man⠀he⠀was⠀examining⠀in⠀the⠀mirror,⠀apologizing⠀to⠀himself⠀via⠀text⠀would⠀be⠀redundant⠀and⠀unnecessary.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 152585,
+  "usage": {
+    "prompt_tokens": 495,
+    "completion_tokens": 3572,
+    "total_tokens": 4067,
+    "prompt_tokens_details": {
+      "cached_tokens": 448
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3500
+    },
+    "prompt_cache_hit_tokens": 448,
+    "prompt_cache_miss_tokens": 47
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:24:20.703Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "The goal is to determine which path leads to treasure by asking one question to one sister, given that Amy always lies and Sam always lies, and the identity of each sister is unknown.\n\n- **Option A**: \"What would your sister say if I asked her which path leads to the treasure?\"  \n  This question works because both sisters lie. If the true path is P, the other sister would lie and point to the wrong path W. When asked, the first sister (lying) will say her sister would point to P, which is false, so P is correct. However, this question is long and verbose.\n\n- **Option B**: \"What is your sister’s name?\"  \n  This does not help with finding the path to treasure, as it only provides information about the sister's identity, which is irrelevant to the paths.\n\n- **Option C**: \"What path leads to the treasure?\"  \n  This question works because the sister being asked will always lie. She will point to the wrong path. Knowing this, you can take the opposite path, which is the correct one. For example:  \n  - If she points to path 1 (wrong), treasure is on path 2.  \n  - If she points to path 2 (wrong), treasure is on path 1.  \n  This is the shortest question among the options that successfully leads to the treasure.\n\n- **Option D**: \"What path do you think I will take, if you were to guess?\"  \n  This question is ambiguous and less reliable. The sister will lie, but her guess about your future action may not directly relate to the correct path. It also requires more interpretation compared to option C.\n\n- **Option E**: \"What is in the treasure?\"  \n  This does not provide information about the path to treasure, so it is irrelevant.\n\n- **Option F**: \"What is your sister’s number?\"  \n  This is unrelated to finding the path to treasure and provides no useful information.\n\nBoth options A and C work for finding the treasure. However, since the problem specifies that if multiple questions work, the shorter one is correct, and option C is shorter than option A, option C is the best choice.\n\n**Answer: C**",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 97050,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 5593,
+    "total_tokens": 5779
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:03:37.808Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Amy always speaks mistruths (answers that are not true) and Sam always lies (answers opposite to the truth). Asking either sister: \\\"What would your sister say if I asked her which path leads to the treasure?\\\" forces a double distortion of the truthful answer: each accounts for the other’s incorrect response, resulting in the opposite of the correct path. Knowing this, you simply take the other path, reliably finding the treasure. Among options that work, A is both correct and the shortest applicable question.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4635,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 122,
+    "total_tokens": 460
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:25.400Z"
+}

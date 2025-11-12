@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The puzzle states that both sisters, Amy ('speaks mistruths') and Sam ('always lies'), are liars. Let's assume Path A leads to the treasure and Path B does not. If you ask either sister, 'What path leads to the treasure?' (Question C), she must lie. Since she knows Path A is the correct path, she will invariably answer 'Path B'. By being told the incorrect path, you can reliably deduce that the other path is the correct one. Question A ('What would your sister say if I asked her which path leads to the treasure?') also works. A liar asked this would reason that their liar sister would point to the wrong path (B), and they must lie about what their sister would say, thus pointing to the correct path (A). However, the problem specifies that if two or more questions work, the correct answer is the shorter one. Question C is significantly shorter than Question A, making it the correct choice.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 25210,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 217,
+    "total_tokens": 2970
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:58.651Z"
+}

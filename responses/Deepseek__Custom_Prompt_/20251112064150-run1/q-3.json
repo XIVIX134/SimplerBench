@@ -1,0 +1,29 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Jim\\u2800is\\u2800the\\u2800oldest\\u2800at\\u280080\\u2800years\\u2800and\\u2800has\\u2800additional\\u2800delays\\u2800from\\u2800reading\\u2800a\\u2800long\\u2800tweet,\\u2800waving,\\u2800and\\u2800thinking,\\u2800followed\\u2800by\\u2800walking\\u2800the\\u2800200m,\\u2800which\\u2800likely\\u2800makes\\u2800him\\u2800the\\u2800slowest.\\u2800Jeff\\u2800has\\u2800a\\u2800counting\\u2800delay\\u2800but\\u2800staggers,\\u2800and\\u2800Jo\\u2800has\\u2800a\\u2800detour\\u2800but\\u2800races\\u2800fast,\\u2800so\\u2800Jim\\u2800probably\\u2800finished\\u2800last.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 400722,
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 10063,
+    "total_tokens": 10508,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 9831
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 61
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:48:31.170Z"
+}

@@ -1,0 +1,29 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"When Agatha tapes the top sandwich to the walking stick and then walks to Room B, only the taped sandwich is moved with her. However, for the purpose of counting 'whole sandwiches in each room', the sandwich attached to the walking stick is not considered to be in Room B because it is carried with her and not placed on a surface within the room. Therefore, Room A has 4 whole sandwiches left behind, and Room B has 0 whole sandwiches.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 310203,
+  "usage": {
+    "prompt_tokens": 405,
+    "completion_tokens": 7279,
+    "total_tokens": 7684,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7168
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 21
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:26:58.298Z"
+}

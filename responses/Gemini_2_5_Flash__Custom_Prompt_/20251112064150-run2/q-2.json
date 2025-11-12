@@ -1,0 +1,21 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The_juggler_first_throws_the_blue_ball_a_meter_in_the_air,_and_then_the_purple_ball_two_meters_in_the_air._Both_balls_are_subject_to_gravity_and_will_fall_back_to_the_ground_after_being_thrown._The_phrase_'She_then_climbs_to_the_top_of_a_tall_ladder'_indicates_a_significant_passage_of_time._During_this_time,_both_the_blue_ball_and_the_purple_ball_would_have_completed_their_trajectories_and_landed_on_the_ground._Therefore,_at_the_point_'now'_when_the_juggler_is_on_the_ladder,_both_balls_are_most_likely_on_the_ground,_and_thus_at_the_same_height.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 6870,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 231,
+    "total_tokens": 1404
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:57.290Z"
+}

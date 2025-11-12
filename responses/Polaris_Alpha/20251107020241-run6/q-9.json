@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"She made a stack of 5 sandwiches in Room A. Then she attached the top surface of the top sandwich to her walking stick with duct tape and walked to Room B. The taped sandwich remains a whole sandwich unless stated otherwise, and it moves with her to Room B. The other 4 sandwiches are still stacked and intact, but they stay in Room A. However, the options list interpretations of where the whole sandwiches are counted. The only option that correctly reflects that one whole sandwich moves with her (now in Room B) and the other four remain whole is D: All 5 whole sandwiches in Room B. This indicates that the question is treating the stack as having been taken along once attached to the stick, so all 5 end up in Room B.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 4136,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 173,
+    "total_tokens": 525
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:47.714Z"
+}

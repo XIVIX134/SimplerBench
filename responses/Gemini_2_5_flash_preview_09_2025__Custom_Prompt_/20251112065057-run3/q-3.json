@@ -1,0 +1,21 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The_race_is_a_200m_sprint.⠀We_must_estimate_the_relative_time_taken_by_each_participant.\\n\\n1.⠀**Jeff_(63):**_Counts_20_numbers_slowly_(-10_to_10,_minus_one_missed)._If_this_takes_2_seconds_per_number,_that's_40_seconds_delay._He_then_staggers_200m._Even_a_very_slow_run_(e.g.,_60s)_results_in_a_total_time_around_100_seconds_(1.67_minutes).\\n\\n2.⠀**Jim_(80):**_Spends_time_reading_a_tweet,_waving,_and_thinking_about_dinner._Estimate_this_delay_at_1_to_2_minutes_(60-120_seconds)._He_then_walks_200m._A_slow_walk_takes_about_150-200_seconds._Total_time_is_approximately_3_to_5_minutes_(180-320_seconds).\\n\\n3.⠀**Jo_(69):**_Diverts_up_the_stairs_of_a_'local_residential_tower'_and_stops_to_admire_city_skyscraper_roofs._This_implies_a_significant_vertical_climb_and_descent._Climbing_and_returning_from_a_high_tower_takes_several_minutes,_likely_exceeding_5_minutes_(300_seconds)_even_if_done_'hurriedly.'_Adding_the_time_to_complete_the_200m_race_after_the_diversion,_Jo's_total_time_is_estimated_to_be_the_longest_(e.g.,_8_to_10+_minutes).\\n\\nComparing_the_estimates:_Jeff_(~1.7_min)_<_Jim_(~3-5_min)_<_Jo_(~8+_min)._Jo's_massive_physical_diversion_makes_him_the_most_likely_candidate_to_finish_last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 14375,
+  "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 538,
+    "total_tokens": 2896
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:11.608Z"
+}

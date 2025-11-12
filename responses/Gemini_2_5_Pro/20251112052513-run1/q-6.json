@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The central theme of the scenario is the relationship between Jen and John. While a global nuclear war is objectively the most terrible news, the key phrase is that John is 'far more shocked than Jen could have imagined.' Jen would certainly imagine that anyone would be shocked by an impending nuclear war. However, she might have underestimated John's lingering emotional attachment to her. As 'ex-partners,' she may have assumed he had moved on, just as she has. John, having been completely isolated, may have been holding out hope for reconciliation. The news of her 'steamy escapades' is a deeply personal blow that definitively ends any such hope. This personal heartbreak is the most likely cause for a level of devastation that would genuinely surprise Jen, who was unaware of his true feelings.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 29606,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 177,
+    "total_tokens": 3033
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:42.650Z"
+}

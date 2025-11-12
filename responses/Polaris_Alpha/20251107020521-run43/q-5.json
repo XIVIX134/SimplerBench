@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The question hinges on understanding that real-world, life-or-death emergencies strongly override lingering guilt or pettiness about past conflicts, especially from childhood. Paul’s past verbal attack and permanent cloud-stored texts are emotional/contextual distractions, not genuine predictors that he would refuse lifesaving aid. CPR is an immediate moral imperative; most people—particularly a best friend—would definitely attempt to help, regardless of past issues. Hence, “definitely” best fits.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 2716,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 112,
+    "total_tokens": 399
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:36.080Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove falls from the car halfway across the 250 m northward bridge, so its starting point is the bridge center. It drops into the river and then drifts with the river’s current, which flows at 5 km/h eastward. Over 1 hour, it moves 5 km east relative to the bridge center. However, the glove is waterproof, meaning it floats and is carried by the water, not affected significantly by the light 1 km/h westward wind. The key trick is that the options about eastward distances (A and F) clash: physically, the glove is 5 km east, but F says “5 km+” (implying more than 5), which is not correct; A says 4 km eastward, also incorrect. The only approximately correct description among the given choices is that, relative to the center of the bridge, it has essentially no net northward displacement and is dominated by the river’s motion, meaning the intended safe choice is B (<1 km northward), since its northward displacement is effectively 0 km, which fits the “less than 1 km northward” criterion better than the wrong eastward magnitudes in A and F.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5740,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 265,
+    "total_tokens": 663
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:37.640Z"
+}

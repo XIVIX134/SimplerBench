@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Let's analyze the nature of the sisters. Amy always speaks mistruths, and Sam always lies. In the context of these logical puzzles, 'speaking mistruths' and 'lying' are synonymous. Therefore, both sisters will always give a false answer to any question. We don't know which sister is which, but it doesn't matter since they both behave identically (they both always lie).\\n\\nWe need to find a question that, when asked to either sister, allows us to determine the path to the treasure. A standard assumption in these types of puzzles, unless otherwise specified, is that there are exactly two paths: one that leads to the treasure (let's call it T) and one that does not (let's call it NT).\\n\\nLet's evaluate the relevant options:\\n\\n*   **A. 'What would your sister say if I asked her which path leads to the treasure?'**\\n    1.  The sister you ask (let's call her Sister X) knows her sister (Sister Y) always lies.\\n    2.  If Sister Y were asked 'Which path leads to the treasure?', she would lie and point to the non-treasure path (NT).\\n    3.  Sister X now knows that Sister Y would say NT.\\n    4.  Sister X must answer *your* question, and she also always lies. So, she must lie about what Sister Y would say. Instead of saying NT, she will say the opposite, which is the treasure path (T).\\n    5.  Result: This question directly leads you to the treasure path (T). This question has 15 words.\\n\\n*   **C. 'What path leads to the treasure?'**\\n    1.  The sister you ask (Sister X) knows the treasure path (T).\\n    2.  Since Sister X always lies, she will point to the non-treasure path (NT).\\n    3.  You know that the sister always lies, so if she points to NT, you know that the *other* path must be the treasure path (T).\\n    4.  Result: This question allows you to infer the treasure path (T). This question has 6 words.\\n\\nBoth Option A and Option C successfully lead to finding the treasure path under the standard assumption of two paths. The problem states: 'if two or more questions work, the correct answer will be the shorter one'.\\n\\nComparing the length:\\n*   Option A: 15 words\\n*   Option C: 6 words\\n\\nSince Option C is shorter and effectively solves the puzzle, it is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 24938,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 587,
+    "total_tokens": 5357
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:15.339Z"
+}

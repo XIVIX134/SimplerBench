@@ -1,0 +1,21 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The sequence of events is critical here. First, the blue ball is thrown, then the purple ball is thrown. The crucial part is 'She then climbs to the top of a tall ladder...'. The word 'then' indicates that the previous actions (throwing the balls) are completed. Since solid balls are subject to gravity, after being thrown into the air, they will fall back down to the ground. By the time the juggler has climbed to the top of a tall ladder, both the blue and purple balls would have completed their trajectories and landed on the ground. Therefore, both balls would be at the same height (on the ground).\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 7270,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 148,
+    "total_tokens": 1565
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:57.665Z"
+}

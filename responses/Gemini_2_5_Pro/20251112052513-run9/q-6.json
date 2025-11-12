@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The scenario lists several pieces of news Jen tells John. While personal news about an ex-partner's new relationship (F), a new dog (C), or a diet (E) can be surprising or even upsetting, they are trivial compared to the announcement of a 'fast-approaching global nuclear war' delivered with 'certainty and seriousness'. In the real world, news of an impending apocalypse that threatens one's own life and the existence of all of humanity is, by any objective measure, the most devastating information a person could possibly receive. The other issues become completely irrelevant in the face of total annihilation. The question is likely a trick to make one focus on the emotional relationship drama, but the logical and most impactful news is the global catastrophe.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 26585,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 172,
+    "total_tokens": 2842
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:57.646Z"
+}

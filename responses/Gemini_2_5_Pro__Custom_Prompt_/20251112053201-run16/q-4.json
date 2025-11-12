@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"C\",\n\"explanation\": \"The puzzle states that both sisters are liars (Amy speaks mistruths, Sam lies, which are functionally the same in this context). You don't know which sister you're talking to, but it doesn't matter since they both behave the same way. Let's analyze the effective questions. Question A: 'What would your sister say if I asked her which path leads to the treasure?' Let's say Path 1 is the treasure. If you ask one sister (a liar) what her sister (also a liar) would say, the logic is as follows: The second sister would lie and point to Path 2. The first sister, knowing this, must then lie about what her sister would say, and will therefore point you to Path 1. So this question works, and the path she indicates is the correct one. Question C: 'What path leads to the treasure?' Since you are asking a liar, she will point to the wrong path. You would then know to take the other path. So this question also works. The problem states that if two or more questions work, the correct answer is the shorter one. 'What path leads to the treasure?' is significantly shorter than 'What would your sister say if I asked her which path leads to the treasure?'. Therefore, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 19463,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 290,
+    "total_tokens": 2343
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:54.099Z"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "runId": "20251112064150-run5",
+  "startedAt": "2025-11-12T06:41:50.370Z",
+  "finishedAt": "2025-11-12T06:46:36.730Z",
+  "question_count": 10,
+  "correct_count": 5,
+  "accuracy": 0.5,
+  "avg_latency_ms": 209774.3,
+  "usage_sum": {
+    "prompt_tokens": 4054,
+    "completion_tokens": 48239,
+    "total_tokens": 52293
+  },
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The problem states there are two sisters, one who speaks mistruths (Amy) and one who lies (Sam). In the context of this logic puzzle, 'speaking mistruths' and 'lying' are functionally identical; both sisters will always give a false answer. You don't know which sister you are talking to, but it doesn't matter because either one will lie.\\n\\nLet's analyze the viable options:\\n\\n*   **A. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"** This is a classic solution. The sister you ask (a liar) has to report what her sister (also a liar) would say. Her sister would point to the wrong path. Since the sister you're asking must lie about what her sister would say, she will point to the correct path. This question works.\\n\\n*   **C. \\\"What path leads to the treasure?\\\"** If you ask this question to either sister, she knows the correct path but is compelled to lie. Therefore, she will point to the wrong path. Knowing this, you can simply take the opposite path to find the treasure. This question also works.\\n\\nThe problem states, \\\"if two or more questions work, the correct answer will be the shorter one\\\".\\n\\n*   Question A has 16 words.\\n*   Question C has 6 words.\\n\\nSince both questions allow you to determine the correct path, the shorter question (C) is the correct answer according to the rules of the puzzle.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 23270,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 348,
+    "total_tokens": 2709
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:44.010Z"
+}

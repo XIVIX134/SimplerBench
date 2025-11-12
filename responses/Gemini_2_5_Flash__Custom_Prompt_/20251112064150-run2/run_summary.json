@@ -1,0 +1,20 @@
+{
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "runId": "20251112064150-run2",
+  "startedAt": "2025-11-12T06:41:50.369Z",
+  "finishedAt": "2025-11-12T06:42:44.573Z",
+  "question_count": 10,
+  "correct_count": 5,
+  "accuracy": 0.5,
+  "avg_latency_ms": 17570.4,
+  "usage_sum": {
+    "prompt_tokens": 3868,
+    "completion_tokens": 4424,
+    "total_tokens": 36310
+  },
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  }
+}

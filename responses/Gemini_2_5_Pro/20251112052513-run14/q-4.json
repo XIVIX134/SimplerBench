@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The key to this puzzle is that both sisters are liars, as a 'mistruth' is functionally the same as a lie. This is a variation of a classic logic problem. Let's analyze the question in option A: 'What would your sister say if I asked her which path leads to the treasure?'. Let's assume Path 1 leads to treasure and Path 2 does not. If you ask either sister this question, you get the same, correct answer.  \\n\\n1.  First, consider what the *other* sister would say. Since she is a liar, if asked 'Which path leads to treasure?', she would lie and point to the wrong path (Path 2). \\n2.  Now, consider the sister you are actually asking. She knows her sister would point to Path 2. So, the truthful answer to your question ('What would your sister say?') is 'She would point to Path 2'. \\n3.  However, the sister you are asking is also a liar, so she must lie. She will say the opposite of the truthful answer. The opposite of 'She would point to Path 2' is 'She would point to Path 1'. \\n\\nTherefore, no matter which sister you ask, she will point you to the correct path (Path 1). The other questions are incorrect because they either provide no information about the path, or provide information that cannot be verified.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 38699,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 320,
+    "total_tokens": 4420
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:03.680Z"
+}

@@ -1,0 +1,19 @@
+{
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "runId": "20251112052513-run6",
+  "startedAt": "2025-11-12T05:26:01.453Z",
+  "finishedAt": "2025-11-12T05:26:41.398Z",
+  "question_count": 10,
+  "correct_count": 8,
+  "accuracy": 0.8,
+  "avg_latency_ms": 22692.2,
+  "usage_sum": {
+    "prompt_tokens": 3528,
+    "completion_tokens": 2051,
+    "total_tokens": 27528
+  },
+  "parameters": {
+    "temperature": 0.7
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"The phrase 'global nuclear war' is an existential threat that vastly outweighs the personal and relationship issues listed. A rational person would be most devastated by impending worldwide catastrophe affecting all life, making wider international events the primary shock.\"}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 3388,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 64,
+    "total_tokens": 407
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:27.492Z"
+}

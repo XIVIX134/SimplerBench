@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"John and Jen are described as ex-partners, so he has no standing to be most devastated about her new relationship, diet, or dog in a normal emotional sense. The scenario implies a trick: the one thing that truly affects him is something that should have involved joint consent when they were together—getting a dog. Learning she made that kind of shared-life decision unilaterally (despite them no longer being together) is the incongruous, surprising twist and thus the intended ‘most devastating’ detail.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 2951,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 123,
+    "total_tokens": 466
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:32.608Z"
+}

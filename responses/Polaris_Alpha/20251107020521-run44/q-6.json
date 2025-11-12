@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"The key is the phrase ‘call upon ex-partner John’s return.’ Jen, on contacting him, refers to him as her ex-partner, implying she believes the relationship ended while he was away. What development most clearly and objectively implies a major permanent change that would shock him into recognizing this status change? A dog is a serious shared-life commitment that, if obtained unilaterally, signals she has moved on to making big, independent decisions about their shared future (or lack thereof). The international events and diet are external/personal, the lack of internet and sea sickness concern him not her actions, and infidelity (the escapades) is sadly more consistent with the emotional tone set—but the unexpected acquisition of a dog without prior agreement hits directly at the foundation of their partnership and future, making C the trick, and most devastating, answer.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 4166,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 190,
+    "total_tokens": 533
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:37.987Z"
+}

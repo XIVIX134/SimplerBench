@@ -1,0 +1,20 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The question describes a sequence of events. The blue ball is thrown, then the purple ball is thrown, and *then* the juggler climbs a ladder. The flight time for balls thrown one or two meters high is only a second or two. The act of climbing a 'tall ladder' would take significantly longer than this. Therefore, by the time the juggler is on the ladder (the 'now' in the question), both balls would have long since fallen back to the ground due to gravity. As both balls are on the ground, they are at the same height.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 13721,
+  "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 138,
+    "total_tokens": 1863
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:26.777Z"
+}

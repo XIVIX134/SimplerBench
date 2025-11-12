@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The⠀problem⠀asks⠀for⠀the⠀position⠀of⠀a⠀glove⠀1⠀hour⠀after⠀it⠀drops⠀from⠀a⠀car,⠀relative⠀to⠀the⠀center⠀of⠀the⠀bridge⠀where⠀it⠀dropped.⠀We⠀must⠀analyze⠀the⠀forces⠀acting⠀on⠀the⠀glove⠀after⠀it⠀leaves⠀the⠀car.⠀1.⠀**Initial⠀State:**⠀When⠀the⠀glove⠀drops,⠀it⠀has⠀the⠀car's⠀initial⠀northward⠀velocity⠀of⠀30⠀km/h.⠀2.⠀**Falling:**⠀As⠀it⠀falls⠀from⠀the⠀bridge⠀to⠀the⠀river,⠀it⠀travels⠀a⠀short⠀distance.⠀This⠀fall⠀would⠀only⠀take⠀a⠀few⠀seconds.⠀During⠀this⠀time,⠀its⠀initial⠀northward⠀velocity⠀would⠀carry⠀it⠀a⠀few⠀meters⠀north,⠀and⠀the⠀wind⠀would⠀push⠀it⠀slightly⠀west.⠀However,⠀these⠀distances⠀are⠀negligible⠀compared⠀to⠀the⠀distances⠀traveled⠀over⠀an⠀hour.⠀3.⠀**In⠀the⠀River:**⠀Once⠀the⠀water-proof⠀glove⠀hits⠀the⠀water,⠀it⠀floats.⠀The⠀drag⠀from⠀the⠀water⠀quickly⠀cancels⠀out⠀its⠀initial⠀northward⠀velocity.⠀The⠀glove's⠀motion⠀is⠀then⠀governed⠀by⠀the⠀river's⠀current⠀and⠀the⠀wind.⠀The⠀river⠀flows⠀eastward⠀at⠀5⠀km/h.⠀The⠀wind⠀blows⠀westward⠀at⠀1⠀km/h,⠀pushing⠀against⠀the⠀river's⠀flow.⠀4.⠀**Calculation:**⠀The⠀net⠀velocity⠀of⠀the⠀glove⠀in⠀the⠀water⠀is⠀the⠀sum⠀of⠀the⠀river's⠀velocity⠀and⠀the⠀wind's⠀velocity.⠀Net⠀Velocity⠀=⠀5⠀km/h⠀(East)⠀-⠀1⠀km/h⠀(West)⠀=⠀4⠀km/h⠀(Eastward).⠀5.⠀**Final⠀Position:**⠀After⠀1⠀hour,⠀the⠀glove's⠀displacement⠀is:⠀Distance⠀=⠀Speed⠀×⠀Time⠀=⠀4⠀km/h⠀×⠀1⠀h⠀=⠀4⠀km.⠀Since⠀the⠀net⠀velocity⠀is⠀eastward,⠀the⠀glove⠀will⠀be⠀approximately⠀4⠀km⠀eastward⠀from⠀where⠀it⠀landed,⠀which⠀was⠀directly⠀below⠀the⠀center⠀of⠀the⠀bridge.⠀The⠀car's⠀continued⠀travel⠀northward⠀(30⠀km)⠀is⠀a⠀distractor;⠀it⠀describes⠀the⠀car's⠀position,⠀not⠀the⠀glove's.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 32381,
+  "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 695,
+    "total_tokens": 4216
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:29.987Z"
+}

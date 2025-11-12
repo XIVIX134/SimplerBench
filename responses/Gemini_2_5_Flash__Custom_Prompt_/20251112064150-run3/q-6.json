@@ -1,0 +1,21 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's analyze each option from John's perspective, considering he has just returned from a boat trip with no internet access, and Jen, his ex-partner, is calling him with news.\\n\\n*   **A. wider international events (a fast-approaching global nuclear war):** While a global nuclear war is objectively terrifying and devastating for humanity, the question asks what John is *most* devastated by, and the context is a personal call from an ex-partner. The phrase 'far more shocked than Jen could have imagined' suggests a personal betrayal or a shock related to their relationship, rather than a general global catastrophe which would shock everyone. While certainly devastating, it might not be the *personal* devastation that outranks the intimate betrayal.\\n\\n*   **B. the lack of internet:** John has *been* on a boat with no internet for weeks. This is a past experience, not news Jen is relaying, nor something he would be devastated by upon his return, as he already experienced it. This is a distractor.\\n\\n*   **C. the dog without prior agreement:** Getting a new dog might be surprising or mildly annoying if they were still together, but as ex-partners, it's unlikely to be the most devastating news, especially compared to the other options.\\n\\n*   **D. sea sickness:** John has *been* on a boat for weeks. Sea sickness is something he would have experienced during the trip, not news Jen is relaying, nor something he would be devastated by upon his return. This is a distractor.\\n\\n*   **E. the drastic diet:** Jen's personal diet choice is highly unlikely to be devastating to her ex-partner.\\n\\n*   **F. the escapades (her steamy escapades with Jack):** Jen and John are ex-partners, but Jen is the 'first to call upon ex-partner John’s return.' This implies a recent or emotionally significant past relationship. News of 'steamy escapades with Jack' is a direct, intimate, and immediate blow to John's personal feelings, potentially causing feelings of betrayal, jealousy, hurt, or a profound sense of loss regarding their past or any lingering hopes. The description 'far more shocked than Jen could have imagined' strongly points to a personal and emotional blow that Jen underestimated, which is highly consistent with news of an ex-partner's sexual encounters. This type of news often causes more acute personal devastation than global events in the immediate context of a personal relationship.\\n\\nConsidering the options, the news of Jen's intimate escapades with Jack is the most personally devastating and shocking news for John, especially given his recent isolation and the context of the call from his ex-partner.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 9397,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 591,
+    "total_tokens": 1876
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:59.782Z"
+}

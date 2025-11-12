@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The glove drops from the center of the bridge (the origin for relative positioning). Once the waterproof glove is floating in the river, its horizontal velocity is determined by the river current and the wind acting upon it. The initial northward velocity (30 km/h from the car) is quickly dissipated by the water drag over the 1-hour timeframe, meaning the northward displacement is negligible.\\n\\nWe calculate the net eastward velocity ($V_{net}$):\\n$V_{river} = 5\\\\text{ km/h East}$\\n$V_{wind} = 1\\\\text{ km/h West}$ (or $-1\\\\text{ km/h East}$)\\n\\n$V_{net} = V_{river} + V_{wind} = 5\\\\text{ km/h} - 1\\\\text{ km/h} = 4\\\\text{ km/h East}$.\\n\\nThe time elapsed is 1 hour ($T=1\\\\text{ h}$). \\n\\nDisplacement ($D$) = $V_{net} \\\\times T = 4\\\\text{ km/h} \\\\times 1\\\\text{ h} = 4\\\\text{ km Eastward}$.\\n\\nTherefore, the glove is approximately 4 km eastward relative to the center of the bridge.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 15499,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 296,
+    "total_tokens": 3458
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:59:41.501Z"
+}

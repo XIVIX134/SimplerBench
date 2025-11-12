@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem is a test of physics and careful reading. A stack of five sandwiches without any binding agent (like sauce) is held together only by gravity and minimal friction. When Agatha tapes the top surface of the uppermost sandwich to her walking stick and lifts it, the adhesion between the sandwiches is not strong enough to lift the entire stack. Only the top sandwich would be lifted. However, the question hinges on the term 'whole sandwiches'. Duct tape applied to a 'fresh' (implying soft) bread slice would likely rip the bread when lifted, leaving the top sandwich incomplete. The piece of bread that travels to Room B is not a whole sandwich, and the remainder of the top sandwich left in Room A is also not whole. Therefore, only the four untouched sandwiches at the bottom of the original stack remain as 'whole sandwiches' in Room A, and there are zero 'whole sandwiches' in Room B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 32007,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 203,
+    "total_tokens": 4076
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:45.076Z"
+}

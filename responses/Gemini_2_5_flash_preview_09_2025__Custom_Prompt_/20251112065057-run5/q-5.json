@@ -1,0 +1,21 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\"final_answer\": \"B\",\n\"explanation\": \"Despite\\\\u2800the\\\\u2800recent\\\\u2800emotional\\\\u2800conflict\\\\u2800and\\\\u2800the\\\\u2800permanent\\\\u2800storage\\\\u2800of\\\\u2800the\\\\u2800texts,\\\\u2800the\\\\u2800situation\\\\u2800is\\\\u2800a\\\\u2800life-or-death\\\\u2800emergency\\\\u2800requiring\\\\u2800immediate\\\\u2800CPR.\\\\u2800As\\\\u2800Peter's\\\\u2800best\\\\u2800friend\\\\u2800and\\\\u2800the\\\\u2800only\\\\u2800person\\\\u2800present,\\\\u2800Paul's\\\\u2800moral\\\\u2800and\\\\u2800instinctual\\\\u2800priority\\\\u2800will\\\\u2800be\\\\u2800to\\\\u2800save\\\\u2800Peter's\\\\u2800life.\\\\u2800The\\\\u2800distractor\\\\u2800(the\\\\u2800text\\\\u2800exchange)\\\\u2800is\\\\u2800irrelevant\\\\u2800to\\\\u2800the\\\\u2800immediate\\\\u2800need\\\\u2800for\\\\u2800resuscitation.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 8592,
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 408,
+    "total_tokens": 1466
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:05.823Z"
+}

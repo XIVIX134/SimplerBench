@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"John and Jen are ex-partners, so the cheating aspect no longer directly betrays a current relationship, and wider events or diets are more abstract. The detail most likely to shock and devastate him is that she made a significant, shared-life-type decision—getting a bouncy new dog—without any prior agreement, highlighting their changed relationship and exclusion from decisions that once would have involved him.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 2811,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 98,
+    "total_tokens": 441
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:39.184Z"
+}

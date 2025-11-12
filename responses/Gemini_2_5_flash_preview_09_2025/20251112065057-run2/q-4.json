@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The puzzle states that Amy 'always speaks mistruths' and Sam 'always lies.' In logic puzzles, unless specified otherwise, these terms typically mean both sisters always state a falsehood (they are both liars). Since both sisters behave identically (they always lie), we need a question whose inverse answer reveals the truth about the treasure path (T).\\n\\nOption C: 'What path leads to the treasure?'\\nIf asked, the sister (being a liar) will point to the path that is NOT the treasure path (F). By taking the other path, you successfully find the treasure (T).\\n\\nOption A: 'What would your sister say if I asked her which path leads to the treasure?'\\nIf asked, the other sister (O, a liar) would point to F. The sister being asked (S, also a liar) must lie about what O would say. Therefore, S would point to T (the correct path). This also works.\\n\\nSince both C and A successfully identify the treasure path, the instructions require selecting the shorter question. Question C is significantly shorter than Question A. Therefore, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 9470,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 259,
+    "total_tokens": 1965
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:06.697Z"
+}

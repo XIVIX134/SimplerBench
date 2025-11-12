@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"The passage highlights that John is carefree and just spent weeks offline on a boat, so he’s unlikely to be most devastated by global nuclear war news (too big/remote), the lack of internet (already endured), seasickness, or a diet change. The cheating (escapades) is strongly emotional, but the trick here is that she also got a dog without prior agreement—this is a tangible, personal, long-term responsibility and commitment that affects him directly and unexpectedly. Given the puzzle’s wordplay emphasis and real-world relationship dynamics, the unapproved dog is framed as the most shocking blow.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 5072,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 140,
+    "total_tokens": 483
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:25.902Z"
+}

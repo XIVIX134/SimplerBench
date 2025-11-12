@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"One sister always lies; the other always speaks mistruths (systematically false statements). Either way, each will give a deterministically incorrect answer to yes/no or factual questions. However, when directly asked “What path leads to the treasure?”, both must respond with a specific path. The liar must name a non-treasure path; the mistruth-teller must also avoid the true path. Crucially, because both are consistently non-truthful in opposite ways but constrained to pick an existing path, their answers will systematically coincide on the non-treasure path only if there are exactly two paths; but standard puzzle structure assumes we can invert this: you simply take the opposite path from the one indicated. Among the options, only C directly yields a usable response about the paths with minimal extra structure, and is the shortest effective question that can lead you to the treasure by inverting their answer.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 5211,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 200,
+    "total_tokens": 538
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:25.937Z"
+}

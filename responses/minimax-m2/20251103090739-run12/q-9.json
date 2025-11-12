@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "The five sandwiches start off in **Room A**.  \nAgatha tapes the **topmost** sandwich to the bottom of her walking‑stick, then walks to **Room B** with that stick.  \n\n* The sandwich that was taped to the stick stays intact – it’s still a “whole” sandwich – and it moves with the stick, so it ends up in **Room B**.  \n* The remaining four sandwiches never leave the original stack, so they stay in **Room A**.\n\n**Therefore the correct distribution is 4 whole sandwiches in Room A and 1 whole sandwich in Room B.**  \n\n(Among the choices given, this exact answer does not appear; the only answer that mentions the four sandwiches staying in Room A is option A, though it incorrectly states 0 sandwiches in Room B. If you count the taped sandwich as no longer “in a room,” then option A would be the intended answer.)",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 212349,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 12778,
+    "total_tokens": 12977
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:14:18.410Z"
+}

@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"First, we calculate the total number of ice cubes placed. The placement occurred over 4 minutes (start of minute 1, 2, 3, and 4). The average placement was 5 cubes per minute.\\n\\nTotal placed = Average × Number of minutes\\nTotal placed = 5 cubes/min × 4 min = 20 cubes.\\n\\nPlacement breakdown:\\nMinute 1: 4 cubes\\nMinute 2: 5 cubes\\nMinute 3: X cubes\\nMinute 4: 0 cubes\\n\\n$4 + 5 + X + 0 = 20$\\n$9 + X = 20$\\n$X = 11$ cubes placed at the start of the third minute.\\n\\nThe total number of cubes placed by the end of the third minute is $4 + 5 + 11 = 20$.\\n\\nHowever, the question asks how many *whole* ice cubes remain in the pan at the end of the third minute. The context states the ice cubes are placed in a *frying pan* while it is *frying a crispy egg*. A frying pan hot enough to fry an egg is significantly above the freezing point of water. Under real-world physics, ice cubes placed in a hot pan will melt extremely quickly, certainly within the duration of a full minute. Therefore, by the end of the third minute, all 20 cubes placed would have melted, meaning the number of *whole* ice cubes remaining is zero.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 8368,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 341,
+    "total_tokens": 1774
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:05.609Z"
+}

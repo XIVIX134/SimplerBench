@@ -1,0 +1,29 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"John\\u2800is\\u2800likely\\u2800most\\u2800devastated\\u2800by\\u2800the\\u2800steamy\\u2800escapades\\u2800because,\\u2800as\\u2800an\\u2800ex-partner,\\u2800hearing\\u2800about\\u2800Jen's\\u2800romantic\\u2800involvement\\u2800with\\u2800Jack\\u2800is\\u2800a\\u2800personal\\u2800and\\u2800emotional\\u2800blow,\\u2800which\\u2800often\\u2800trumps\\u2800even\\u2800global\\u2800events\\u2800like\\u2800nuclear\\u2800war\\u2800in\\u2800terms\\u2800of\\u2800immediate\\u2800devastation.\\u2800The\\u2800other\\u2800options\\u2800are\\u2800distractors:\\u2800A\\u2800(wider\\u2800international\\u2800events)\\u2800is\\u2800serious\\u2800but\\u2800abstract,\\u2800B\\u2800(lack\\u2800of\\u2800internet)\\u2800is\\u2800irrelevant\\u2800upon\\u2800return,\\u2800C\\u2800(the\\u2800dog)\\u2800is\\u2800minor\\u2800for\\u2800ex-partners,\\u2800D\\u2800(sea\\u2800sickness)\\u2800is\\u2800unrelated\\u2800to\\u2800the\\u2800news,\\u2800and\\u2800E\\u2800(the\\u2800diet)\\u2800is\\u2800trivial.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 209572,
+  "usage": {
+    "prompt_tokens": 400,
+    "completion_tokens": 4900,
+    "total_tokens": 5300,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4512
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 16
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:45:20.057Z"
+}

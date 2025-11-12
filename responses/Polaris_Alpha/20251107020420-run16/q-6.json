@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"The scenario is framed as a trick: the obvious emotional answer is her escapades (F), but the question emphasizes wordplay and real-world distractors. John has been “care-free,” suggesting he wasn’t deeply invested or is used to independence, and Jen calls him immediately on his return to share multiple dramatic updates. Among them, the dog “without prior agreement” implies an unexpected shared-life type commitment decision, typically more jarring for someone who values autonomy and routine than her diet or even her brief hookup while they were apart. The dog represents a concrete, long-term responsibility sprung on him, making it the most plausibly devastating in context.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 5249,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 149,
+    "total_tokens": 492
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.092Z"
+}

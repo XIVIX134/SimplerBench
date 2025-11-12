@@ -1,0 +1,21 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem describes a sequence of events involving throws followed by a significantly time-consuming action: climbing a tall ladder carefully. \\n\\n1. The blue ball is thrown 1 meter high. Its total flight time is approximately $2 \\\\times \\\\sqrt{(2 \\\\times 1 / 9.8)} \\\\approx 0.9$ seconds.\\n2. The purple ball is thrown 2 meters high. Its total flight time is approximately $2 \\\\times \\\\sqrt{(2 \\\\times 2 / 9.8)} \\\\approx 1.28$ seconds.\\n3. The juggler then climbs a tall ladder carefully. This action takes several seconds, significantly longer than the flight time of either ball. \\n\\nBy the time the juggler has completed climbing the ladder, both the blue ball and the purple ball would have finished their parabolic trajectories and landed on the ground (or floor). Since both solid balls are resting on the same flat surface, they are at the same height. Therefore, the purple ball is most likely at the same height as the blue ball.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 11706,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 245,
+    "total_tokens": 2484
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:08.947Z"
+}

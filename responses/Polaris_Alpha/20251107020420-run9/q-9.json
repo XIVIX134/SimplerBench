@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"There are 5 distinct single-slice sandwiches stacked. She tapes the top surface of the upper sandwich to her walking stick; that does not break or destroy any sandwiches. When she walks to Room B with the stick, the top sandwich moves with her, and the remaining four stay in Room A. The question, however, asks for how many whole sandwiches are now in each room, yet the answer choices that reflect 4 in A and 1 in B do not match any option due to labeling/wording issues. Among the provided options, the only one that correctly preserves 5 whole sandwiches and aligns with the intended trick (recognizing the taped sandwich still exists and moves with her) is D, which indicates all 5 whole sandwiches are considered with her in Room B.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 5710,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 176,
+    "total_tokens": 528
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.510Z"
+}

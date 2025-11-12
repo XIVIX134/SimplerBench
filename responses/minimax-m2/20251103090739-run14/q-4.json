@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "**Answer: A – “What would your sister say if I asked her which path leads to the treasure?”**\n\n**Why this works (and the others don’t):**\n\n| Choice | What it asks | What the answer tells you | Does it guarantee the right road? |\n|--------|--------------|--------------------------|-----------------------------------|\n| **A** | “What would your sister say if I asked her which path leads to the treasure?” | The answer you get is *always* the **wrong** road (the liar will give the opposite of the truth, and the truth‑teller will truthfully report that the liar would give the opposite). By taking the *other* road you are guaranteed to reach the treasure. | **Yes** – no matter which sister you address. |\n| B | “What is your sister’s name?” | You learn a name, but you have no way of linking that name to a truth‑teller or a liar, and nothing about the path. | No. |\n| C | “What path leads to the treasure?” | The truth‑teller will point correctly, the liar will point incorrectly. Since you don’t know who you are talking to, you can’t trust the answer. | No. |\n| D | “What path do you think I will take, if you were to guess?” | Both sisters could give a random or deceptive guess; the answer does not reveal the correct road. | No. |\n| E | “What is in the treasure?” | You learn the treasure’s contents, not its location. | No. |\n| F | “What is your sister’s number?” | Returns a number that is unrelated to the path. | No. |\n\n**How to use answer A**\n\n1. Ask either sister:  \n   *“What would your sister say if I asked her which path leads to the treasure?”*  \n2. Whatever road she names, **take the opposite road**.  \n   - If she’s the truth‑teller, she will truthfully tell you the liar’s false answer.  \n   - If she’s the liar, she will lie about what the truth‑teller would have said.  \n   In both cases the answer is the wrong road, so the other road is the correct one.\n\nThus only option **A** guarantees you will find the treasure with a single question, and it’s the shortest among the viable options.",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 48033,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 2548,
+    "total_tokens": 2734
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:12:18.721Z"
+}

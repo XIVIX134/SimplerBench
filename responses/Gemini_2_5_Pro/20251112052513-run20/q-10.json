@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's break down the motion of the glove into its components, relative to the center of the bridge where it was dropped.\\n\\n1.  **Initial State:** The glove drops from the car at the center of the bridge. At that moment, it has the car's northward velocity (30 km/h) but then it begins to fall. The problem asks for its position 1 hour later.\\n\\n2.  **Vertical Motion:** The glove falls from the bridge into the river. This fall takes only a few seconds. The height of the bridge is not given, but it is not needed for the final calculation over a 1-hour period.\\n\\n3.  **North-South Motion:** The glove only moves northward during the brief time it is falling from the bridge to the water. Assuming a fall of a few seconds, it would travel a few dozen meters north. Once it hits the water, its northward motion ceases, as the river flows eastward. Therefore, its final northward position is negligible (a few meters), which is consistent with option B, but this is not the most complete description of its location.\\n\\n4.  **East-West Motion:** This is the dominant component of the glove's motion. The glove is in the river for almost the entire hour.\\n    *   The river current pushes the glove eastward at 5 km/h.\\n    *   Simultaneously, the wind blows westward at 1 km/h. For an object floating on the surface, the wind will exert a force that opposes the river's current.\\n    *   In this type of physics problem, the simplest and most common interpretation is to find the net velocity by directly subtracting the opposing speeds.\\n    *   Net eastward velocity = (River's eastward velocity) - (Wind's westward velocity)\\n    *   Net eastward velocity = 5 km/h - 1 km/h = 4 km/h.\\n\\n5.  **Final Position Calculation:**\\n    *   Over the course of 1 hour, the glove travels eastward at a net speed of 4 km/h.\\n    *   Distance = Speed × Time\\n    *   Distance = 4 km/h × 1 h = 4 km.\\n    *   The final position of the glove is approximately 4 km east of the center of the bridge, and a negligible distance to the north.\\n\\n6.  **Evaluating the Options:**\\n    *   A. 4km eastward: This matches our calculation perfectly.\\n    *   B. <1 km northward: While true, it ignores the primary (eastward) displacement of 4 km.\\n    *   C, D, E: These are incorrect. The 30 km/h speed of the car is a distractor; it describes the car's location, not the glove's.\\n    *   F. 5 km+ eastward: This is incorrect because the westward wind would slow the glove's eastward travel, resulting in a distance less than 5 km.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 53276,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 669,
+    "total_tokens": 7077
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:29:14.167Z"
+}

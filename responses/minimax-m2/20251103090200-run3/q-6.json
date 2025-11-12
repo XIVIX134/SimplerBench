@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "The scenario describes Jen calling her ex-partner John after his return from a boat trip with no internet access. Jen relays several pieces of news with certainty and seriousness: her drastic Keto diet, a new bouncy dog acquired without prior agreement, a fast-approaching global nuclear war, and her escapades with Jack. John is portrayed as being far more shocked and devastated than Jen anticipated.\n\n- **Option A (wider international events)**: Refers to the nuclear war. While this is shocking on a global scale, it is not personally devastating to John, as it does not directly affect his emotions or relationship history.\n- **Option B (the lack of internet)**: This is not part of Jen's relayed news; it is John's situation, so it cannot be a source of shock based on Jen's call.\n- **Option C (the dog without prior agreement)**: While Jen's new dog might be surprising or a point of contention, especially given the lack of prior agreement, it is not as emotionally devastating as other options and seems less central to the emotional impact.\n- **Option D (sea sickness)**: This is not mentioned in Jen's news, so it cannot be the cause of John's shock.\n- **Option E (the drastic diet)**: Jen's Keto diet is personal but not devastating; it reflects a lifestyle choice with no direct emotional or relational consequence for John.\n- **Option F (the escapades)**: Jen's \"steamy escapades\" with Jack are directly tied to her past relationship with John. As an ex-partner, learning about Jen moving on with someone new, especially given the \"last but not least\" placement in Jen's news, is personally devastating. Jen likely expected John to be most shocked by the global nuclear war (Option A), but John is more profoundly affected by this personal betrayal, which aligns with him being \"far more shocked than Jen could have imagined.\"\n\nThus, John is most devastated by the escapades.\n\nThe answer is F.",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 53431,
+  "usage": {
+    "prompt_tokens": 190,
+    "completion_tokens": 3472,
+    "total_tokens": 3662
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:02:54.189Z"
+}

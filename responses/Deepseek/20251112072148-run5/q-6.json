@@ -1,0 +1,28 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"John is likely most devastated by the steamy escapades because, even though they are ex-partners, he may still have unresolved feelings or emotional attachments. The personal and intimate nature of Jen's activities with Jack would likely cause more shock and devastation than the other news, such as the nuclear war (which is impersonal), the dog (which might be a minor issue), the diet (less significant), or his own circumstances like lack of internet or sea sickness (which are not new information from Jen). The phrase 'far more shocked than Jen could have imagined' suggests that Jen expected him to be concerned about larger issues like nuclear war, but the personal betrayal hits harder.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 258628,
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 6016,
+    "total_tokens": 6381,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5865
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 45
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T07:26:06.729Z"
+}

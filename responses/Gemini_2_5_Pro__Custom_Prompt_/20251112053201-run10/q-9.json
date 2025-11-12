@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀problem⠀describes⠀a⠀stack⠀of⠀5⠀sandwiches⠀that⠀are⠀'cold,⠀fresh'⠀and⠀have⠀'no⠀sauces⠀or⠀condiments'.⠀This⠀description⠀is⠀a⠀clue⠀that⠀the⠀sandwiches⠀are⠀not⠀sticky⠀and⠀will⠀not⠀adhere⠀to⠀each⠀other.⠀When⠀Agatha⠀lifts⠀the⠀uppermost⠀sandwich,⠀which⠀is⠀stuck⠀to⠀her⠀walking⠀stick,⠀the⠀other⠀four⠀sandwiches⠀will⠀remain⠀on⠀the⠀stack⠀in⠀Room⠀A⠀due⠀to⠀gravity.⠀This⠀eliminates⠀options⠀C,⠀D,⠀and⠀E.⠀The⠀next⠀step⠀is⠀her⠀walk⠀to⠀Room⠀B.⠀Duct⠀tape⠀does⠀not⠀stick⠀reliably⠀to⠀a⠀porous,⠀crumbly,⠀or⠀potentially⠀moist⠀surface⠀like⠀fresh⠀bread.⠀The⠀most⠀plausible⠀'trick'⠀in⠀this⠀riddle⠀is⠀that⠀the⠀sandwich⠀falls⠀off⠀the⠀walking⠀stick⠀during⠀the⠀walk⠀from⠀Room⠀A⠀to⠀Room⠀B.⠀Therefore,⠀the⠀sandwich⠀does⠀not⠀arrive⠀in⠀Room⠀B.⠀The⠀final⠀count⠀is⠀4⠀whole⠀sandwiches⠀remaining⠀in⠀Room⠀A,⠀and⠀0⠀whole⠀sandwiches⠀in⠀Room⠀B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 46981,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 358,
+    "total_tokens": 5778
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:14.981Z"
+}

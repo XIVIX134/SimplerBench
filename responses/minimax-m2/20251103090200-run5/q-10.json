@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove drops from the car when it is halfway over the bridge, which is at the center of the bridge. At this point, the glove has the car's horizontal velocity of 30 km/h north. However, the fall time is short (approximately 1.43 seconds for a 10 m height), and the horizontal displacement during the fall is negligible compared to the distances involved after 1 hour. The glove lands in the river, as it is a waterproof glove and the bridge is over the river.\n\nAfter landing, the glove moves with the river current, which flows eastward at 5 km/h. The wind, blowing westward at 1 km/h, is slow and does not significantly affect the glove's motion in the water, as the river current dominates. Therefore, the glove's horizontal velocity after landing is 5 km/h eastward.\n\nAfter 1 hour, the glove has moved 5 km east from the landing point. Since the landing point is approximately at the center of the bridge (as the displacement during the fall is small), the glove is approximately 5 km eastward from the center of the bridge.\n\nThe options are evaluated as follows:\n- A. 4km eastward: Incorrect, as the displacement is 5 km east.\n- B. <1 km northward: Incorrect, as there is no significant northward displacement after landing.\n- C. >30km away north-westerly: Incorrect, as the displacement is 5 km east, not over 30 km.\n- D. 30 km northward: Incorrect, as the glove is not with the car and moves eastward.\n- E. >30km away north-easterly: Incorrect, as the displacement is 5 km east, not over 30 km.\n- F. 5 km+ eastward: Correct, as the glove is 5 km east, and \"5 km+ eastward\" can be interpreted as at least 5 km in the eastward direction.\n\nFinal Answer: F",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 199258,
+  "usage": {
+    "prompt_tokens": 268,
+    "completion_tokens": 12544,
+    "total_tokens": 12812
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:05:20.017Z"
+}

@@ -1,0 +1,29 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"When the glove drops from the car at the center of the bridge, it falls into the river below. The river flows east at 5 km/h, and this current dominates the glove's motion after the initial fall, as any initial northward velocity from the car is quickly dissipated by water drag. The wind blowing west at 1 km/h has a negligible effect on the glove in the water, as wind drift for a small object like a glove is minimal compared to the river current. After 1 hour, the glove has drifted approximately 5 km east from the drop point (center of the bridge), making option F the most accurate, as '5 km+' eastward closely matches this displacement.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 339723,
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 8060,
+    "total_tokens": 8510,
+    "prompt_tokens_details": {
+      "cached_tokens": 448
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7902
+    },
+    "prompt_cache_hit_tokens": 448,
+    "prompt_cache_miss_tokens": 2
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:38:59.296Z"
+}

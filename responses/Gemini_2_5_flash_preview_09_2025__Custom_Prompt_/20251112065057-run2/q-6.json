@@ -1,0 +1,21 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"F\",\n\"explanation\": \"John's⠀shock⠀is⠀described⠀as⠀\\\"far⠀more\\\"⠀than⠀Jen⠀could⠀have⠀imagined.⠀While⠀nuclear⠀war⠀(A)⠀is⠀objectively⠀catastrophic,⠀Jen⠀would⠀expect⠀a⠀severe⠀ reaction⠀to⠀that.⠀Infidelity⠀(F),⠀however,⠀destroys⠀personal⠀trust⠀and⠀the⠀shared⠀future.⠀Jen,⠀the⠀guilty⠀party,⠀likely⠀underestimated⠀the⠀depth⠀of⠀John's⠀devastation⠀regarding⠀the⠀betrayal,⠀making⠀it⠀the⠀source⠀of⠀the⠀unexpectedly⠀intense⠀shock.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 10901,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 170,
+    "total_tokens": 2362
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:08.121Z"
+}

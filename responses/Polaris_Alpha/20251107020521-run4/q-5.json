@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"F\",\"explanation\":\"The question emphasizes Paul’s fixation on his cloud-stored texts and a past verbal attack over Peter’s expensive Pokémon collection, suggesting he is preoccupied with that history at a critical moment. The phrasing “will [ _ ] help Peter” plus the distractor of permanent text storage implies he hesitates and overthinks rather than acting promptly or decisively. Among the options, “ponder deeply over whether to” best fits this over-intellectualized, conflicted reaction.\"}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 3952,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 114,
+    "total_tokens": 401
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:27.277Z"
+}

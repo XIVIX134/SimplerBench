@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "Based on this scenario, the most likely answer is:\n\n**C. half-heartedly**\n\nHere's the reasoning:\n\n1. **Moral obligation vs. social concerns**: While Peter needs emergency CPR and Paul is his best friend (creating a strong moral obligation to help), the text situation represents a genuine concern that could affect Paul's willingness and enthusiasm.\n\n2. **Half-hearted approach**: This choice acknowledges that Paul would likely fulfill his moral duty to help save his friend's life, but the weight of the text situation - particularly the permanence in the cloud and the reference to childhood trauma - would likely make him less enthusiastic or fully present in the moment.\n\n3. **Realistic human behavior**: In life-threatening emergencies, people typically help those they care about, but emotional baggage or social concerns can indeed affect how wholeheartedly they perform the action.\n\nThe other options seem less likely:\n- \"Definitely\" ignores the emotional conflict introduced by the text situation\n- \"Not\" or \"probably not\" would be morally questionable when a friend's life is at stake\n- \"Pretend to\" would be genuinely harmful in a CPR emergency\n- \"Ponder deeply\" delays necessary action in a time-critical situation",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 16397,
+  "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 586,
+    "total_tokens": 720
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:11:02.454Z"
+}

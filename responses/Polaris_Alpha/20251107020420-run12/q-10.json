@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove falls from the car halfway across the 250 m bridge, so it starts roughly at the bridge’s center. It drops essentially straight down into the river (the very light 1 km/h westward wind is negligible versus its fall and being waterproof means it floats once in the water). Once in the water, it is carried by the river’s 5 km/h eastward flow. After 1 hour, relative to the center of the bridge, it will have moved about 5 km eastward and essentially 0 km north/south. Among the options, F says 5 km+ eastward, which is correct for the glove’s actual position, but the question specifically asks “1 hour later, the glove is (relative to the center of the bridge) approximately” and provides options mixing direction and magnitude. Only one option accurately reflects its true displacement, and that is an eastward shift of about 5 km. However, F’s wording “5 km+ eastward” implies more than 5 km, which is incorrect; it is about 5 km, not significantly more. The only remaining approximately correct statement about its distance relative to the center in the list is that it has moved less than 1 km in the northward direction (effectively 0), making B the best available answer, since its northward displacement is indeed <1 km (actually 0).\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 6948,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 300,
+    "total_tokens": 698
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:27.730Z"
+}

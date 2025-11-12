@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"Let's track the fruits and who eats them:\\n\\n1.  **Initial fruits on the shelf:**\\n    *   Green apple (green)\\n    *   Red pear (red)\\n    *   Pink peach (pink)\\n\\n2.  **New fruits added:**\\n    *   Yellow banana (yellow) is placed underneath the pink peach.\\n    *   Purple plum (purple) is placed on top of the pink peach.\\n\\n3.  **Total fruits now available:**\\n    *   Green apple\\n    *   Red pear\\n    *   Pink peach\\n    *   Yellow banana\\n    *   Purple plum\\n    (A total of 5 fruits)\\n\\n4.  **The red-scarfed boy eats the red pear.**\\n    *   Fruits remaining: Green apple, Pink peach, Yellow banana, Purple plum. (4 fruits)\\n\\n5.  **The green-scarfed boy eats the green apple and three other fruits.**\\n    *   He eats the Green apple (1 fruit).\\n    *   After eating the green apple, there are exactly three other fruits remaining: Pink peach, Yellow banana, and Purple plum.\\n    *   Therefore, the green-scarfed boy eats the Green apple, Pink peach, Yellow banana, and Purple plum.\\n\\n6.  **Fruits remaining after both boys eat:**\\n    *   The red pear is eaten by the red-scarfed boy.\\n    *   The green apple, pink peach, yellow banana, and purple plum are all eaten by the green-scarfed boy.\\n    *   All 5 fruits are now gone from the shelf.\\n\\n7.  **What will the pink-scarfed boy do?**\\n    *   Since all fruits have been eaten by the other two boys, there are no fruits left for the pink-scarfed boy to eat.\\n\\nTherefore, the pink-scarfed boy will eat no fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 8210,
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 449,
+    "total_tokens": 1900
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:58.627Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The problem states there are two sisters, Amy who 'always speaks mistruths' and Sam who 'always lies'. In the context of a logic puzzle with a binary choice (one path to treasure, one not), a 'mistruth' is functionally identical to a 'lie'. Therefore, the puzzle is about two sisters who both always lie. You don't need to know which is which. The goal is to ask one question to find the path to the treasure, and if multiple questions work, the shorter one is correct.\\n\\nLet's analyze the relevant options:\\n\\nOption C: \\\"What path leads to the treasure?\\\"\\nIf you ask this question to either sister, she is a liar. She knows the correct path to the treasure. Because she must lie, she will point you to the wrong path. By knowing this, you can simply take the other path to find the treasure. This question successfully allows you to find the correct path.\\n\\nOption A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\nThis is a classic logic puzzle question. Let's analyze it in the two-liar scenario.\\n1. You ask Sister 1 (a liar) this question.\\n2. You are asking what Sister 2 (also a liar) would say.\\n3. If you were to ask Sister 2 \\\"Which path leads to the treasure?\\\", she would lie and point to the wrong path.\\n4. Therefore, the truthful answer to your question to Sister 1 is \\\"My sister would point to the wrong path.\\\"\\n5. However, Sister 1 is a liar, so she must lie about what her sister would say. The lie of \\\"she would point to the wrong path\\\" is to point to the correct path.\\nSo, this question also works, as the sister will point directly to the treasure.\\n\\nComparing A and C:\\nBoth questions work to determine the correct path. The prompt specifies that \\\"if two or more questions work, the correct answer will be the shorter one.\\\"\\n- Question A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\" (16 words)\\n- Question C: \\\"What path leads to the treasure?\\\" (5 words)\\n\\nQuestion C is significantly shorter than question A. Therefore, according to the rules of the puzzle, C is the correct answer. The other options (B, D, E, F) do not provide information about the correct path.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 40796,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 550,
+    "total_tokens": 4979
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:53.845Z"
+}

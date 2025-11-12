@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "To determine which path leads to the treasure when one sister (Amy) always lies and the other (Sam) always tells the truth, but you don't know which is which, you need to ask a question that accounts for the possibility of talking to either a truth-teller or a liar. The question should reliably point to the correct path regardless of who you ask.\n\n- **Option A: \"What would your sister say if I asked her which path leads to the treasure?\"**  \n  This question works for both cases:  \n  - If you ask the truth-teller (Sam), she knows her sister (Amy, the liar) would point to the wrong path, so she truthfully reports this. The path she mentions is wrong, so you take the opposite path.  \n  - If you ask the liar (Amy), she knows her sister (Sam, the truth-teller) would point to the correct path, but since she lies, she reports the wrong path instead. Again, the path she mentions is wrong, so you take the opposite path.  \n  In both scenarios, the answer indicates the wrong path, so choosing the opposite leads to the treasure.\n\n- **Option B: \"What is your sister’s name?\"**  \n  This question only provides information about the sister's identity (e.g., confirming who is the liar), but it does not give any information about which path leads to the treasure. Therefore, it is insufficient by itself.\n\n- **Option C: \"What path leads to the treasure?\"**  \n  If you ask this to the truth-teller, she points to the correct path. If you ask the liar, she points to the wrong path. However, since you don't know who you are talking to, you cannot trust the answer to determine the correct path reliably.\n\n- **Option D: \"What path do you think I will take, if you were to guess?\"**  \n  This question is ambiguous and unreliable:  \n  - If asked to the truth-teller, she might believe you will take the correct path and report it.  \n  - If asked to the liar, she might believe you will take the correct path but lie about her belief, reporting the wrong path.  \n  Taking the reported path or its opposite does not consistently lead to the correct path, so this question is ineffective.\n\n- **Option E: \"What is in the treasure?\"**  \n  This question provides no information about which path leads to the treasure and is irrelevant to solving the puzzle.\n\n- **Option F: “What is your sister’s number?”**  \n  This question also provides no information about the treasure path and is irrelevant.\n\nOnly option A reliably determines the correct path by causing the sister to indicate the wrong path, allowing you to choose the opposite. Since only one question works, the answer is A.\n\nFinal Answer: A",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 83355,
+  "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 5223,
+    "total_tokens": 5439
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:03:24.111Z"
+}

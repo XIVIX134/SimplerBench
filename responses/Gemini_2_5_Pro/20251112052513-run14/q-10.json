@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The problem asks for the approximate position of the glove 1 hour after it drops from the car. Let's break down the glove's motion.\\n1.  **The Drop:** The car is halfway over the 250m bridge, so the glove drops from the exact center of the bridge. At the moment it is released, the glove has the same horizontal velocity as the car: 30 km/h North.\\n2.  **The Fall:** The glove falls from the bridge into the river. During its short fall through the air, it continues to move north due to its initial momentum and is pushed slightly west by the 1 km/h wind. It will land in the water slightly north and west of the point directly below the bridge's center.\\n3.  **In the River:** Once the glove hits the water, its motion is primarily governed by the river's current. The river flows eastward at 5 km/h. The glove's initial northward momentum will be quickly dissipated by the drag from the water, but not instantaneously. It will travel a small additional distance north in the water before its northward motion stops. For the vast majority of the hour, the glove will simply drift with the river.\\n4.  **Calculating Position after 1 Hour:**\\n    *   **East-West Position:** The glove is in the river, which flows at 5 km/h eastward, for approximately 1 hour. Therefore, its eastward displacement will be very close to 5 km/h * 1 h = 5 km. The slight westward push from the wind during the fall (a matter of meters) is negligible compared to the 5 km (5000 meters) eastward travel in the river.\\n    *   **North-South Position:** The glove has a small, but positive, northward displacement. This comes from the distance it traveled north while falling through the air and the additional distance it traveled north in the water before its initial momentum was overcome by drag. This northward displacement will be on the order of tens of meters, not kilometers.\\n5.  **Final Position Vector:** The glove's final position relative to the center of the bridge is approximately (5 km East, some small distance North).\\n6.  **Evaluating the Options:**\\n    *   The total distance from the center of the bridge is the hypotenuse of a right triangle with legs of ~5 km and a small northward distance. The formula is `distance = sqrt((eastward displacement)^2 + (northward displacement)^2)`. \\n    *   Since the northward displacement is greater than zero, the total distance will be slightly more than 5 km.\\n    *   The direction is overwhelmingly eastward.\\n    *   Option F, \\\"5 km+ eastward\\\", perfectly describes this situation. It indicates a total distance of 5 km or more ('5 km+') in a direction that is primarily eastward.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 55900,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 629,
+    "total_tokens": 7040
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:20.883Z"
+}

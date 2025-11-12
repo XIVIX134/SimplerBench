@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"B\",\n \"explanation\": \"Let's_first_calculate_the_number_of_ice_cubes_placed_in_the_third_minute._Let_'x'_be_the_number_of_ice_cubes_placed_in_the_third_minute.\\n\\nIce_cubes_placed_in_minute_1:_4\\nIce_cubes_placed_in_minute_2:_5\\nIce_cubes_placed_in_minute_3:_'x'\\nIce_cubes_placed_in_minute_4:_0\\n\\nThe_total_number_of_minutes_during_which_ice_cubes_were_placed_is_4._The_average_number_of_ice_cubes_placed_per_minute_was_five.\\n\\n(4_+_5_+_x_+_0)_/_4_=_5\\n(9_+_x)_/_4_=_5\\n9_+_x_=_20\\nx_=_11\\n\\nSo,_Beth_placed_11_ice_cubes_at_the_start_of_the_third_minute.\\n\\nNow,_we_address_the_core_question:_\\\"how_many_whole_ice_cubes_can_be_found_in_the_pan_at_the_end_of_the_third_minute?\\\"\\n\\nThe_critical_detail_in_the_question_is_\\\"while_it_was_frying_a_crispy_egg\\\"._A_frying_pan_that_is_hot_enough_to_fry_a_crispy_egg_would_cause_any_ice_cubes_placed_in_it_to_melt_very_quickly._Therefore,_at_the_end_of_the_third_minute,_there_would_be_no_\\\"whole\\\"_ice_cubes_remaining_in_the_pan,_as_they_would_have_all_melted_into_water.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5562,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 468,
+    "total_tokens": 1429
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:55.956Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Agatha starts with a stack of 5 whole sandwiches in Room A. She attaches the uppermost sandwich (1 sandwich) to her walking stick. This leaves 5 - 1 = 4 whole sandwiches remaining in Room A. She then walks to Room B, taking the walking stick and the attached sandwich with her. Therefore, 1 whole sandwich is now in Room B, and 4 whole sandwiches remain in Room A. The correct distribution is 4 in Room A and 1 in Room B. None of the options explicitly state '4 whole sandwiches in Room A, 1 whole sandwich in Room B.' However, options C and E both state '4 whole sandwiches in Room B, 1 whole sandwich/sandwiches in Room A.' Since the calculated numerical split (4 and 1) is only present in options C and E, we conclude that the room labels in these options are transposed, and the intended numerical answer is (4, 1). We select C, as it is grammatically sounder than E, representing the intended numerical split of the sandwiches.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 20064,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 238,
+    "total_tokens": 4107
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:17.274Z"
+}

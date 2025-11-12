@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Assuming they were still in a committed relationship, secretly getting a dog is a major long-term commitment and shared-responsibility decision that strongly impacts both partners’ lives and home, making it a deeper violation of trust than diet changes, temporary lack of internet, sea sickness, or even the hookup itself—especially given the clue emphasis on the ‘bouncy new dog’ and ‘without prior agreement’ in the option wording.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 4459,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 104,
+    "total_tokens": 447
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:25.236Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's break down the motion of the glove step-by-step, relative to the center of the bridge where it was dropped.\\n1.  **Initial State:** The glove drops from the car when the car is at the center of the bridge. At this instant, the glove has the car's northward velocity (30 km/h), but this is a key distractor.\\n2.  **The Fall:** The glove falls from the bridge into the river. This fall takes only a few seconds. During this brief period, it travels a negligible distance northward. Once it hits the water, the significant drag from the water will quickly stop its northward motion.\\n3.  **In the River:** The problem asks for the glove's position after 1 hour. For virtually this entire hour, the glove is floating in the river. Its motion is now governed by the river's current and the wind acting on the surface.\\n4.  **East-West Motion:** The river flows eastward at 5 km/h. The wind blows westward at 1 km/h, pushing against the glove on the surface. The net velocity of the glove is the river's speed minus the wind's speed: 5 km/h (East) - 1 km/h (West) = 4 km/h (East).\\n5.  **North-South Motion:** As explained, the initial 30 km/h northward velocity is quickly negated by the water. The glove does not continue to travel north.\\n6.  **Final Position:** After 1 hour in the water, the glove will have traveled a distance equal to its net velocity multiplied by time. Distance = 4 km/h * 1 hour = 4 km. The direction is eastward.\\nTherefore, 1 hour later, the glove is approximately 4 km eastward relative to the center of the bridge.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 24983,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 414,
+    "total_tokens": 2976
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:34.727Z"
+}

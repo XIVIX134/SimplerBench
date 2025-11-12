@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The question presents a conflict between a global catastrophe (nuclear war, A) and a deeply personal catastrophe (infidelity, F). While a global nuclear war is objectively the worst event for humanity, the question asks what John, specifically, is likely most devastated by upon his return and immediate contact with Jen. John has been isolated for weeks, presumably relying on the stability of his relationship. Jen's news of her 'steamy escapades' with Jack constitutes a direct, immediate, and intimate betrayal, shattering his trust and ending his relationship. In psychological studies of immediate trauma and devastation, the loss of a primary relationship due to betrayal often causes the most acute and immediate emotional shock, even when contrasted with large-scale, external threats. The infidelity (F) confirms the immediate destruction of his personal world, making it the most devastating piece of news for John personally.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 7660,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 193,
+    "total_tokens": 1614
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:04.860Z"
+}

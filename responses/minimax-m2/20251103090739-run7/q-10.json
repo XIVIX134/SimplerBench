@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "**Answer: E – > 30 km away north‑easterly**\n\n**Why**\n\n* The glove is released when the car is at the centre of the 250 m bridge, so its initial position relative to the bridge’s centre is essentially zero.  \n* At the instant of release the glove inherits the car’s horizontal velocity: **30 km h⁻¹ northward**.  \n* While falling it is also acted on by the wind (westward 1 km h⁻¹) and, once it reaches the water, by the river current (eastward 5 km h⁻¹). The net horizontal drift relative to the ground is therefore  \n\n\\[\nv_{\\text{east}} = 5\\ \\text{km h}^{-1} - 1\\ \\text{km h}^{-1}=4\\ \\text{km h}^{-1}\\ (\\text{east}).\n\\]\n\n* Thus after 1 h the glove’s displacement from the bridge centre is  \n\n\\[\n\\begin{aligned}\n\\Delta x_{\\text{north}} &= 30\\ \\text{km},\\\\\n\\Delta x_{\\text{east}}  &= 4\\ \\text{km}.\n\\end{aligned}\n\\]\n\n* The straight‑line distance is  \n\n\\[\nd=\\sqrt{(30\\ \\text{km})^{2}+(4\\ \\text{km})^{2}}\n   =\\sqrt{900+16}\\approx30.3\\ \\text{km},\n\\]\n\nwhich is **> 30 km** away and lies in the **north‑easterly** quadrant.  \n\nHence option **E** is the correct description.",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 102817,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 6201,
+    "total_tokens": 6440
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:22.517Z"
+}

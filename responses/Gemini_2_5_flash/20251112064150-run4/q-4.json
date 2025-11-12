@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Let's analyze the properties of the two sisters: Amy always speaks mistruths, and Sam always lies. In the context of these logic puzzles, 'speaks mistruths' is synonymous with 'always lies'. Therefore, both sisters will always give a false answer to any direct question.\\n\\nLet T be the path to the treasure and O be the other path.\\n\\nLet's evaluate each option:\\n\\nA. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n   - If you ask Amy (a liar): Amy knows the treasure path is T. She knows her sister Sam is also a liar. If you asked Sam 'Which path leads to the treasure?', Sam would lie and say O. Since Amy is a liar, she would lie about what Sam would say. So, Amy would say T (the opposite of O).\\n   - If you ask Sam (a liar): Sam knows the treasure path is T. She knows her sister Amy is also a liar. If you asked Amy 'Which path leads to the treasure?', Amy would lie and say O. Since Sam is a liar, she would lie about what Amy would say. So, Sam would say T (the opposite of O).\\n   In both cases, this question would lead the sister to point directly to the treasure path (T). This question works.\\n\\nB. \\\"What is your sister’s name?”\\n   - This question will only elicit a lie about the sister's name (e.g., if asked Amy, she'd say 'Amy'). It does not help identify the treasure path.\\n\\nC. \\\"What path leads to the treasure?\\\"\\n   - If you ask Amy (a liar): Amy knows the treasure path is T. Since she lies, she would say O.\\n   - If you ask Sam (a liar): Sam knows the treasure path is T. Since she lies, she would say O.\\n   In both cases, the sister will point to the *opposite* of the treasure path (O). By knowing that they always lie, you can deduce that the other path (T) is the treasure path. Therefore, this question works to find out the treasure path.\\n\\nD. \\\"What path do you think I will take, if you were to guess?\\\"\\n   - Assuming you want to take the treasure path (T), both sisters would lie about their guess and point to O. This works similarly to C, requiring deduction.\\n\\nE. \\\"What is in the treasure?\\\"\\n   - This question would elicit a false answer about the contents of the treasure, not its location.\\n\\nF. “What is your sister’s number?”\\n   - This question is irrelevant and unanswerable in the given context.\\n\\nBoth questions A and C work to find out the treasure path. The problem states, \\\"if two or more questions work, the correct answer will be the shorter one.\\\"\\n\\n- Question A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\" (15 words)\\n- Question C: \\\"What path leads to the treasure?\\\" (6 words)\\n\\nSince Question C is significantly shorter than Question A and both effectively allow you to find the treasure path, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 17892,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 723,
+    "total_tokens": 3976
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:08.283Z"
+}

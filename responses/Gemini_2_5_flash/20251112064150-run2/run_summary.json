@@ -1,0 +1,19 @@
+{
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "runId": "20251112064150-run2",
+  "startedAt": "2025-11-12T06:41:50.369Z",
+  "finishedAt": "2025-11-12T06:42:18.577Z",
+  "question_count": 10,
+  "correct_count": 8,
+  "accuracy": 0.8,
+  "avg_latency_ms": 13705.8,
+  "usage_sum": {
+    "prompt_tokens": 3528,
+    "completion_tokens": 4150,
+    "total_tokens": 29203
+  },
+  "parameters": {
+    "temperature": 0.7
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "runsPerModel": 5,
+  "concurrency": 50,
+  "questionConcurrency": 50,
+  "reasoning": {
+    "effort": "high"
+  },
+  "useStructuredOutputs": true,
+  "httpHeaders": {
+    "HTTP-Referer": "http://localhost:5173",
+    "X-Title": "simplebench"
+  },
+  "models": [
+    {
+      "name": "Gemini 2.5 flash",
+      "enabled": false,
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "name": "Gemini 2.5 flash preview 09 2025",
+      "enabled": false,
+      "provider": "google",
+      "model": "gemini-flash-latest",
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "name": "Gemini 2.5 Flash (Custom Prompt)",
+      "enabled": false,
+      "provider": "google",
+      "model": "gemini-2.5-flash",
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+      "enabled": false,
+      "provider": "google",
+      "model": "gemini-flash-latest",
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "name": "Deepseek",
+      "enabled": false,
+      "provider": "deepseek",
+      "model": "deepseek-reasoner",
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "name": "Deepseek (Custom Prompt)",
+      "enabled": true,
+      "provider": "deepseek",
+      "model": "deepseek-reasoner",
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    }
+  ]
+}

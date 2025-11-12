@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This is a variation of the classic Knights and Knaves logic puzzle. The key is the potential trick in the wording: 'Amy who always speaks mistruths and Sam who always lies.' Since a 'mistruth' is a 'lie', both sisters are liars. The correct question must work regardless of which sister you ask. Let's analyze option A: 'What would your sister say if I asked her which path leads to the treasure?'.\\n\\nLet's say you ask one of the sisters this question. Let's call the path to the treasure 'Path T' and the other path 'Path D'.\\n1.  The sister you are asking (let's call her Liar 1) must first figure out what her sister (Liar 2) would say.\\n2.  If you asked Liar 2 'Which path leads to the treasure?', she would lie and point to Path D.\\n3.  So, the truthful answer to your question ('What would your sister say?') is 'She would point to Path D'.\\n4.  However, the sister you are talking to (Liar 1) must also lie. So, she will lie about what her sister would say, and tell you the opposite of Path D. She will point to Path T.\\n\\nThis works no matter which sister you ask. You will always be directed to the treasure. The other questions fail: asking directly (C) will always get you a lie, and the others (B, D, E, F) are either irrelevant or too ambiguous to guarantee a correct answer.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 31139,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 355,
+    "total_tokens": 4146
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:32.596Z"
+}

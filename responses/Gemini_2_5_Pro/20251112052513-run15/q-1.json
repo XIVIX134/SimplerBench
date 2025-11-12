@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"The problem is a trick question that involves real-world physics. First, we can calculate the number of ice cubes placed in the third minute. The average number of cubes placed over four minutes is five. Let 'x' be the number of cubes placed in the third minute. The equation is (4 + 5 + x + 0) / 4 = 5. Solving for x, we get 9 + x = 20, which means x = 11. So, a total of 4 + 5 + 11 = 20 ice cubes were placed in the pan by the start of the third minute. However, the question asks for the number of *whole ice cubes* in the pan at the *end* of the third minute. Since the ice cubes are in a 'frying pan' that was 'frying a crispy egg', the pan is hot. A hot frying pan would melt the ice cubes almost instantly. Therefore, by the end of the third minute, all the ice cubes would have melted into water, leaving 0 whole ice cubes.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 13600,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 242,
+    "total_tokens": 1904
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:47.040Z"
+}

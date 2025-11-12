@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove falls from the car when it is halfway over the bridge, so at \\(t = 0\\), it is directly above the center of the bridge, with initial position \\((0, 0)\\) relative to the center (east-north coordinate system).\n\nThe glove falls from the bridge to the river. The height of the bridge is not specified, but assuming a typical height (e.g., 10 m), the falling time is approximately 1.4 seconds, which is negligible compared to 1 hour (3600 seconds). During this short fall:\n- The glove initially has the car's horizontal velocity, 30 km/h north relative to the ground.\n- Wind blowing west at 1 km/h causes negligible displacement (about 0.0004 km west) due to low speed and short time.\n- Position at water entry: approximately \\((0, 0)\\) relative to the center, with velocity \\(v_x = 0\\) (east), \\(v_y = 30\\) km/h (north).\n\nUpon entering the water, the glove experiences the river current flowing east at 5 km/h relative to the ground. The glove, being waterproof and floating, quickly adjusts to the water velocity due to drag:\n- The north velocity decelerates to zero over a short time (estimated at 30 seconds or less), during which it moves approximately 0.125 km north.\n- The east velocity accelerates to 5 km/h east.\n\nAfter the deceleration phase (negligible time compared to 1 hour), the glove moves only east at 5 km/h relative to the ground.\n\nAfter 1 hour:\n- North displacement: approximately 0.125 km (from deceleration phase), plus a negligible displacement during falling and initial water entry, totaling <1 km northward.\n- East displacement: from the water motion phase, 5 km east (since deceleration time is negligible).\n\nThus, the glove is approximately at \\((5, 0.125)\\) km relative to the center, with a magnitude of about 5 km and direction mostly eastward.\n\nComparing options:\n- A. 4 km eastward: underestimates east displacement.\n- B. <1 km northward: correct for north component but ignores the significant east displacement.\n- C. >30 km away north-westerly: incorrect direction and magnitude.\n- D. 30 km northward: overestimates north displacement.\n- E. >30 km away north-easterly: incorrect direction and magnitude.\n- F. 5 km+ eastward: correctly describes the position as approximately 5 km east with a small northward component (0.125 km), which is negligible compared to 5 km.\n\nThe glove is approximately 5 km east of the center with a small north offset, so option F is the best match.\n\n\\boxed{\\text{F}}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 141852,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 8568,
+    "total_tokens": 8807
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:04:22.608Z"
+}

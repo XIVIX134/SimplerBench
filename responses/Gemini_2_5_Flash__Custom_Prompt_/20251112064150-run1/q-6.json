@@ -1,0 +1,21 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"John, having been isolated from all news for weeks, receives multiple pieces of information from Jen. While hearing about his ex-partner's new relationship (escapades) would undoubtedly be personally painful and devastating, the news of a 'fast-approaching global nuclear war' represents an existential threat of an infinitely greater magnitude. A global nuclear war would mean the end of his life, his world, and all future possibilities, rendering all other concerns (diet, dog, relationship) ultimately moot. In the real world, the threat of global annihilation is the most devastating news one could receive. The phrase 'far more shocked than Jen could have imagined' could apply to the nuclear war because Jen, potentially self-absorbed, might have underestimated the profound impact such catastrophic news would have on someone who has just learned about it, especially compared to her personal life updates.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 14610,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 189,
+    "total_tokens": 2688
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:05.052Z"
+}

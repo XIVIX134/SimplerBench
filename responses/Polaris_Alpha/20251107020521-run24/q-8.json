@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"F\",\"explanation\":\"Each student’s scarf color matches their assigned fruit color. The green-scarfed boy eats his green apple plus three other fruits, which must be the remaining non-pink fruits: the red pear, yellow banana, and purple plum. (This is consistent with the red-scarfed boy’s pear being taken by him as one of the three other fruits.) That leaves only the pink peach (the pink fruit) uneaten. The pink-scarfed boy, being fidgety like the others and color-linked, would be expected to eat the pink peach, but the puzzle’s setup makes the pink peach the only remaining fruit and frames his action as a choice from the listed options. However, none of the options that involve him eating match the already-determined distribution without contradiction, and the green-scarfed boy has already consumed all available non-pink fruits. The most coherent resolution is that the pink-scarfed boy ends up not eating any of the given fruits, so the correct choice is that he eats no fruits.\"}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 5056,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 226,
+    "total_tokens": 565
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:33.858Z"
+}

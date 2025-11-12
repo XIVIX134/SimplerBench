@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"Let's analyze the motion of the glove:\\n\\n1.  **Initial drop point:** The glove drops when the car is halfway over the bridge. This means it drops at the longitudinal center of the bridge. We will use this as our reference point (0,0) for the glove's position.\\n\\n2.  **North-South motion:** The car is moving north at 30 km/h. When the glove falls, it initially possesses this northward velocity. However, the problem states the glove is 'water-proof' and implies it falls into the river. Water resistance is significantly higher than air resistance. A small object like a glove would lose its initial 30 km/h northward momentum very rapidly upon hitting the water. The river itself is flowing eastward, with no specified northward or southward current. Therefore, for the purpose of its position 1 hour later, we can assume its northward displacement from its initial drop point (relative to the fixed bridge) will be negligible after it enters the water.\\n\\n3.  **East-West motion:** The river is flowing eastward at 5 km/h. Since the glove is waterproof and in the water, it will be carried along by the river's current. After 1 hour, its eastward displacement due to the river will be: 5 km/h * 1 hour = 5 km eastward.\\n\\n4.  **Wind's effect:** The wind is blowing westward at 1 km/h. However, once the glove is in the water, the wind's effect on its horizontal translation is negligible compared to the strong force of the river's current. So, the wind's speed is irrelevant to the glove's position in the water.\\n\\n**Conclusion:**\\nOne hour after dropping, the glove will have moved approximately 5 km eastward from its initial drop point, which is the center of the bridge. Therefore, it will be approximately 5 km eastward relative to the center of the bridge.\\n\\nComparing with the options:\\nA. 4km eastward - Less accurate than 5km.\\nB. <1 km northward - Incorrect, primary movement is eastward.\\nC. >30km away north-westerly - Incorrect, assumes sustained northward velocity and westward component from wind on water.\\nD. 30 km northward - Incorrect, assumes sustained northward velocity in water.\\nE. >30 km away north-easterly - Incorrect, assumes sustained northward velocity in water.\\nF. 5 km+ eastward - This is the most accurate description, indicating at least 5 km eastward, which aligns perfectly with the calculation based on the river's current.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 16316,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 579,
+    "total_tokens": 3515
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:06.720Z"
+}

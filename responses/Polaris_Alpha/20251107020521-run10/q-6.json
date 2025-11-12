@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Assuming John and Jen share a serious, committed relationship (implied by her being the first to call and his strong reaction), several listed items are either obviously less emotionally devastating or contextually implausible as his main shock: the lack of internet (B) and sea sickness (D) are past inconveniences; the drastic diet (E) is trivial; the approaching global nuclear war (A) would be devastating but is less personal than the betrayal; and her escapades with Jack (F), while serious, are at least framed within her own choices. The key trick is her getting a bouncy new dog without prior agreement (C), which for many committed couples—especially if previously discussed as a joint decision—signals a major unilateral life choice, often perceived as deeply hurtful or symbolic of moving on. Given the wordplay and expectations, he is likely most devastated by the dog acquired without his knowledge or consent.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 5261,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 205,
+    "total_tokens": 548
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.289Z"
+}

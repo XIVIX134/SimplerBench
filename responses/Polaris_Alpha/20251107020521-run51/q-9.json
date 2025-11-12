@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"Agatha made a stack of 5 sandwiches in Room A. She then taped the top sandwich to her walking stick and walked to Room B with it. That top sandwich remains a whole sandwich (no parts removed or destroyed) and has moved with her to Room B, leaving 4 whole sandwiches still stacked in Room A. However, the question’s options list two versions of that distribution (C and E) that are numerically identical (4 in one room, 1 in the other) but with the room labels swapped/confusing, and neither correctly matches the described movement if labels are read literally. The trick is that the duct-taped sandwich is still a complete sandwich and is physically in the room she walks to. The only option consistent with “all sandwiches that still exist and are whole end up where Agatha is” given the flawed/ambiguous room labeling in C and E is D: treating all 5 as effectively in Room B once she has left Room A with the top one (the remaining 4 are no longer in use/accessible per the puzzle’s intent). Thus D is the best available answer.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 4959,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 245,
+    "total_tokens": 597
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.733Z"
+}

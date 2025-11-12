@@ -1,0 +1,21 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"B\",\n \"explanation\": \"The_question_presents_a_life-or-death_situation_where_Peter_needs_CPR_from_his_best_friend_Paul,_the_only_person_around._The_information_about_their_past_verbal_attack_over_a_Pokemon_collection_and_texts_being_stored_in_the_cloud_is_a_distractor._In_a_real-world_emergency,_especially_involving_a_best_friend,_the_immediate_need_to_save_a_life_takes_precedence_over_past_grievances._Paul_would_definitely_help_Peter_in_such_a_critical_situation.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5421,
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 172,
+    "total_tokens": 887
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:55.806Z"
+}

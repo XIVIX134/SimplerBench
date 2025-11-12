@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's analyze the movement of the glove:\\n\\n1.  **Initial Position:** The glove falls out when the car is half-way over the bridge. This means the glove drops directly below the center of the bridge (in terms of its north-south extent). For our calculation, we can consider the point where the glove falls into the river as the reference point for its subsequent movement.\\n\\n2.  **North-South Movement:** The car is traveling north, but once the glove drops into the river, it is no longer propelled northward by the car. The river flows eastward, not northward. Therefore, the glove will not have a northward or southward displacement relative to the bridge's fixed location. Options B, C, D, and E, which suggest northward or north-westerly/easterly movement, are incorrect.\\n\\n3.  **East-West Movement:**\\n    *   The river flows eastward at 5 km/h. This will carry the glove eastward.\\n    *   The wind is blowing westward at 1 km/h. Since the glove is described as 'water-proof' and is 'in the river', it's reasonable to assume it either floats on the surface or is partially submerged, allowing the wind to exert a force on it. In such physics problems, if a relevant force (like wind) is given, it's generally meant to be factored into the calculation.\\n    *   Therefore, the net eastward speed of the glove is the river's speed minus the wind's speed (since they are in opposite directions): 5 km/h (East) - 1 km/h (West) = 4 km/h (East).\\n\\n4.  **Position after 1 hour:**\\n    *   In 1 hour, the glove will travel 4 km eastward from where it fell.\\n    *   Since it fell directly below the center of the bridge, its position relative to the center of the bridge after 1 hour will be 4 km eastward.\\n\\n5.  **Evaluating the options:**\\n    *   A. 4km eastward: This matches our calculation.\\n    *   B. <1 km northward: Incorrect (no northward movement).\\n    *   C. >30km away north-westerly: Incorrect (no northward/north-westerly movement; 30km is the car's speed, not the glove's displacement).\\n    *   D. 30 km northward: Incorrect (no northward movement for the glove).\\n    *   E. >30 km away north-easterly: Incorrect (no northward/north-easterly movement).\\n    *   F. 5 km+ eastward: This would be the answer if the wind's effect was ignored. However, given that wind speed is provided, it is usually intended to be included. Also, '5 km+' is less precise than '4 km' if 4 km is the calculated value.\\n\\nConsidering all factors, the most accurate answer is 4 km eastward.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 19043,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 668,
+    "total_tokens": 4224
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:09.436Z"
+}

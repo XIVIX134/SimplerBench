@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Let T be the true treasure path. Amy (mistruths) always states something that is not correct, which we can treat as always giving a false answer, and Sam always lies as well. If you ask either sister: “What would your sister say if I asked her which path leads to the treasure?”, each must report a false version of what the other (also a liar) would say, resulting in a double-negation: a lie about a lie, pointing to the true path. Both Amy and Sam thus indicate T, so you can safely follow the path they indicate. The alternative options do not reliably or uniquely identify the treasure path. Option A is also shorter than equivalent two-layer logic formulations, satisfying the tie-break rule.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 3558,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 169,
+    "total_tokens": 507
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:32.753Z"
+}

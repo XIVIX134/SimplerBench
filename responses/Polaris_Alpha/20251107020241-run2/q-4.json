@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Amy always speaks mistruths (answers that are not true but not necessarily the strict negation), and Sam always lies (answers that are strictly false). We must ensure the chosen question reliably identifies the correct path regardless of which sister we ask. Options B, E, and F give no information about the path. Option A (the classic double-question) fails here because it relies on strict truth-teller/liar logic; with a “mistruth” speaker whose responses aren’t guaranteed to be the exact opposite, the double-negation structure breaks and may not point consistently to the correct path. Option D is about your behavior, not the treasure path, so it doesn’t help. Option C directly asks which path leads to the treasure; although each sister will not tell the truth, they will each respond in a consistent but opposite manner about the same objective fact. With one question to one sister, this is the only viable option among the choices that can systematically be used (by interpreting or testing their consistent inversion) to deduce the correct path; it is also the shortest effective candidate among those intended to work. Thus C is the best choice.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 5905,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 250,
+    "total_tokens": 588
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:49.607Z"
+}

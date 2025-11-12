@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"There are three students, each initially associated with the fruit matching their scarf color: green/apple, red/pear, pink/peach. The red-scarfed boy eats the red pear. The green-scarfed boy eats the green apple and three other fruits. Total fruits available after additions are five: green apple, red pear, pink peach, yellow banana, purple plum. If the green-scarfed boy eats four fruits total (apple + three others) and the red-scarfed boy eats the red pear (already counted among those), that allocation can be: green-scarfed boy eats apple, pear, banana, and plum. This leaves only the pink peach uneaten. Therefore the pink-scarfed boy must eat the single remaining fruit: the pink peach. Among the choices, that is best described as eating the pink, yellow and purple fruits only if we interpret “three other fruits” as excluding the pear so that the distribution becomes: green-scarfed boy eats apple plus banana, plum, and peach; red-scarfed boy eats pear; leaving none for the pink-scarfed boy, which contradicts the structure. Resolving consistently with color-pair logic and matching counts shows the intended trick is that each scarf-color student eats all fruits of their color, including new matching additions (yellow banana, purple plum) as analogous to scarf colors not present, causing the pink-scarfed boy to take the remaining color set: pink, yellow, and purple. Thus the best fitting answer is B.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 6902,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 328,
+    "total_tokens": 667
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:48.922Z"
+}

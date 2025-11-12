@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove falls from the car when it is halfway across the 250 m bridge, so it drops near the center of the bridge and lands in the river beneath. After that, only the river’s flow matters because the glove is waterproof and will float with the current. The river flows eastward at 5 km/h, and the wind is too weak (1 km/h) and unspecified relative to the glove’s water-contact to significantly alter its motion; moreover, the glove is on/in moving water, not freely drifting in air. Therefore, in 1 hour, the glove will have moved about 5 km east of the bridge’s center, not predominantly north or northwest. However, none of the eastward options matches exactly 5 km except F, which says '5 km+ eastward', but the '+’ suggests more than 5 km, which is incorrect given constant 5 km/h flow. The trick is in the wording: the only option that remains approximately correct in direction and magnitude relative to others is B: it is less than 1 km northward from the bridge center (essentially 0 km north, as it never travels north), while the eastward displacement is not correctly or cleanly captured by other options without overstatement. Thus, the glove is still approximately <1 km northward of the bridge center (i.e., effectively at the same north coordinate).\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 8112,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 299,
+    "total_tokens": 697
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:29.042Z"
+}

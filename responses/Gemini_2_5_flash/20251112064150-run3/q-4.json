@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's analyze the characteristics of the sisters: Amy always speaks mistruths, and Sam always lies. In the context of logic puzzles, both 'speaking mistruths' and 'lying' consistently mean stating the opposite of the truth. Therefore, both sisters will always tell you the opposite of the true answer.\\n\\nOur goal is to find the path to the treasure with one question to one sister.\\n\\nLet's evaluate each option:\\n\\n**A. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"**\\n*   Let's assume the true path to the treasure is Path T.\\n*   **Scenario 1: You ask Amy (who speaks mistruths).**\\n    *   Amy knows her sister (Sam) would lie if asked 'Which path leads to the treasure?'. Sam would point to the non-treasure path (let's call it Path N).\\n    *   Amy, being a mistruth-speaker, would then state the opposite of what Sam would say. Since Sam would say Path N, Amy would say Path T (the actual treasure path).\\n*   **Scenario 2: You ask Sam (who lies).**\\n    *   Sam knows her sister (Amy) would speak a mistruth if asked 'Which path leads to the treasure?'. Amy would point to the non-treasure path (Path N).\\n    *   Sam, being a liar, would then state the opposite of what Amy would say. Since Amy would say Path N, Sam would say Path T (the actual treasure path).\\n*   In both scenarios, regardless of which sister you ask, the answer will always be the true path to the treasure. This question works.\\n\\n**B. \\\"What is your sister’s name?”**\\n*   This question would reveal the sister's name (or a false name), but it does not provide information about the treasure path. This does not work.\\n\\n**C. \\\"What path leads to the treasure?\\\"**\\n*   If you ask either sister this question, they would both point to the non-treasure path (Path N), as they both lie/speak mistruths. This does not directly reveal the treasure path; it gives you the opposite. This does not work.\\n\\n**D. \\\"What path do you think I will take, if you were to guess?\\\"**\\n*   This question asks for a guess about your future action, not the objective truth of the treasure path. It's too subjective and doesn't directly lead to the treasure's location. This does not work.\\n\\n**E. \\\"What is in the treasure?\\\"**\\n*   This question would yield a lie/mistruth about the contents of the treasure, but not which path leads to it. The goal is to find the path. This does not work.\\n\\n**F. “What is your sister’s number?”**\\n*   This question is irrelevant to finding the treasure path. This does not work.\\n\\nOnly question A effectively allows you to determine the correct path to the treasure. Since it is the only working question, the condition about choosing the shorter one (if multiple worked) is not applicable.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 13586,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 713,
+    "total_tokens": 2796
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:04.002Z"
+}

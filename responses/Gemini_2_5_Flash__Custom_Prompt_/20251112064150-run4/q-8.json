@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Initially,_there_are_a_green_apple,_red_pear,_and_pink_peach_on_the_shelf._Then,_a_yellow_banana_is_placed_underneath_the_pink_peach,_and_a_purple_plum_is_placed_on_top_of_the_pink_peach._This_brings_the_total_number_of_fruits_to_five:_green_apple,_red_pear,_pink_peach,_yellow_banana,_and_purple_plum.\\n\\n1._The_red-scarfed_boy_eats_the_red_pear._Remaining_fruits:_green_apple,_pink_peach,_yellow_banana,_purple_plum_(4_fruits).\\n2._The_green-scarfed_boy_eats_the_green_apple_AND_three_other_fruits._The_remaining_fruits_are_exactly_three:_pink_peach,_yellow_banana,_and_purple_plum._Therefore,_the_green-scarfed_boy_eats_the_green_apple,_pink_peach,_yellow_banana,_and_purple_plum.\\n\\nAt_this_point,_all_five_fruits_have_been_eaten._Since_there_are_no_fruits_left,_the_pink-scarfed_boy_will_eat_no_fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 6773,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 318,
+    "total_tokens": 1606
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:57.185Z"
+}

@@ -1,0 +1,29 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The⠀blue⠀and⠀purple⠀balls⠀were⠀thrown⠀and⠀not⠀caught,⠀so⠀they⠀fall⠀back⠀to⠀the⠀ground⠀due⠀to⠀gravity.⠀The⠀time⠀for⠀the⠀balls⠀to⠀fall⠀(approximately⠀0.9s⠀for⠀blue⠀and⠀1.28s⠀for⠀purple)⠀is⠀much⠀shorter⠀than⠀the⠀time⠀needed⠀to⠀climb⠀a⠀tall⠀ladder.⠀By⠀the⠀time⠀the⠀juggler⠀reaches⠀the⠀top,⠀both⠀balls⠀have⠀likely⠀been⠀on⠀the⠀ground⠀for⠀some⠀time,⠀so⠀they⠀are⠀at⠀the⠀same⠀height.⠀The⠀yellow⠀balloon,⠀balanced⠀on⠀her⠀head,⠀is⠀at⠀the⠀height⠀of⠀the⠀ladder⠀top,⠀which⠀is⠀much⠀higher⠀than⠀the⠀ground,⠀so⠀options⠀involving⠀the⠀balloon⠀are⠀incorrect.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 199502,
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 4640,
+    "total_tokens": 5005,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4384
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 45
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:25:07.593Z"
+}

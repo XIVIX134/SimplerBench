@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"B\",\n \"explanation\": \"Let's_first_calculate_the_number_of_ice_cubes_placed_at_the_start_of_the_third_minute.\\nLet_'x'_be_the_number_of_ice_cubes_placed_at_the_start_of_the_third_minute.\\n\\nIce_cubes_placed_per_minute:\\nMinute_1:_4\\nMinute_2:_5\\nMinute_3:_x\\nMinute_4:_0\\n\\nThe_average_number_of_ice_cubes_per_minute_placed_over_these_four_minutes_is_5.\\nAverage_=_ (Total_ice_cubes_placed)_/_ (Number_of_minutes)\\n5_=_ (4_+_5_+_x_+_0)_/_4\\n5_=_ (9_+_x)_/_4\\nMultiply_both_sides_by_4:\\n20_=_9_+_x\\nx_=_20_-_9\\nx_=_11\\n\\nSo,_Beth_placed_11_whole_ice_cubes_at_the_start_of_the_third_minute.\\n\\nNow,_let's_address_the_crucial_detail:_\\\"while_it_was_frying_a_crispy_egg.\\\"\\nIf_the_pan_is_hot_enough_to_fry_a_crispy_egg,_any_ice_cubes_placed_in_it_will_melt_very_quickly._The_question_asks_for_the_number_of_\\\"whole_ice_cubes\\\"_in_the_pan_at_the_end_of_the_third_minute.\\n\\nStep-by-step_analysis_of_whole_ice_cubes_in_the_pan:\\n1._At_the_start_of_the_first_minute,_4_ice_cubes_are_placed._In_a_hot_pan,_these_would_melt.\\n2._By_the_end_of_the_first_minute,_there_would_be_0_whole_ice_cubes.\\n3._At_the_start_of_the_second_minute,_5_more_ice_cubes_are_placed._These_would_also_melt_quickly.\\n4._By_the_end_of_the_second_minute,_there_would_be_0_whole_ice_cubes.\\n5._At_the_start_of_the_third_minute,_11_more_ice_cubes_are_placed._These_would_also_melt_quickly.\\n6._By_the_end_of_the_third_minute,_all_ice_cubes_placed_would_have_melted_due_to_the_hot_pan.\\n\\nTherefore,_the_number_of_whole_ice_cubes_in_the_pan_at_the_end_of_the_third_minute_would_be_0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 9603,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 707,
+    "total_tokens": 2089
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:00.043Z"
+}

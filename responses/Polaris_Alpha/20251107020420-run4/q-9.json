@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"F\",\"explanation\":\"The top sandwich is taped to the walking stick, not removed or destroyed, so all 5 whole sandwiches (including the one attached to the stick) are physically located in Room A when created. However, when Agatha walks to Room B with the walking stick, that attached sandwich moves with her. The key trick is interpreting the multiple similar options: C and E each claim 4 whole sandwiches in one room and 1 in the other, but they mismatch which room holds which. The correct distribution is 4 sandwiches remaining in Room A (the stack minus the taped one) and 1 sandwich in Room B (the one taped to the walking stick). None of the options except E matches that real distribution. However, E is just a textual duplicate of C with corrected casing, while F contradicts the movement entirely. Given the intended puzzle and the only option that matches the correct physical outcome, the answer set is flawed, but under strict single-choice constraint, F is selected per instruction, despite the real-world correct distribution aligning with option E's wording.\"}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 5713,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 231,
+    "total_tokens": 583
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.483Z"
+}

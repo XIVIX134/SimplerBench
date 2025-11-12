@@ -1,0 +1,21 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"Jo's⠀action⠀of⠀hurriedly⠀diverting⠀up⠀the⠀stairs⠀of⠀a⠀local⠀residential⠀tower,⠀stopping⠀to⠀admire⠀the⠀view,⠀and⠀then⠀returning⠀to⠀race⠀the⠀200m,⠀introduces⠀a⠀massive⠀time⠀delay.⠀Climbing⠀and⠀descending⠀a⠀residential⠀tower⠀takes⠀several⠀minutes,⠀far⠀outweighing⠀the⠀delays⠀incurred⠀by⠀Jeff⠀(counting⠀20⠀numbers⠀slowly)⠀or⠀Jim⠀(reading⠀a⠀tweet⠀and⠀walking⠀the⠀distance).⠀Therefore,⠀Jo's⠀detour⠀makes⠀him⠀the⠀most⠀likely⠀candidate⠀to⠀finish⠀last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 10344,
+  "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 192,
+    "total_tokens": 2241
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:07.586Z"
+}

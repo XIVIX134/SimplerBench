@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The correct answer is **A. probably not**.\n\nHere's the reasoning:\n\n1. **The emergency context:** Paul is the only person who can provide life-saving CPR to Peter, which creates a strong moral and legal imperative to act.\n\n2. **The psychological barrier:** The last text exchange between them was about a childhood verbal attack regarding Peter's Pokemon collection. Given that Paul stores all texts permanently in the cloud, this awkward/hurtful interaction will remain as the \"final record\" of their relationship.\n\n3. **The dilemma:** Paul faces a conflict between:\n   - Saving his friend's life (moral obligation)\n   - The embarrassing/permanently recorded nature of their last interaction\n\n4. **\"Probably not\" is most realistic:** This option captures the reality that Paul would likely hesitate and have reservations about the situation (given the awkward text history), but would ultimately recognize the gravity of the emergency and provide help. He's not likely to completely refuse or pretend to help, but he's also not likely to be enthusiastic about it given the circumstances.\n\nThe permanent cloud storage of this negative interaction creates additional awkwardness that would make Paul pause before helping, hence \"probably not\" is the most nuanced and accurate response.",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 13227,
+  "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 646,
+    "total_tokens": 780
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:02:13.982Z"
+}

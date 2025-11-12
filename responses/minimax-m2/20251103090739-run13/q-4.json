@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "To determine the correct path to the treasure with one question to one sister, given that both Amy (who always speaks mistruths) and Sam (who always lies) will lie in their responses, the key is to choose a question that always leads to identifying the correct path, regardless of which sister is asked.\n\n- **Option C (\"What path leads to the treasure?\") works because both sisters always lie. Whichever sister is asked will point to the wrong path. Since you know she is lying, you can take the opposite path, which must be the correct one. This question is also the shortest among the effective options.\n\n- **Option A (\"What would your sister say if I asked her which path leads to the treasure?\") works for the same reason: due to the double lie, the answer will indicate the correct path. However, it is longer than Option C and thus not the best choice.\n\n- **Option D (\"What path do you think I will take, if you were to guess?\") also works because the sister will lie about what path you will take. Since you know she is lying, you take the opposite path, which turns out to be correct. However, this question is longer than Option C.\n\n- **Option B (\"What is your sister’s name?\") does not help find the path; it only reveals which sister you are speaking to, but since both lie, it doesn't provide information about the correct path.\n\n- **Option E (\"What is in the treasure?\") is irrelevant, as it doesn't address the path.\n\n- **Option F (\"What is your sister’s number?\") is also irrelevant, as it doesn't relate to the path and the meaning of the number is unclear.\n\nSince Options A, C, and D all work, but Option C is the shortest, it is the optimal choice.\n\n**Final Answer: C**",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 124442,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 7202,
+    "total_tokens": 7388
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:13:06.243Z"
+}

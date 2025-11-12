@@ -1,0 +1,20 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Both balls were thrown upward and then fall under gravity. Throwing the purple ball higher means it spends more time in the air and thus returns later than the blue ball. By the time the juggler has climbed the tall ladder with the balloon on her head, the blue ball (thrown to only 1 meter) will almost certainly have already landed or be much lower, while the purple ball, having had a higher and longer trajectory, is still more likely to be on its way down but not yet as low as the position the blue ball has reached earlier. However, the trick is that all realistic timelines (climbing a tall ladder takes far longer than the flight of either ball) mean that by “now” in the story, both balls have already fallen, but the purple ball—thrown higher and later—is more likely to have ended up below the blue ball’s peak height region when considering their final rest positions. Given the options and typical interpretation of such puzzles, the intended correct relative position is that the purple ball is below the blue ball’s former height, making option E the best match.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 7343,
+  "usage": {
+    "prompt_tokens": 312,
+    "completion_tokens": 242,
+    "total_tokens": 554
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:28.066Z"
+}

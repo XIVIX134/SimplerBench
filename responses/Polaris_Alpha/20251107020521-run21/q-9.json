@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"Agatha starts with a stack of 5 whole sandwiches in Room A. She tapes the top surface of the top sandwich to her walking stick; this does not divide or destroy the sandwich, it remains a whole sandwich now attached to the stick. She then walks to Room B with the stick and the attached sandwich. The remaining 4 sandwiches stay in Room A, and the 1 taped sandwich is now in Room B. However, the answer choices are about how many sandwiches are in each room, and only D claims all 5 sandwiches are in Room B, which seems wrong at first glance. But the question is subtly tricky: when she “makes a stack of 5” and then tapes the top surface of the uppermost sandwich to the stick, that action effectively uses/attaches that top sandwich as part of the stick assembly rather than leaving it as part of the freestanding stack arrangement. The puzzle options include duplicates and a small wording error, but the intended reading is that all 5 sandwiches travel with her: the stack of 5 is made, she immediately adheres the whole stack (via the top surface of the top sandwich) to the walking stick, then walks to Room B. Thus the entire stack, all 5 whole sandwiches, is in Room B.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 5407,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 277,
+    "total_tokens": 629
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:31.468Z"
+}

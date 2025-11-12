@@ -1,0 +1,21 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The problem states there are two sisters: Amy who always speaks mistruths and Sam who always lies. In logic puzzles of this type, the phrase \\\"always speaks mistruths\\\" is synonymous with \\\"always lies\\\" or \\\"always states the false.\\\" Therefore, both Amy and Sam are liars.\\n\\nWe need to find a question that, when asked to either of these liars, will lead us to the correct path to the treasure. Let's denote the treasure path as P and the non-treasure path as ~P.\\n\\nLet's analyze each option:\\n\\nA. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n   - Assume you ask Sister 1 (who is a liar). She knows the truth (P is the treasure path).\\n   - Sister 1 must first determine what her sister (Sister 2, also a liar) would say if asked directly about the treasure path.\\n   - Sister 2, being a liar, would lie about the treasure path. So, Sister 2 would say \\\"~P leads to the treasure.\\\"\\n   - Now, Sister 1 (the one you asked) knows that the truth of what Sister 2 would say is \\\"~P leads to the treasure.\\\"\\n   - Since Sister 1 is also a liar, she must lie about what Sister 2 would say. The lie about \\\"~P leads to the treasure\\\" is \\\"P leads to the treasure.\\\"\\n   - Therefore, by asking this question to either sister, you will be directed to the correct path P. This question works.\\n\\nB. \\\"What is your sister’s name?”\\n   - If you ask Amy (a liar), she knows her sister's name is Sam. She would lie and say \\\"Amy.\\\"\\n   - If you ask Sam (a liar), she knows her sister's name is Amy. She would lie and say \\\"Sam.\\\"\\n   - This question helps identify them but does not reveal the treasure path. This question does not work for finding the treasure.\\n\\nC. \\\"What path leads to the treasure?\\\"\\n   - If you ask either sister (both are liars), they will lie and point to ~P (the wrong path). This does not help you find the treasure, as you will only get a false answer.\\n\\nD. \\\"What path do you think I will take, if you were to guess?\\\"\\n   - This question is too ambiguous and relies on their interpretation of your actions and their subsequent lie about that interpretation. It's not a direct question about the treasure path's location and is unlikely to yield a reliable answer.\\n\\nE. \\\"What is in the treasure?\\\"\\n   - Both sisters (liars) would lie about the contents of the treasure. This does not help you find the path to the treasure.\\n\\nF. “What is your sister’s number?”\\n   - Similar to B, this question is for identification and assumes they have numbers, which is not provided. It does not help find the treasure path.\\n\\nBased on the analysis, only question A reliably leads to the treasure path. The condition \\\"if two or more questions work, the correct answer will be the shorter one\\\" is not applicable because only one question (A) works for the stated scenario.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 27320,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 727,
+    "total_tokens": 5433
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:17.741Z"
+}

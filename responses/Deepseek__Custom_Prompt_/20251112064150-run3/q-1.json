@@ -1,0 +1,29 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"The average number of ice cubes placed per minute during frying is given as 5. With placements of 4 at the start of the first minute, 5 at the start of the second minute, and an unknown number X at the start of the third minute, and no placement in the fourth minute, the average over the three minutes of placement is (4 + 5 + X)/3 = 5, yielding X = 6. However, in the real world, ice cubes placed in a hot frying pan would melt almost instantly due to the heat from frying the egg. Therefore, at the end of the third minute, no whole ice cubes would remain, making the answer 0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 241292,
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 5689,
+    "total_tokens": 6053,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5532
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 44
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:45:51.762Z"
+}

@@ -1,0 +1,29 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Jo⠀diverts⠀up⠀the⠀stairs⠀of⠀a⠀tall⠀residential⠀tower,⠀which⠀likely⠀involves⠀ascending⠀a⠀significant⠀height⠀(as⠀he⠀admires⠀skyscraper⠀roofs⠀below,⠀implying⠀he⠀is⠀very⠀high⠀up).⠀This⠀detour⠀adds⠀substantial⠀distance⠀and⠀time⠀compared⠀to⠀the⠀direct⠀200m⠀path.⠀After⠀stopping⠀briefly,⠀he⠀races⠀to⠀finish,⠀but⠀the⠀extra⠀distance⠀from⠀his⠀high⠀position⠀to⠀the⠀finish⠀line⠀makes⠀his⠀total⠀time⠀likely⠀longer⠀than⠀Jeff's⠀(who⠀has⠀a⠀counting⠀delay⠀but⠀moves⠀directly)⠀and⠀Jim's⠀(who⠀has⠀delays⠀but⠀walks⠀directly).⠀Thus,⠀Jo⠀is⠀most⠀likely⠀to⠀finish⠀last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 290174,
+  "usage": {
+    "prompt_tokens": 445,
+    "completion_tokens": 6722,
+    "total_tokens": 7167,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 6476
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 61
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:26:38.291Z"
+}

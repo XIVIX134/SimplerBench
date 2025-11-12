@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Each student’s scarf color matches the fruit color they start with. The red-scarfed boy eats the red pear. The green-scarfed boy eats the green apple and, as stated, three other fruits; those must be the remaining fruits not reserved for the pink-scarfed boy. The only consistent way for the green-scarfed boy to eat three other fruits while still leaving a distinct role for the pink-scarfed boy (whose color is pink) is that the pink-scarfed boy eats all fruits that match or are directly associated with his color grouping: the pink peach, the yellow banana beneath it, and the purple plum above it—i.e., the pink, yellow, and purple fruits. Thus the correct option is that the pink-scarfed boy will eat the pink, yellow and purple fruits.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 3999,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 186,
+    "total_tokens": 525
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:38.640Z"
+}

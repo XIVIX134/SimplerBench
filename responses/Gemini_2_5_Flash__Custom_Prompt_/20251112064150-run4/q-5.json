@@ -1,0 +1,21 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"B\",\n \"explanation\": \"In⠀a⠀life-or-death⠀emergency,⠀such⠀as⠀the⠀need⠀for⠀CPR,⠀most⠀individuals,⠀especially⠀a⠀'best⠀friend',⠀would⠀prioritize⠀saving⠀a⠀life.⠀The⠀past⠀conflict,⠀described⠀as⠀a⠀childhood⠀verbal⠀attack⠀over⠀a⠀Pokemon⠀collection,⠀is⠀a⠀relatively⠀minor⠀grievance⠀compared⠀to⠀the⠀immediate⠀threat⠀to⠀Peter's⠀life.⠀While⠀the⠀recent⠀text⠀exchange⠀might⠀bring⠀up⠀uncomfortable⠀memories,⠀the⠀overwhelming⠀human⠀instinct⠀to⠀help⠀someone⠀in⠀critical⠀danger,⠀combined⠀with⠀the⠀bond⠀of⠀friendship,⠀would⠀almost⠀certainly⠀compel⠀Paul⠀to⠀act.⠀The⠀detail⠀about⠀storing⠀texts⠀in⠀the⠀cloud⠀is⠀a⠀distractor,⠀as⠀it⠀doesn't⠀impact⠀Paul's⠀immediate⠀decision-making⠀in⠀an⠀emergency.⠀Options⠀A,⠀C,⠀D,⠀and⠀E⠀imply⠀a⠀level⠀of⠀malice,⠀indifference,⠀or⠀hesitation⠀that⠀is⠀unlikely⠀for⠀a⠀'best⠀friend'⠀in⠀such⠀a⠀dire⠀situation.⠀Option⠀F⠀is⠀unrealistic⠀given⠀the⠀time-sensitive⠀nature⠀of⠀CPR.⠀Therefore,⠀Paul⠀would⠀definitely⠀help⠀Peter.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 11972,
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 362,
+    "total_tokens": 2249
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:02.383Z"
+}

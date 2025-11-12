@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"When the car is halfway over the 250 m bridge (i.e., 125 m from the center along the bridge), the glove drops. The car is moving north; the bridge is over a river that flows 5 km/h east. The wind is only 1 km/h westward and not strong enough to matter significantly; the glove is waterproof, so after falling into the water it drifts with the river current. Key subtlety: the bridge length (250 m) and car’s northward motion do not matter to the glove’s horizontal drift once it is in the water; only the river’s eastward flow does. In 1 hour, carried by a 5 km/h eastward current, the glove will be about 5 km east of its drop point. The drop point is directly below the car at mid-bridge, so relative to the bridge center, after 1 hour the glove is approximately 5 km east. That matches option A (≈4 km east) better than any northward or >30 km options, which are clearly incorrect given the speeds involved.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 6110,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 240,
+    "total_tokens": 638
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.828Z"
+}

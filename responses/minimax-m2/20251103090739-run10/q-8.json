@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "The problem involves three fruits on a shelf: a green apple, a red pear, and a pink peach. The three students have scarves in corresponding colors: green, red, and pink.\n\nA yellow banana is placed underneath the pink peach, and a purple plum is placed on top of the pink peach, resulting in five fruits total: green apple, red pear, pink peach, yellow banana, and purple plum.\n\nThe red-scarfed boy eats the red pear, leaving the green apple, pink peach, yellow banana, and purple plum.\n\nThe green-scarfed boy eats the green apple and three other fruits. Since there are exactly three remaining fruits after the red-scarfed boy's action (pink peach, yellow banana, and purple plum), the green-scarfed boy consumes all of them.\n\nThus, all five fruits are eaten: the red-scarfed boy eats the red pear, and the green-scarfed boy eats the green apple, pink peach, yellow banana, and purple plum.\n\nNo fruits remain for the pink-scarfed boy, so he eats no fruits.\n\nThe placement of the yellow banana underneath and the purple plum on top of the pink peach does not affect the eating process, as the fruits are treated as separate entities for consumption. The green-scarfed boy's consumption of \"three other fruits\" refers to the remaining fruits after the red-scarfed boy's action, and the scarf color associations (green with green apple, red with red pear) do not influence the eating of other fruits.\n\nTherefore, the pink-scarfed boy eats no fruits.\n\n**Answer: F. eat no fruits**",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 78653,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 4443,
+    "total_tokens": 4629
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:58.353Z"
+}

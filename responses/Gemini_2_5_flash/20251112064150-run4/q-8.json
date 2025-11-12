@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"Let's track the fruits and who eats them:\\n\\n1.  **Initial fruits on the shelf:** Green apple, Red pear, Pink peach.\\n2.  **Fruits added:** A yellow banana is placed underneath the pink peach, and a purple plum is placed on top of the pink peach.\\n    *   Current fruits on the shelf: Green apple, Red pear, Pink peach, Yellow banana, Purple plum.\\n\\n3.  **Red-scarfed boy's action:** \\\"The red-scarfed boy eats the red pear.\\\"\\n    *   Fruits remaining: Green apple, Pink peach, Yellow banana, Purple plum.\\n\\n4.  **Green-scarfed boy's action:** \\\"The green-scarfed boy eats the green apple and three other fruits.\\\"\\n    *   The green apple is eaten.\\n    *   The 'three other fruits' available are the Pink peach, Yellow banana, and Purple plum. The green-scarfed boy eats all of these.\\n    *   After the green-scarfed boy eats, there are no fruits left on the shelf.\\n\\n5.  **Pink-scarfed boy's action:** Since all fruits have been eaten by the other two students, the pink-scarfed boy will eat no fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 6040,
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 294,
+    "total_tokens": 1572
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:56.432Z"
+}

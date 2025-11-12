@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The key to this puzzle is the phrasing 'Amy who always speaks mistruths and Sam who always lies.' A mistruth is a lie, so both sisters are liars. This is a variation of the classic Knights and Knaves puzzle. Let's analyze question A: 'What would your sister say if I asked her which path leads to the treasure?'. You ask this to one sister, who is a liar. She must think about what her sister (also a liar) would say. Her sister, if asked, would lie and point to the wrong path. The sister you are talking to must then lie about what her sister would say. Lying about the wrong path means she will point you to the correct path. This double negative always reveals the truth. The other questions are incorrect: C will always lead you to the wrong path, and B, D, E, and F do not help you find the correct path.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 24458,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 209,
+    "total_tokens": 3216
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:37.521Z"
+}

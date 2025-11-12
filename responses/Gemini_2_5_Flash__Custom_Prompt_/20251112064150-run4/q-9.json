@@ -1,0 +1,21 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\": \"A\", \"explanation\": \"1. Initially,_Agatha_makes_a_stack_of_5_whole_sandwiches_in_Room_A._So,_Room_A_has_5_sandwiches,_and_Room_B_has_0.\\n2. Agatha_then_tapes_the_top_surface_of_the_uppermost_sandwich_to_the_bottom_of_her_walking_stick._This_means_1_sandwich_is_now_attached_to_her_walking_stick. The_remaining_4_sandwiches_are_still_in_the_stack_in_Room_A.\\n3. Agatha_then_walks_to_Room_B,_carrying_her_walking_stick._The_1_sandwich_attached_to_the_walking_stick_moves_with_her_to_Room_B._The_4_sandwiches_that_were_left_in_the_stack_remain_in_Room_A.\\n4. The_question_asks_how_many_whole_sandwiches_are_there_now,_'in_each_room'._A_common_trick_in_such_spatial_reasoning_questions_is_that_an_item_being_actively_carried_or_attached_to_a_person/object_in_transit_is_not_considered_'in'_the_room_in_the_sense_of_being_placed_or_stored_there. If_the_sandwich_is_still_taped_to_Agatha's_walking_stick_and_not_placed_down_in_Room_B,_it_would_not_be_counted_as_'in_Room_B'.\\n\\nBased_on_this_interpretation:\\n*   Room_A_still_contains_the_4_sandwiches_that_were_not_moved.\\n*   Room_B_contains_0_sandwiches,_as_the_one_sandwich_that_moved_is_still_attached_to_the_walking_stick_and_not_considered_'in'_the_room.\\n\\nTherefore,_there_are_4_whole_sandwiches_in_Room_A_and_0_whole_sandwiches_in_Room_B.\"}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 28643,
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 521,
+    "total_tokens": 6080
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:19.056Z"
+}

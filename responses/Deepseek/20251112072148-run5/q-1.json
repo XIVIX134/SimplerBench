@@ -1,0 +1,28 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"In a real-world scenario, ice cubes placed in a hot frying pan would melt almost instantly due to the heat required for frying a crispy egg. Beth places ice cubes at the start of the first, second, and third minutes, but by the end of each minute, they would have melted and are no longer whole. The average number placed per minute (which calculates to X=6 if frying lasted three minutes or X=11 if four minutes) is irrelevant for the number of whole ice cubes present at the end, as melting ensures no whole ice cubes remain. Thus, at the end of the third minute, there are zero whole ice cubes in the pan.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 187175,
+  "usage": {
+    "prompt_tokens": 329,
+    "completion_tokens": 4327,
+    "total_tokens": 4656,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4177
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 9
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T07:24:55.272Z"
+}

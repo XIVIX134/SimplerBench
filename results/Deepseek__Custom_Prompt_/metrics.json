@@ -1,0 +1,195 @@
+{
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "runs": [
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112064150-run1",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:48:31.171Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 228165,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 54502,
+        "total_tokens": 58556
+      },
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112064150-run2",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:47:54.213Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 208062.3,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 47892,
+        "total_tokens": 51946
+      },
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112064150-run3",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:48:22.120Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 207277.2,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 49147,
+        "total_tokens": 53201
+      },
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112064150-run4",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:47:23.899Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 216924.6,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 50533,
+        "total_tokens": 54587
+      },
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112064150-run5",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:46:36.730Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 209774.3,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 48239,
+        "total_tokens": 52293
+      },
+      "parameters": {
+        "temperature": 0.7,
+        "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112072148-run1",
+      "startedAt": "2025-11-12T07:33:19.570Z",
+      "finishedAt": "2025-11-12T07:38:59.298Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 210258.2,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 48559,
+        "total_tokens": 52613
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112072148-run2",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:28:55.497Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 223244.2,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 51729,
+        "total_tokens": 55783
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112072148-run3",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:29:01.142Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 235197.1,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 54470,
+        "total_tokens": 58524
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112072148-run4",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:27:27.086Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 213268.1,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 49394,
+        "total_tokens": 53448
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek (Custom Prompt)",
+      "runId": "20251112072148-run5",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:26:58.301Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 218239.5,
+      "usage_sum": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 50849,
+        "total_tokens": 54903
+      }
+    }
+  ],
+  "overall": {
+    "accuracy": 0.68,
+    "avg_latency_ms": 217041.05,
+    "total_runs": 10
+  }
+}

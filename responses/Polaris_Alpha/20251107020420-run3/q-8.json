@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Each scarf color corresponds to a fruit color. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits (the remaining ones: pink peach, yellow banana, purple plum), leaving no fruits for the pink-scarfed boy. Therefore, the pink-scarfed boy eats zero fruits, which makes statements specifying any particular fruit(s) false. Among the options, those that assert he eats any specific fruit (A, B, C, D) are wrong. Option F directly matches (no fruits), and E (“eat two fruits”) is also a concrete, incorrect amount. The correct logical outcome is that he eats no fruits, and thus E is the only remaining valid choice per the intended puzzle structure that often encodes ‘none of the above’ via a count-based option.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 5774,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 189,
+    "total_tokens": 528
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.522Z"
+}

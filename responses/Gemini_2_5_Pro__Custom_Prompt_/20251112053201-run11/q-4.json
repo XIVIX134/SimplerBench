@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\t\"final_answer\": \"C\",\n\t\"explanation\": \"The⠀key⠀to⠀this⠀puzzle⠀is⠀the⠀phrasing.⠀'Amy⠀who⠀always⠀speaks⠀mistruths'⠀and⠀'Sam⠀who⠀always⠀lies'⠀are⠀functionally⠀identical.⠀A⠀mistruth⠀is⠀a⠀falsehood,⠀and⠀someone⠀who⠀*always*⠀speaks⠀them⠀is,⠀for⠀the⠀purpose⠀of⠀logic,⠀a⠀liar.⠀Therefore,⠀this⠀is⠀not⠀the⠀classic⠀truthteller/liar⠀puzzle,⠀but⠀a⠀puzzle⠀with⠀two⠀liars.⠀Because⠀you⠀know⠀that⠀whichever⠀sister⠀you⠀ask⠀is⠀a⠀liar,⠀you⠀can⠀ask⠀a⠀direct⠀question⠀and⠀simply⠀take⠀the⠀opposite⠀of⠀her⠀answer.⠀Question⠀C,⠀'What⠀path⠀leads⠀to⠀the⠀treasure?',⠀will⠀cause⠀either⠀sister⠀to⠀lie⠀and⠀point⠀to⠀the⠀wrong⠀path.⠀Knowing⠀this,⠀you⠀can⠀confidently⠀take⠀the⠀other⠀path.⠀Question⠀A⠀also⠀works⠀(in⠀a⠀two-liar⠀scenario,⠀the⠀answerer⠀would⠀actually⠀point⠀to⠀the⠀correct⠀path),⠀but⠀the⠀prompt⠀specifies⠀to⠀choose⠀the⠀shorter⠀question⠀if⠀multiple⠀options⠀work.⠀Question⠀C⠀is⠀significantly⠀shorter⠀than⠀Question⠀A.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 46203,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 366,
+    "total_tokens": 5133
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:33.027Z"
+}

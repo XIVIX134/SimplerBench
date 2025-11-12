@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Agatha starts with 5 whole sandwiches in Room A. She tapes the uppermost sandwich (1 sandwich) to her walking stick and moves to Room B. This leaves 4 sandwiches remaining in Room A, which are whole.\\n\\nThe trick lies in the definition of a 'whole sandwich.' The sandwich moved to Room B is now contaminated by duct tape and adhesive, rendering it unfit for consumption or structurally compromised (depending on the interpretation of 'whole' in a puzzle context). If the sandwich attached to the walking stick is no longer considered 'whole' due to the contamination/adhesion, then Room B contains 0 whole sandwiches.\\n\\nTherefore:\\nRoom A: 4 whole sandwiches.\\nRoom B: 0 whole sandwiches.\\n\\nThis matches Option A.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 19339,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 178,
+    "total_tokens": 4097
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:16.564Z"
+}

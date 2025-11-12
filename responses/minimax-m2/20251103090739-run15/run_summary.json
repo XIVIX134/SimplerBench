@@ -1,0 +1,19 @@
+{
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "runId": "20251103090739-run15",
+  "startedAt": "2025-11-03T09:11:32.939Z",
+  "finishedAt": "2025-11-03T09:18:43.739Z",
+  "question_count": 10,
+  "correct_count": 4,
+  "accuracy": 0.4,
+  "avg_latency_ms": 112028.9,
+  "usage_sum": {
+    "prompt_tokens": 2058,
+    "completion_tokens": 55076,
+    "total_tokens": 57134
+  },
+  "parameters": {
+    "temperature": 0.7
+  }
+}

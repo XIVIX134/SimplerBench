@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"D\",\n\"explanation\": \"The⠀question⠀is⠀a⠀trick⠀question⠀that⠀plays⠀on⠀assumptions⠀about⠀real-world⠀physics.⠀Agatha⠀sticks⠀the⠀topmost⠀sandwich⠀to⠀her⠀walking⠀stick.⠀The⠀description⠀'cold,⠀fresh⠀single-slice⠀ham⠀sandwiches⠀(with⠀no⠀sauces⠀or⠀condiments)'⠀is⠀a⠀distractor,⠀designed⠀to⠀make⠀one⠀think⠀the⠀sandwiches⠀would⠀not⠀stick⠀together.⠀In⠀that⠀physically⠀realistic⠀scenario,⠀only⠀the⠀top⠀sandwich⠀would⠀move⠀to⠀Room⠀B,⠀leaving⠀4⠀in⠀Room⠀A.⠀However,⠀this⠀outcome⠀is⠀not⠀an⠀option.⠀We⠀must⠀therefore⠀ignore⠀the⠀distractor⠀and⠀assume⠀the⠀simplest⠀puzzle⠀logic:⠀the⠀'stack'⠀is⠀treated⠀as⠀a⠀single⠀unit.⠀When⠀Agatha⠀lifts⠀the⠀top⠀sandwich,⠀the⠀entire⠀stack⠀is⠀lifted⠀with⠀it.⠀Therefore,⠀all⠀5⠀sandwiches⠀are⠀moved⠀from⠀Room⠀A⠀to⠀Room⠀B.\"\n}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 29651,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 293,
+    "total_tokens": 3804
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:28.925Z"
+}

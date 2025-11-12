@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀problem⠀asks⠀for⠀the⠀position⠀of⠀the⠀glove⠀1⠀hour⠀after⠀it⠀falls,⠀relative⠀to⠀the⠀center⠀of⠀the⠀bridge.⠀The⠀glove⠀falls⠀from⠀the⠀car⠀when⠀the⠀car⠀is⠀halfway⠀across⠀the⠀250m⠀bridge,⠀meaning⠀it⠀falls⠀at⠀the⠀center⠀of⠀the⠀bridge⠀and⠀lands⠀in⠀the⠀river⠀below.⠀Once⠀the⠀glove⠀is⠀in⠀the⠀water,⠀its⠀northward⠀motion⠀(from⠀the⠀car)⠀stops.⠀Its⠀motion⠀is⠀then⠀governed⠀by⠀the⠀river's⠀current⠀and⠀the⠀wind.⠀The⠀river⠀flows⠀eastward⠀at⠀5⠀km/h.⠀The⠀wind⠀blows⠀westward⠀at⠀1⠀km/h,⠀pushing⠀against⠀the⠀glove⠀on⠀the⠀water's⠀surface.⠀The⠀net⠀eastward⠀velocity⠀of⠀the⠀glove⠀is⠀the⠀river's⠀speed⠀minus⠀the⠀wind's⠀speed:⠀5⠀km/h⠀(east)⠀-⠀1⠀km/h⠀(west)⠀=⠀4⠀km/h⠀(east).⠀After⠀1⠀hour,⠀the⠀glove⠀will⠀have⠀traveled⠀a⠀distance⠀of⠀4⠀km/h⠀*⠀1⠀hour⠀=⠀4⠀km.⠀Since⠀its⠀northward⠀motion⠀stopped,⠀its⠀position⠀relative⠀to⠀the⠀center⠀of⠀the⠀bridge⠀(where⠀it⠀fell)⠀is⠀approximately⠀4⠀km⠀eastward.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 17339,
+  "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 413,
+    "total_tokens": 2114
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:55.170Z"
+}

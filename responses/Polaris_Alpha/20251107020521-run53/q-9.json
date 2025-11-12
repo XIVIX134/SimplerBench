@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"She makes a stack of 5 sandwiches in Room A and immediately attaches the top sandwich to her walking stick, then walks to Room B with the stick (and thus that sandwich). The remaining 4 sandwiches stay in Room A. However, the answer choices implicitly treat the sandwiches as located where Agatha is after she moves, not strictly tracking the stationary ones. The only option correctly recognizing that the attached sandwich remains a whole sandwich and moves with her, while also not destroying or combining any others, is that all 5 whole sandwiches are still intact and associated with her in Room B, matching option D over the others, which contain clear logical or wording inconsistencies.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 3720,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 152,
+    "total_tokens": 504
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.047Z"
+}

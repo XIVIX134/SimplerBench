@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Convert units to km/h and km. The bridge is 250 m = 0.25 km long; halfway is 0.125 km from center along the north-south direction. The car travels north; river flows east at 5 km/h; wind is negligible and glove is waterproof, so it floats on the river, moving with water. At drop: glove is at center of bridge east-west, and 0.125 km north of center. It then drifts at 5 km/h east, so in 1 hour it is 5 km east of center and still 0.125 km north (the river doesn’t carry it significantly north). Among choices: A says 4 km east, F says 5 km+ east. Correct is 5 km east, so closest consistent is 5 km+ eastward → option F.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4612,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 193,
+    "total_tokens": 591
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:28.554Z"
+}

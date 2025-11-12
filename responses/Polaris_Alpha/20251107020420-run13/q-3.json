@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"The key is who is slowed the most by their described actions, not their ages. Jeff both slowly counts from -10 to 10 (even with one number forgotten, this is many deliberate spoken beats) and then staggers over the line, explicitly suggesting extra delay and impaired speed. Jo diverts briefly up the stairs and pauses, but is described as hurrying/racing, implying he compensates with speed. Jim completes a long tweet, waves, thinks, then walks, but nothing suggests he is slower than someone staggering after an extended count. Staggering plus the counting delay makes Jeff the one who most likely finishes last.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 4173,
+  "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 147,
+    "total_tokens": 536
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:24.928Z"
+}

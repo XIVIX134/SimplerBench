@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Agatha makes a stack of 5 single-slice ham sandwiches in Room A. She then uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. This action alters the uppermost sandwich by covering its top surface with duct tape, potentially compromising its status as a \"whole\" sandwich, as it is no longer in its original, untouched condition.\n\nAfter taping, the uppermost sandwich is attached to the walking stick, while the remaining 4 sandwiches remain as an intact stack in Room A. When Agatha walks to Room B with her walking stick, she carries only the walking stick with the uppermost sandwich attached, leaving the stack of 4 sandwiches in Room A.\n\nAt the point after Agatha has arrived in Room B:\n- The 4 sandwiches left in Room A are untouched and thus remain whole.\n- The sandwich attached to the walking stick in Room B is altered by the duct tape and is no longer considered a \"whole\" sandwich, as it is not in its original condition.\n\nTherefore, there are 4 whole sandwiches in Room A and 0 whole sandwiches in Room B, corresponding to option A.\n\n```json\n{\n    \"final_answer\": \"A\"\n}\n```",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 129552,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 7437,
+    "total_tokens": 7636
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:13:40.241Z"
+}

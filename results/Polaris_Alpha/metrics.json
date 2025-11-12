@@ -1,0 +1,1915 @@
+{
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "runs": [
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run1",
+      "startedAt": "2025-11-07T02:02:41.725Z",
+      "finishedAt": "2025-11-07T02:02:49.194Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 4286.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1590,
+        "total_tokens": 5100
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run10",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:54.174Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 4596.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1536,
+        "total_tokens": 5046
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run11",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:50.477Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 4273.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1311,
+        "total_tokens": 4821
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run12",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:47.815Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3487.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1179,
+        "total_tokens": 4689
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run13",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:49.757Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3947.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1385,
+        "total_tokens": 4895
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run14",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:54.615Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4616.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1400,
+        "total_tokens": 4910
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run15",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:48.248Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 4124.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1426,
+        "total_tokens": 4936
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run16",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:49.206Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 4001,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1420,
+        "total_tokens": 4930
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run17",
+      "startedAt": "2025-11-07T02:02:41.767Z",
+      "finishedAt": "2025-11-07T02:02:48.041Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 4211.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1570,
+        "total_tokens": 5080
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run18",
+      "startedAt": "2025-11-07T02:02:41.767Z",
+      "finishedAt": "2025-11-07T02:02:47.973Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4220.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1503,
+        "total_tokens": 5013
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run19",
+      "startedAt": "2025-11-07T02:02:41.767Z",
+      "finishedAt": "2025-11-07T02:02:48.923Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4151,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1475,
+        "total_tokens": 4985
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run2",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:50.432Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4247.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1548,
+        "total_tokens": 5058
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run20",
+      "startedAt": "2025-11-07T02:02:41.767Z",
+      "finishedAt": "2025-11-07T02:02:47.391Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3980.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1282,
+        "total_tokens": 4792
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run3",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:48.627Z",
+      "question_count": 10,
+      "correct_count": 6,
+      "accuracy": 0.6,
+      "avg_latency_ms": 3579.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1293,
+        "total_tokens": 4803
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run4",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:48.640Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3688.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1249,
+        "total_tokens": 4759
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run5",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:48.305Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3993,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1438,
+        "total_tokens": 4948
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run6",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:49.560Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3790.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1215,
+        "total_tokens": 4725
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run7",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:49.081Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3712.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1442,
+        "total_tokens": 4952
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run8",
+      "startedAt": "2025-11-07T02:02:41.765Z",
+      "finishedAt": "2025-11-07T02:02:47.434Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3840.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1361,
+        "total_tokens": 4871
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020241-run9",
+      "startedAt": "2025-11-07T02:02:41.766Z",
+      "finishedAt": "2025-11-07T02:02:50.028Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3838.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1425,
+        "total_tokens": 4935
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run1",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:32.198Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 4846.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1410,
+        "total_tokens": 4920
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run10",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:29.202Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 5518.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1491,
+        "total_tokens": 5001
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run11",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.992Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4750.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1239,
+        "total_tokens": 4749
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run12",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.732Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 4923.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1382,
+        "total_tokens": 4892
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run13",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.134Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4350,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1139,
+        "total_tokens": 4649
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run14",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.220Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4776,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1027,
+        "total_tokens": 4537
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run15",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:29.321Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 5571.7,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1549,
+        "total_tokens": 5059
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run16",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.135Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 5299.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1255,
+        "total_tokens": 4765
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run17",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.839Z",
+      "question_count": 10,
+      "correct_count": 6,
+      "accuracy": 0.6,
+      "avg_latency_ms": 5176.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1354,
+        "total_tokens": 4864
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run18",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:28.028Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 5083.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1304,
+        "total_tokens": 4814
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run19",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:29.577Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 5987.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1547,
+        "total_tokens": 5057
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run2",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:28.068Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 5164.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1457,
+        "total_tokens": 4967
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run20",
+      "startedAt": "2025-11-07T02:04:20.695Z",
+      "finishedAt": "2025-11-07T02:04:27.364Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 5093.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1365,
+        "total_tokens": 4875
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run3",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:26.930Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 4860.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1309,
+        "total_tokens": 4819
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run4",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:27.716Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4970.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1483,
+        "total_tokens": 4993
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run5",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:26.925Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 4611.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1174,
+        "total_tokens": 4684
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run6",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:29.044Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 5527.7,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1400,
+        "total_tokens": 4910
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run7",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:29.298Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 5628.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1426,
+        "total_tokens": 4936
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run8",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:29.279Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 6025.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1624,
+        "total_tokens": 5134
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020420-run9",
+      "startedAt": "2025-11-07T02:04:20.694Z",
+      "finishedAt": "2025-11-07T02:04:27.777Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 5035.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1354,
+        "total_tokens": 4864
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run1",
+      "startedAt": "2025-11-07T02:05:21.883Z",
+      "finishedAt": "2025-11-07T02:05:26.042Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3507.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1200,
+        "total_tokens": 4710
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run10",
+      "startedAt": "2025-11-07T02:05:21.890Z",
+      "finishedAt": "2025-11-07T02:05:29.298Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3989.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1405,
+        "total_tokens": 4915
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run11",
+      "startedAt": "2025-11-07T02:05:21.893Z",
+      "finishedAt": "2025-11-07T02:05:28.781Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3661.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1369,
+        "total_tokens": 4879
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run12",
+      "startedAt": "2025-11-07T02:05:21.893Z",
+      "finishedAt": "2025-11-07T02:05:29.729Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3968.7,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1366,
+        "total_tokens": 4876
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run13",
+      "startedAt": "2025-11-07T02:05:21.894Z",
+      "finishedAt": "2025-11-07T02:05:30.247Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3841,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1135,
+        "total_tokens": 4645
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run14",
+      "startedAt": "2025-11-07T02:05:21.894Z",
+      "finishedAt": "2025-11-07T02:05:29.621Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3757,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1068,
+        "total_tokens": 4578
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run15",
+      "startedAt": "2025-11-07T02:05:21.899Z",
+      "finishedAt": "2025-11-07T02:05:30.141Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 4250.7,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1490,
+        "total_tokens": 5000
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run16",
+      "startedAt": "2025-11-07T02:05:21.900Z",
+      "finishedAt": "2025-11-07T02:05:29.923Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3868.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1346,
+        "total_tokens": 4856
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run17",
+      "startedAt": "2025-11-07T02:05:21.901Z",
+      "finishedAt": "2025-11-07T02:05:29.064Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3534.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1110,
+        "total_tokens": 4620
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run18",
+      "startedAt": "2025-11-07T02:05:21.903Z",
+      "finishedAt": "2025-11-07T02:05:39.751Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 5678.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1398,
+        "total_tokens": 4908
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run19",
+      "startedAt": "2025-11-07T02:05:21.904Z",
+      "finishedAt": "2025-11-07T02:05:31.713Z",
+      "question_count": 10,
+      "correct_count": 1,
+      "accuracy": 0.1,
+      "avg_latency_ms": 4129.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1424,
+        "total_tokens": 4934
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run2",
+      "startedAt": "2025-11-07T02:05:21.888Z",
+      "finishedAt": "2025-11-07T02:05:30.855Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4309.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1692,
+        "total_tokens": 5202
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run20",
+      "startedAt": "2025-11-07T02:05:21.904Z",
+      "finishedAt": "2025-11-07T02:05:31.022Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4518.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1412,
+        "total_tokens": 4922
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run21",
+      "startedAt": "2025-11-07T02:05:26.044Z",
+      "finishedAt": "2025-11-07T02:05:31.533Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3838.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1559,
+        "total_tokens": 5069
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run22",
+      "startedAt": "2025-11-07T02:05:27.891Z",
+      "finishedAt": "2025-11-07T02:05:33.031Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3603.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1565,
+        "total_tokens": 5075
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run23",
+      "startedAt": "2025-11-07T02:05:28.426Z",
+      "finishedAt": "2025-11-07T02:05:33.357Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3305.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1403,
+        "total_tokens": 4913
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run24",
+      "startedAt": "2025-11-07T02:05:28.784Z",
+      "finishedAt": "2025-11-07T02:05:34.319Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3667.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1430,
+        "total_tokens": 4940
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run25",
+      "startedAt": "2025-11-07T02:05:29.067Z",
+      "finishedAt": "2025-11-07T02:05:33.812Z",
+      "question_count": 10,
+      "correct_count": 1,
+      "accuracy": 0.1,
+      "avg_latency_ms": 3498.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1511,
+        "total_tokens": 5021
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run26",
+      "startedAt": "2025-11-07T02:05:29.185Z",
+      "finishedAt": "2025-11-07T02:05:36.365Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3450.7,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1460,
+        "total_tokens": 4970
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run27",
+      "startedAt": "2025-11-07T02:05:29.300Z",
+      "finishedAt": "2025-11-07T02:05:33.994Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3435.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1462,
+        "total_tokens": 4972
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run28",
+      "startedAt": "2025-11-07T02:05:29.536Z",
+      "finishedAt": "2025-11-07T02:05:35.475Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3550.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1582,
+        "total_tokens": 5092
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run29",
+      "startedAt": "2025-11-07T02:05:29.624Z",
+      "finishedAt": "2025-11-07T02:05:33.247Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 2958.7,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1154,
+        "total_tokens": 4664
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run3",
+      "startedAt": "2025-11-07T02:05:21.889Z",
+      "finishedAt": "2025-11-07T02:05:28.425Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3655,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1295,
+        "total_tokens": 4805
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run30",
+      "startedAt": "2025-11-07T02:05:29.731Z",
+      "finishedAt": "2025-11-07T02:05:35.761Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3480.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1470,
+        "total_tokens": 4980
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run31",
+      "startedAt": "2025-11-07T02:05:29.920Z",
+      "finishedAt": "2025-11-07T02:05:34.990Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3264.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1361,
+        "total_tokens": 4871
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run32",
+      "startedAt": "2025-11-07T02:05:29.947Z",
+      "finishedAt": "2025-11-07T02:05:35.137Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3520.1,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1328,
+        "total_tokens": 4838
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run33",
+      "startedAt": "2025-11-07T02:05:30.026Z",
+      "finishedAt": "2025-11-07T02:05:34.631Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 2960.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1136,
+        "total_tokens": 4646
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run34",
+      "startedAt": "2025-11-07T02:05:30.144Z",
+      "finishedAt": "2025-11-07T02:05:36.317Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3947,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1369,
+        "total_tokens": 4879
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run35",
+      "startedAt": "2025-11-07T02:05:30.248Z",
+      "finishedAt": "2025-11-07T02:05:39.669Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 4422.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1254,
+        "total_tokens": 4764
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run36",
+      "startedAt": "2025-11-07T02:05:30.857Z",
+      "finishedAt": "2025-11-07T02:05:37.148Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3701.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1464,
+        "total_tokens": 4974
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run37",
+      "startedAt": "2025-11-07T02:05:31.024Z",
+      "finishedAt": "2025-11-07T02:05:36.082Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3517.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1241,
+        "total_tokens": 4751
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run38",
+      "startedAt": "2025-11-07T02:05:31.538Z",
+      "finishedAt": "2025-11-07T02:05:37.366Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3749.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1400,
+        "total_tokens": 4910
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run39",
+      "startedAt": "2025-11-07T02:05:31.714Z",
+      "finishedAt": "2025-11-07T02:05:36.647Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3185.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1297,
+        "total_tokens": 4807
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run4",
+      "startedAt": "2025-11-07T02:05:21.889Z",
+      "finishedAt": "2025-11-07T02:05:29.534Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 4851.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1537,
+        "total_tokens": 5047
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run40",
+      "startedAt": "2025-11-07T02:05:31.886Z",
+      "finishedAt": "2025-11-07T02:05:37.641Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3726.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1587,
+        "total_tokens": 5097
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run41",
+      "startedAt": "2025-11-07T02:05:33.033Z",
+      "finishedAt": "2025-11-07T02:05:38.282Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3530.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1392,
+        "total_tokens": 4902
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run42",
+      "startedAt": "2025-11-07T02:05:33.248Z",
+      "finishedAt": "2025-11-07T02:05:38.196Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3126.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1316,
+        "total_tokens": 4826
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run43",
+      "startedAt": "2025-11-07T02:05:33.358Z",
+      "finishedAt": "2025-11-07T02:05:38.041Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3025.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1288,
+        "total_tokens": 4798
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run44",
+      "startedAt": "2025-11-07T02:05:33.813Z",
+      "finishedAt": "2025-11-07T02:05:38.561Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3350.2,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1488,
+        "total_tokens": 4998
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run45",
+      "startedAt": "2025-11-07T02:05:33.995Z",
+      "finishedAt": "2025-11-07T02:05:38.324Z",
+      "question_count": 10,
+      "correct_count": 1,
+      "accuracy": 0.1,
+      "avg_latency_ms": 3090.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1229,
+        "total_tokens": 4739
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run46",
+      "startedAt": "2025-11-07T02:05:34.320Z",
+      "finishedAt": "2025-11-07T02:05:40.109Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3205.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1304,
+        "total_tokens": 4814
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run47",
+      "startedAt": "2025-11-07T02:05:34.633Z",
+      "finishedAt": "2025-11-07T02:05:40.009Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3619.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1540,
+        "total_tokens": 5050
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run48",
+      "startedAt": "2025-11-07T02:05:34.991Z",
+      "finishedAt": "2025-11-07T02:05:38.807Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 2932.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1195,
+        "total_tokens": 4705
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run49",
+      "startedAt": "2025-11-07T02:05:35.138Z",
+      "finishedAt": "2025-11-07T02:05:40.584Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3110.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1232,
+        "total_tokens": 4742
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run5",
+      "startedAt": "2025-11-07T02:05:21.889Z",
+      "finishedAt": "2025-11-07T02:05:27.888Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3632.9,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1281,
+        "total_tokens": 4791
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run50",
+      "startedAt": "2025-11-07T02:05:35.476Z",
+      "finishedAt": "2025-11-07T02:05:40.031Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3470.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1414,
+        "total_tokens": 4924
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run51",
+      "startedAt": "2025-11-07T02:05:35.762Z",
+      "finishedAt": "2025-11-07T02:05:40.734Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3057.8,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1207,
+        "total_tokens": 4717
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run52",
+      "startedAt": "2025-11-07T02:05:36.083Z",
+      "finishedAt": "2025-11-07T02:05:40.309Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3158,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1280,
+        "total_tokens": 4790
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run53",
+      "startedAt": "2025-11-07T02:05:36.318Z",
+      "finishedAt": "2025-11-07T02:05:40.729Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3297.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1333,
+        "total_tokens": 4843
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run54",
+      "startedAt": "2025-11-07T02:05:36.366Z",
+      "finishedAt": "2025-11-07T02:05:43.254Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3318.5,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1321,
+        "total_tokens": 4831
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run55",
+      "startedAt": "2025-11-07T02:05:36.648Z",
+      "finishedAt": "2025-11-07T02:05:45.211Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 4139.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1840,
+        "total_tokens": 5350
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run56",
+      "startedAt": "2025-11-07T02:05:37.149Z",
+      "finishedAt": "2025-11-07T02:05:41.985Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3539.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1424,
+        "total_tokens": 4934
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run57",
+      "startedAt": "2025-11-07T02:05:37.367Z",
+      "finishedAt": "2025-11-07T02:05:42.462Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3218.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1330,
+        "total_tokens": 4840
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run58",
+      "startedAt": "2025-11-07T02:05:37.643Z",
+      "finishedAt": "2025-11-07T02:05:42.618Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 3355.4,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1296,
+        "total_tokens": 4806
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run59",
+      "startedAt": "2025-11-07T02:05:38.041Z",
+      "finishedAt": "2025-11-07T02:05:44.130Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3429.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1378,
+        "total_tokens": 4888
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run6",
+      "startedAt": "2025-11-07T02:05:21.890Z",
+      "finishedAt": "2025-11-07T02:05:29.184Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 3773.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1380,
+        "total_tokens": 4890
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run60",
+      "startedAt": "2025-11-07T02:05:38.197Z",
+      "finishedAt": "2025-11-07T02:05:43.705Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "failed_count": 4,
+      "accuracy": 0.3,
+      "avg_latency_ms": 2787.4,
+      "usage_sum": {
+        "prompt_tokens": 1980,
+        "completion_tokens": 764,
+        "total_tokens": 2744
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run7",
+      "startedAt": "2025-11-07T02:05:21.890Z",
+      "finishedAt": "2025-11-07T02:05:29.911Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 3747.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1256,
+        "total_tokens": 4766
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run8",
+      "startedAt": "2025-11-07T02:05:21.890Z",
+      "finishedAt": "2025-11-07T02:05:30.025Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 3903.3,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1430,
+        "total_tokens": 4940
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "openrouter/polaris-alpha",
+      "model_name": "Polaris Alpha",
+      "runId": "20251107020521-run9",
+      "startedAt": "2025-11-07T02:05:21.890Z",
+      "finishedAt": "2025-11-07T02:05:31.884Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 4805.6,
+      "usage_sum": {
+        "prompt_tokens": 3510,
+        "completion_tokens": 1585,
+        "total_tokens": 5095
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    }
+  ],
+  "overall": {
+    "accuracy": 0.34400000000000036,
+    "avg_latency_ms": 4017.189,
+    "total_runs": 100
+  }
+}

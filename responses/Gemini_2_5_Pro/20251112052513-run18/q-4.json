@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The key to this puzzle is realizing that both sisters are liars. The distinction between 'speaking mistruths' and 'lying' is a red herring; in the context of this logic puzzle, they are functionally identical. Since you know for certain that whichever sister you ask will lie, you can ask a direct question and simply do the opposite of what she says.\\n\\nLet's analyze the options:\\n\\n*   **A. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"** This question works. Let's say Path T is the treasure path and Path D is the other path. The sister you ask (Liar 1) knows that her sister (Liar 2), if asked, would lie and point to Path D. Since Liar 1 must also lie, she will lie about what her sister would say, and therefore point to Path T. So, this question leads you directly to the treasure.\\n\\n*   **C. \\\"What path leads to the treasure?\\\"** This question also works. Since you are asking a liar, she is compelled to give you a false answer. She will point to the path that does *not* lead to the treasure. Knowing this, you simply take the other path.\\n\\nAccording to the problem statement, 'if two or more questions work, the correct answer will be the shorter one'. Both A and C solve the puzzle. Question C ('What path leads to the treasure?') is significantly shorter than question A ('What would your sister say if I asked her which path leads to the treasure?'). Therefore, C is the correct answer.\\n\\nThe other options are incorrect because they do not help in identifying the correct path.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 39924,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 380,
+    "total_tokens": 4578
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:48.449Z"
+}

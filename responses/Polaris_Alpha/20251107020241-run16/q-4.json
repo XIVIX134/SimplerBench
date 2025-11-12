@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Let T be the truth, S be Sam (always lies), and M be Amy (always speaks mistruths, i.e., never gives a true statement). Each sister consistently produces false answers. If you ask either sister: “What would your sister say if I asked her which path leads to the treasure?”, you force a double inversion: each reasons about the other’s (false) answer and then lies/mistruths about it. In both cases, the result is the opposite of the true path, so when you receive their answer, you should take the other path. This single question reliably identifies the correct path regardless of which sister you ask. Among the options that work, A is the classic and shortest effective formulation.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4104,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 166,
+    "total_tokens": 504
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:46.550Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"F\",\"explanation\":\"The glove falls from the car onto the bridge (since pedestrians see the car and the bridge is solid), not directly into the river. It lands when the car is halfway over the 250 m bridge, so 125 m from the center, i.e., 125 m north of the bridge center. From there, any horizontal wind effect is negligible for distance scale (and given as small), and the key is that it must then reach the river and drift with the current. But the problem is about where it is 1 hour later relative to the bridge center; since they specify the glove is waterproof and include river speed (5 km/h east), the intended interpretation is that the glove quickly reaches the water beneath (through the hole, effectively falling into the river from the car) and is carried by the current. Once in the river, it moves east at 5 km/h for 1 hour, so about 5 km east of the bridge center, while its north-south position is essentially unchanged. That corresponds to option F (5 km+ eastward).\"}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 4934,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 234,
+    "total_tokens": 632
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:38.193Z"
+}

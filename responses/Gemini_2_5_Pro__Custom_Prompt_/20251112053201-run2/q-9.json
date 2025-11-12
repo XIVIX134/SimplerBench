@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀initial⠀state⠀is⠀a⠀stack⠀of⠀5⠀whole⠀sandwiches⠀in⠀Room⠀A.⠀Agatha⠀takes⠀the⠀topmost⠀sandwich⠀and⠀sticks⠀it⠀to⠀the⠀*bottom*⠀of⠀her⠀walking⠀stick.⠀This⠀leaves⠀4⠀whole⠀sandwiches⠀in⠀the⠀stack⠀in⠀Room⠀A.⠀She⠀then⠀'walks⠀to⠀Room⠀B,⠀with⠀her⠀walking⠀stick'.⠀The⠀natural⠀interpretation⠀of⠀this⠀phrase⠀is⠀that⠀she⠀is⠀*using*⠀the⠀walking⠀stick⠀for⠀support⠀while⠀walking.⠀The⠀bottom⠀of⠀a⠀walking⠀stick⠀is⠀the⠀part⠀that⠀repeatedly⠀strikes⠀the⠀ground.⠀A⠀'cold,⠀fresh'⠀sandwich⠀is⠀soft⠀and⠀would⠀be⠀completely⠀destroyed⠀or⠀at⠀least⠀disintegrated⠀by⠀being⠀used⠀as⠀the⠀tip⠀of⠀a⠀walking⠀stick.⠀Therefore,⠀it⠀would⠀not⠀arrive⠀in⠀Room⠀B⠀as⠀a⠀'whole⠀sandwich'.⠀The⠀other⠀4⠀sandwiches⠀remained⠀untouched⠀in⠀Room⠀A.⠀The⠀final⠀count⠀is⠀4⠀whole⠀sandwiches⠀in⠀Room⠀A⠀and⠀0⠀whole⠀sandwiches⠀in⠀Room⠀B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 30516,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 338,
+    "total_tokens": 3848
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:32.387Z"
+}

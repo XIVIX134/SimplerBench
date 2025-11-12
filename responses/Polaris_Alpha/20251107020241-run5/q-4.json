@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Both sisters give systematically incorrect statements. Asking a meta-question involving the sister (A) normally works with one liar and one truth-teller, but here both are deceptive in different ways (one lies, one speaks mistruths), so predicting the sister’s answer becomes unreliable. Questions about names, numbers, or treasure contents (B, E, F) don’t reveal the correct path. Option D is about your behavior, not the path. The only viable strategy, under the puzzle’s constraint of one question to one sister, is to ask directly which path leads to the treasure and then choose the opposite of the answer given. Among the provided options that can be used this way, C is the required short, direct question.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 4056,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 165,
+    "total_tokens": 503
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:46.746Z"
+}

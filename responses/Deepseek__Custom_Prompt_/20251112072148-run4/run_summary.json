@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "runId": "20251112072148-run4",
+  "startedAt": "2025-11-12T07:21:48.044Z",
+  "finishedAt": "2025-11-12T07:27:27.086Z",
+  "question_count": 10,
+  "correct_count": 7,
+  "accuracy": 0.7,
+  "avg_latency_ms": 213268.1,
+  "usage_sum": {
+    "prompt_tokens": 4054,
+    "completion_tokens": 49394,
+    "total_tokens": 53448
+  }
+}

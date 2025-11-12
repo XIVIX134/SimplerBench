@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Bridge runs north-south; river flows east at 5 km/h; wind is too weak/irrelevant. The glove falls from mid-bridge into the river, so we track only river flow. In 1 hour, carried 5 km east from drop point. From bridge center (vertically above drop point), horizontal displacement is 5 km east. Among options, 4 km eastward (A) and 5 km+ eastward (F) are contenders; the correct ideal is 5 km, so it is closer to 5 than 4 and not >5. The test likely expects the eastward choice near 5 km, which is A as closest consistent option.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4014,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 160,
+    "total_tokens": 558
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:28.745Z"
+}

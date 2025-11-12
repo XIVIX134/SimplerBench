@@ -1,0 +1,28 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"John is likely most devastated by the steamy escapades because, despite being referred to as an 'ex-partner,' the context suggests he may have been in a relationship with Jen when she hooked up with Jack while he was away and care-free. Learning about this personal betrayal upon his return, after being isolated without internet, would be more shocking and emotionally devastating than the other news, such as the nuclear war, which is less personal. The other options are distractors: wider international events (A) are serious but not as personally impactful, lack of internet (B) is no longer an issue, the dog (C) and diet (E) are trivial, and sea sickness (D) is not mentioned as a current concern.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 131054,
+  "usage": {
+    "prompt_tokens": 365,
+    "completion_tokens": 2995,
+    "total_tokens": 3360,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2830
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 45
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:44:01.508Z"
+}

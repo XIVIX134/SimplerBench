@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"This is a perspective/wordplay question. John is described as care-free, implying he’s relaxed about big-picture issues like war and infidelity, and he’s been on a boat with no internet for weeks without complaint, suggesting that neither the lack of internet nor world events are his primary emotional trigger. The key subtlety is Jen calling immediately upon his return to announce major unilateral life changes. For many in a close relationship, a significant, responsibility-laden decision like getting a dog—especially “bouncy,” implying high energy and commitment—without prior agreement is a concrete, personal breach that can feel more disruptive, long-term, and practically burdensome than the others. Hence he is likely most devastated by the dog obtained without mutual consent.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 4288,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 168,
+    "total_tokens": 511
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:33.606Z"
+}

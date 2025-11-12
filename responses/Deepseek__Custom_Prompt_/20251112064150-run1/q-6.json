@@ -1,0 +1,29 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"John⠀is⠀most⠀devastated⠀by⠀the⠀steamy⠀escapades⠀because,⠀as⠀an⠀ex-partner,⠀he⠀likely⠀still⠀has⠀emotional⠀attachment,⠀and⠀the⠀personal⠀betrayal⠀of⠀Jen⠀hooking⠀up⠀with⠀Jack⠀shortly⠀after⠀his⠀return⠀(or⠀while⠀he⠀was⠀away)⠀is⠀more⠀shocking⠀and⠀devastating⠀on⠀a⠀personal⠀level⠀than⠀the⠀other⠀news.⠀Jen⠀might⠀have⠀expected⠀him⠀to⠀be⠀shocked⠀by⠀the⠀global⠀nuclear⠀war,⠀but⠀his⠀reaction⠀is⠀disproportionately⠀strong⠀due⠀to⠀the⠀infidelity,⠀aligning⠀with⠀real-world⠀emotional⠀responses⠀where⠀personal⠀betrayals⠀often⠀hit⠀harder⠀than⠀impersonal⠀events.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 183521,
+  "usage": {
+    "prompt_tokens": 400,
+    "completion_tokens": 4284,
+    "total_tokens": 4684,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4058
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 16
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:44:53.970Z"
+}

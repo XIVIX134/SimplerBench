@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The⠀question⠀asks⠀for⠀the⠀glove's⠀position⠀relative⠀to⠀the⠀center⠀of⠀the⠀bridge,⠀one⠀hour⠀after⠀it⠀drops.⠀The⠀glove⠀drops⠀when⠀the⠀car⠀is⠀at⠀the⠀center⠀of⠀the⠀bridge.⠀Once⠀the⠀glove⠀falls⠀into⠀the⠀river,⠀its⠀motion⠀is⠀no⠀longer⠀tied⠀to⠀the⠀car.⠀The⠀car's⠀continued⠀northward⠀travel⠀at⠀30⠀km/h⠀is⠀a⠀distractor.⠀The⠀glove's⠀motion⠀is⠀determined⠀by⠀the⠀river's⠀current⠀and⠀the⠀wind.⠀The⠀river⠀flows⠀eastward⠀at⠀5⠀km/h.⠀The⠀wind⠀blows⠀westward⠀at⠀1⠀km/h,⠀pushing⠀against⠀the⠀glove's⠀movement⠀with⠀the⠀current.⠀Therefore,⠀the⠀net⠀eastward⠀velocity⠀of⠀the⠀glove⠀is⠀5⠀km/h⠀(east)⠀-⠀1⠀km/h⠀(west)⠀=⠀4⠀km/h⠀(east).⠀After⠀one⠀hour,⠀the⠀glove⠀will⠀have⠀traveled⠀4⠀km/h⠀*⠀1⠀h⠀=⠀4⠀km⠀eastward⠀from⠀the⠀point⠀where⠀it⠀dropped,⠀which⠀was⠀the⠀center⠀of⠀the⠀bridge.⠀The⠀glove⠀has⠀no⠀northward⠀or⠀southward⠀motion⠀once⠀in⠀the⠀river,⠀so⠀its⠀final⠀position⠀is⠀approximately⠀4km⠀eastward⠀of⠀the⠀center⠀of⠀the⠀bridge.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 17042,
+  "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 422,
+    "total_tokens": 2451
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:35:11.659Z"
+}

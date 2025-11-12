@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The key to this puzzle is realizing that the distinction between 'mistruths' and 'lies' is a distraction; both sisters are liars. Therefore, any direct question about the correct path will receive a false answer. Let's analyze the viable options:\\n\\n*   **A. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"** This is a classic logic puzzle question. Let's trace the logic: You ask Liar 1 what Liar 2 would say. Liar 2 would lie and point to the wrong path. Liar 1 knows this, and since she must lie, she will lie about what Liar 2 would say, thus pointing you to the correct path. This question works.\\n\\n*   **C. \\\"What path leads to the treasure?\\\"** If you ask this question to either sister (who are both liars), she will lie and point to the path that does *not* lead to the treasure. Assuming a standard riddle setup with only two paths, you can simply take the other path to find the treasure. This question also works.\\n\\nThe puzzle states, \\\"if two or more questions work, the correct answer will be the shorter one.\\\" Both question A and question C successfully lead you to the treasure. Question C (\\\"What path leads to the treasure?\\\") is significantly shorter than question A. Therefore, according to the rules of the puzzle, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 33758,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 326,
+    "total_tokens": 4128
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:18.335Z"
+}

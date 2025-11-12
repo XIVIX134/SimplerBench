@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"This is a variant of the classic two-guard puzzle, but with twisted labels: Amy always speaks mistruths (every statement is not just false, but an incorrect version of the truth), and Sam always lies (every statement is false). Option A forces a double inversion: asking one sister what the other would say about the correct path ensures that whether you question the mistruth-teller or the liar, their reported answer about the other’s response will point to the wrong path. You can then choose the opposite path to reliably reach the treasure. The other options either don’t reference paths, don’t constrain truth values in a way that reveals the correct path, or provide information unrelated to choosing the treasure path. A is also concise and uniquely effective among these choices.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4077,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 173,
+    "total_tokens": 511
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:32.874Z"
+}

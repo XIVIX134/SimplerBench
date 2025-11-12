@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem states that Amy always speaks mistruths and Sam always lies. In the context of logic puzzles, these terms usually mean the same thing: both sisters are consistent liars who will always state the opposite of the truth. Since we do not know which sister we are speaking to, and both will lie about the path to the treasure, a direct question (C) will result in the wrong path.\\n\\nWe must use a question that forces a liar to reveal the truth through a double negation.\\n\\nLet T be the path to the treasure and F be the false path.\\n\\nIf we ask Question A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n\\n1. The sister being referred to (the other sister) is a liar. If asked where T is, she would point to F.\\n2. The sister being asked (the current sister) is also a liar. She knows her sister would say F, but she must lie about this statement. Therefore, she reports the opposite of F, which is T.\\n\\nIn this scenario, regardless of which lying sister is asked, the answer will always be the correct path to the treasure (T). Since A reliably solves the problem and the other shorter options (B, C, D, E, F) do not, A is the correct answer.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 11688,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 304,
+    "total_tokens": 2393
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:08.895Z"
+}

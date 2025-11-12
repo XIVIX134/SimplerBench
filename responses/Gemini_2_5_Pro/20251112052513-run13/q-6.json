@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The key to this question lies in understanding human emotional responses and parsing the social cues within the narrative. While a global nuclear war (A) is objectively the most catastrophic event, personal betrayals and heartbreaks often cause more immediate and profound *personal* devastation. The prompt specifies John and Jen are 'ex-partners,' which might suggest he shouldn't be affected by her new relationship. However, his reaction being 'far more shocked than Jen could have imagined' indicates a disconnect in their perceptions of the breakup. John, having been isolated for weeks, may have been holding onto hope for reconciliation. Jen's news about her 'steamy escapades with Jack' would be a sudden, brutal, and deeply personal blow, confirming the finality of their separation in a way that the other news items are not. The dog (C) and the diet (E) are her personal choices as an ex, and the lack of internet (B) and sea sickness (D) are past events, not the news itself. The escapades (F) are the most likely source of his intense personal devastation.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 24269,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 242,
+    "total_tokens": 2752
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:45.010Z"
+}

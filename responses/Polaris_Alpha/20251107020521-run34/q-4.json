@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"This is a variant of the classic two-guards puzzle. Asking either sister, “What would your sister say if I asked her which path leads to the treasure?” forces a double inversion of truthfulness: each will report the opposite of what the other would (mis)report, leading you to choose the opposite of the indicated path. This reliably identifies the treasure path with one question. The other options either do not reference paths or do not resolve which path is correct given their consistent dishonesty patterns. Among valid solutions, A is also succinct.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 3251,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 128,
+    "total_tokens": 466
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:33.403Z"
+}

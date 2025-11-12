@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀question⠀is⠀designed⠀to⠀misdirect⠀the⠀reader⠀towards⠀the⠀personal⠀drama,⠀a⠀common⠀trope⠀in⠀trick⠀questions.⠀However,⠀weighing⠀the⠀options⠀logically,⠀the⠀news⠀of⠀a⠀'fast-approaching⠀global⠀nuclear⠀war,'⠀delivered⠀with⠀'certainty⠀and⠀seriousness,'⠀is⠀an⠀existential⠀threat⠀that⠀eclipses⠀all⠀other⠀concerns.⠀The⠀end⠀of⠀the⠀world,⠀the⠀death⠀of⠀everyone⠀he⠀knows,⠀and⠀his⠀own⠀demise⠀would⠀be⠀objectively⠀more⠀devastating⠀than⠀any⠀personal⠀issue,⠀including⠀an⠀ex-partner's⠀new⠀relationship.⠀While⠀John⠀might⠀be⠀upset⠀about⠀the⠀escapades,⠀the⠀term⠀'devastated'⠀most⠀accurately⠀applies⠀to⠀the⠀imminent⠀annihilation⠀of⠀humanity.⠀Jen's⠀surprise⠀at⠀his⠀shock⠀could⠀stem⠀from⠀her⠀own⠀desensitization⠀or⠀disbelief,⠀but⠀it⠀doesn't⠀change⠀the⠀objective⠀gravity⠀of⠀the⠀news⠀for⠀someone⠀hearing⠀it⠀for⠀the⠀first⠀time⠀after⠀weeks⠀of⠀isolation.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 23034,
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 332,
+    "total_tokens": 2707
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:57.671Z"
+}

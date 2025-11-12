@@ -1,0 +1,21 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The race is 200m. We must compare the time delays incurred by each participant. Jeff (63) counts slowly (20 numbers) and then staggers 200m. This is a significant delay, likely measured in a few minutes. Jim (80) reads a long tweet, waves, thinks about dinner, and then walks 200m. Reading a long tweet and the subsequent walk suggests a delay measured perhaps in several minutes (e.g., 3 to 8 minutes). Jo (69) purposefully diverts up the stairs of his local residential tower, stops, and then races the 200m. Climbing a residential tower (multiple flights of stairs) and potentially descending again before completing the 200m distance represents a massive time expenditure compared to the delays experienced by Jeff and Jim. Climbing and descending a tall building easily takes 10 to 20 minutes, making Jo's overall time significantly longer than the others. Therefore, Jo is overwhelmingly likely to finish last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 11614,
+  "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 233,
+    "total_tokens": 2274
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:08.852Z"
+}

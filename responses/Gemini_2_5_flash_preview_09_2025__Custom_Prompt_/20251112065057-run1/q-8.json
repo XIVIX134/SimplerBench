@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"There\\u2800were\\u2800initially\\u2800three\\u2800fruits\\u2800(green\\u2800apple,\\u2800red\\u2800pear,\\u2800pink\\u2800peach).\\u2800Two\\u2800more\\u2800fruits\\u2800were\\u2800added\\u2800(yellow\\u2800banana,\\u2800purple\\u2800plum).\\u2800Total\\u2800fruits:\\u28005.\\u2800The\\u2800red-scarfed\\u2800boy\\u2800eats\\u2800the\\u2800red\\u2800pear\\u2800(1\\u2800fruit).\\u2800Remaining\\u2800fruits:\\u28004\\u2800(green\\u2800apple,\\u2800pink\\u2800peach,\\u2800yellow\\u2800banana,\\u2800purple\\u2800plum).\\u2800The\\u2800green-scarfed\\u2800boy\\u2800eats\\u2800the\\u2800green\\u2800apple\\u2800and\\u2800three\\u2800other\\u2800fruits,\\u2800totaling\\u28004\\u2800fruits.\\u2800Since\\u2800only\\u28004\\u2800fruits\\u2800remained,\\u2800the\\u2800green-scarfed\\u2800boy\\u2800eats\\u2800all\\u2800the\\u2800remaining\\u2800fruits.\\u2800Zero\\u2800fruits\\u2800are\\u2800left\\u2800for\\u2800the\\u2800pink-scarfed\\u2800boy\\u2800to\\u2800eat.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 8476,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 596,
+    "total_tokens": 1966
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:05.715Z"
+}

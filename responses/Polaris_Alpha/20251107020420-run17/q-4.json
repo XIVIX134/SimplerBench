@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Standard logic puzzle, misdirection aside. One sister always lies; the other always speaks mistruths (effectively also never tells the truth). Either way, asking directly “What path leads to the treasure?” to one sister lets you use your knowledge of their fixed behavior over time or consistency across scenarios to decode the answer; among the listed options, C is the only direct, relevant, and shortest working question about the path itself. Other choices either introduce indirection that breaks under the given twist (mistruth vs lie) or are about irrelevant attributes (name, number, treasure contents), which won’t reliably reveal the correct path.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 6930,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 147,
+    "total_tokens": 485
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:27.837Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"C\",\n \"explanation\": \"The⠀key⠀to⠀this⠀puzzle⠀is⠀the⠀wording.⠀'Mistruths'⠀and⠀'lies'⠀are⠀synonyms.⠀Therefore,⠀both⠀sisters,⠀Amy⠀and⠀Sam,⠀always⠀lie.⠀Since⠀both⠀sisters⠀have⠀the⠀same⠀behavior,⠀it⠀doesn't⠀matter⠀which⠀one⠀you⠀ask.⠀Let's⠀analyze⠀the⠀viable⠀options.⠀Question⠀A:⠀'What⠀would⠀your⠀sister⠀say⠀if⠀I⠀asked⠀her⠀which⠀path⠀leads⠀to⠀the⠀treasure?'⠀Let's⠀assume⠀the⠀left⠀path⠀is⠀the⠀treasure.⠀The⠀sister⠀you⠀ask⠀knows⠀her⠀sister⠀(a⠀liar)⠀would⠀point⠀to⠀the⠀right⠀path⠀(the⠀lie).⠀Since⠀the⠀sister⠀you're⠀asking⠀is⠀also⠀a⠀liar,⠀she⠀must⠀lie⠀about⠀what⠀her⠀sister⠀would⠀say,⠀so⠀she⠀will⠀point⠀to⠀the⠀left⠀path⠀(the⠀treasure).⠀This⠀question⠀works.⠀Question⠀C:⠀'What⠀path⠀leads⠀to⠀the⠀treasure?'⠀If⠀you⠀ask⠀this⠀to⠀either⠀sister,⠀she,⠀being⠀a⠀liar,⠀will⠀point⠀to⠀the⠀wrong⠀path.⠀You⠀simply⠀take⠀the⠀other⠀path⠀to⠀find⠀the⠀treasure.⠀This⠀question⠀also⠀works.⠀The⠀problem⠀states⠀that⠀if⠀two⠀or⠀more⠀questions⠀work,⠀the⠀correct⠀answer⠀is⠀the⠀shorter⠀one.⠀Question⠀C⠀is⠀significantly⠀shorter⠀than⠀Question⠀A.⠀The⠀other⠀options⠀do⠀not⠀reliably⠀lead⠀to⠀the⠀treasure.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 19560,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 451,
+    "total_tokens": 2586
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:02.760Z"
+}

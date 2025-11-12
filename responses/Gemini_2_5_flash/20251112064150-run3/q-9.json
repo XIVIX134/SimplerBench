@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's track the sandwiches step-by-step:\\n\\n1.  **Initial state:** Agatha makes a stack of 5 whole sandwiches in Room A. So, Room A has 5 whole sandwiches, and Room B has 0 whole sandwiches.\\n\\n2.  **Taping the uppermost sandwich:** Agatha uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. The question explicitly warns about 'trick questions' and 'real-world physics'. Duct tape is a strong adhesive, and a 'single-slice ham sandwich' (implying bread) is a delicate food item. In real-world physics, applying strong duct tape to bread and then likely removing it (or just the act of sticking it and moving it) would almost certainly tear, deform, or otherwise compromise the structural integrity of the sandwich, rendering it no longer 'whole'. Therefore, the sandwich attached to the walking stick is no longer considered a 'whole sandwich'.\\n\\n    *   After this step, Room A still contains the remaining 4 sandwiches in the stack, which are still whole. The 1 sandwich attached to the stick is now considered *not whole*.\\n\\n3.  **Walking to Room B:** Agatha then walks to Room B, taking her walking stick with her. This means the walking stick, and the *not whole* sandwich attached to it, move to Room B.\\n\\n4.  **Final count:**\\n    *   **Room A:** The 4 whole sandwiches that were left in the stack remain in Room A. So, there are 4 whole sandwiches in Room A.\\n    *   **Room B:** The walking stick and the *not whole* sandwich are now in Room B. Since the sandwich is no longer whole, there are 0 whole sandwiches in Room B.\\n\\nThus, the final count is 4 whole sandwiches in Room A and 0 whole sandwiches in Room B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 21728,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 429,
+    "total_tokens": 4709
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:12.146Z"
+}

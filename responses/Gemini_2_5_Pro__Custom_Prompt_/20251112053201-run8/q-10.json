@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"1. **Initial State:** The glove drops from the car at the center of the bridge. At that moment, it shares the car's velocity: 30 km/h northward. Its position is the center of the bridge (our reference point, 0,0).\\n\\n2. **Falling Phase:** The glove falls from the bridge into the river. This takes a very short time (a few seconds). During this brief fall, it travels a small distance north due to its initial velocity (e.g., in 3 seconds, it would travel `30,000m/3600s * 3s ≈ 25 meters`). This northward distance is negligible compared to the distances in the options.\\n\\n3. **Floating Phase:** Once the glove hits the water, its northward motion is quickly stopped by water resistance. It then floats on the surface. For the remainder of the 1-hour period, its movement is determined by the river and the wind.\\n\\n4. **East-West Motion:** The river flows eastward at 5 km/h, carrying the glove with it. However, the wind blows westward at 1 km/h, pushing against the glove on the surface of the water. The net velocity of the glove is the difference between these two effects.\\n   *   Net Eastward Speed = (River Speed) - (Wind Speed) = 5 km/h - 1 km/h = 4 km/h.\\n\\n5. **Final Position after 1 Hour:** The glove travels eastward at a net speed of 4 km/h for approximately 1 hour.\\n   *   Total Eastward Distance = 4 km/h * 1 h = 4 km.\\n   *   The northward distance is negligible (a few meters).\\n\\nTherefore, after 1 hour, the glove is approximately 4 km eastward from the center of the bridge. The other options are incorrect distractors: the glove does not continue traveling north with the car (eliminating C, D, E), and the wind reduces the eastward travel from 5 km to 4 km (eliminating F).\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 27817,
+  "usage": {
+    "prompt_tokens": 439,
+    "completion_tokens": 470,
+    "total_tokens": 3478
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:27.091Z"
+}

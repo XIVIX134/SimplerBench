@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The prompt states that John is 'far more shocked than Jen could have imagined and is likely most devastated by'. Let's analyze the items Jen relays:\\n\\n1.  **Drastic Keto diet and Bouncy new dog:** These are personal choices of Jen's. While they might be surprising or require adjustment if they were still a couple, as ex-partners living 'miles away', they are unlikely to cause deep devastation.\\n2.  **Lack of internet and Sea sickness:** These are external circumstances John has just experienced or is recovering from. They are not news from Jen that would cause ongoing devastation.\\n3.  **Fast-approaching global nuclear war:** This is an objectively devastating piece of news. Jen relays it 'with certainty and seriousness', implying she understands its gravity. She would undoubtedly expect John to be shocked by this news, as anyone would be.\\n4.  **Steamy escapades with Jack:** This is news about Jen's romantic life. While they are ex-partners, the fact that Jen is the 'first to call upon ex-partner John's return' suggests a lingering connection or at least a significant past. If John still harbored feelings for Jen, or hoped for a reconciliation after his time away, hearing about her 'steamy escapades' would be a profound personal blow. Jen might underestimate the depth of John's lingering feelings or attachment, assuming that as 'ex-partners', he wouldn't be *that* affected by her new relationships. Therefore, John being 'far more shocked than Jen could have imagined' points specifically to something Jen *misjudged* in terms of its emotional impact on him. She would not misjudge the impact of a global nuclear war, but she might misjudge the impact of her personal life on an ex-partner. This makes the escapades the most likely cause of John's unexpected and profound devastation.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 11139,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 410,
+    "total_tokens": 2099
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:01.546Z"
+}

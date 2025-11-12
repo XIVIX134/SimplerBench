@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove drops when the car is at the center of the bridge, which is set as the origin (0,0) in a coordinate system where east is positive x and north is positive y. At the moment of drop, the glove has the same velocity as the car, which is (0, 30) km/h, meaning no east-west velocity and a north velocity of 30 km/h.\n\nThe fall time is short due to the bridge height (assumed to be around 10 m for estimation). With \\(g = 9.8 \\, \\text{m/s}^2\\), the fall time is approximately \\(t = \\sqrt{2h/g} = \\sqrt{2 \\times 10 / 9.8} \\approx 1.43\\) seconds. During this time:\n- The horizontal displacement due to wind (blowing west at 1 km/h) is negligible, about \\(-0.4\\) meters.\n- The north displacement due to initial velocity is approximately \\(30 \\times (1.43 / 3600) \\approx 0.0119\\) km, or about 11.9 meters.\n\nThus, upon landing on the river, the glove is approximately at position (0, 0) with respect to the drop point (center), and the small displacements can be ignored for practical purposes.\n\nDuring the fall, the glove adopts the wind velocity horizontally, approximately -1 km/h west. However, upon entering the water, the glove quickly adopts the river velocity of 5 km/h east, as the river flow dominates and dampens any existing horizontal velocity. Thus, after landing, the glove moves with velocity (5, 0) km/h.\n\nAfter one hour, the displacement is:\n- \\(x = 5 \\, \\text{km/h} \\times 1 \\, \\text{h} = 5 \\, \\text{km}\\) east\n- \\(y = 0 \\times 1 = 0 \\, \\text{km}\\) north\n\nRelative to the center of the bridge, the glove is approximately 5 km east and 0 km north. The distance northward is less than 1 km, but the primary direction is east, and the distance is 5 km, matching option F.\n\n- Option A (4 km eastward) is incorrect because the distance is 5 km, not 4 km.\n- Option B (<1 km northward) is incorrect because, while the northward distance is small (0 km), the glove is primarily eastward, not northward.\n- Option C (>30 km away north-westerly) is incorrect because the glove is only 5 km away and eastward, not northwesterly.\n- Option D (30 km northward) is incorrect because the glove does not retain the car's northward velocity after dropping and landing in the river.\n- Option E (>30 km away north-easterly) is incorrect because the glove is only 5 km away, not >30 km, and not north-easterly.\n\nFinal Answer: F",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 147734,
+  "usage": {
+    "prompt_tokens": 268,
+    "completion_tokens": 8690,
+    "total_tokens": 8958
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:10:07.435Z"
+}

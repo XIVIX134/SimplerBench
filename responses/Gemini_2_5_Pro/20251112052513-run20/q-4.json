@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The key phrase is that Amy speaks 'mistruths' and Sam 'lies'. In a logic puzzle context, these are functionally identical, meaning both sisters are liars. Since you know that whichever sister you ask will lie, you can ask a direct question and take the opposite of her answer. If you ask, 'What path leads to the treasure?', the sister knows the correct path but must lie, so she will point to the wrong path. You can then confidently take the other path to find the treasure. Question A also works, but the instructions specify to choose the shorter question if multiple options are correct. Question C is the shortest effective question.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 26410,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 151,
+    "total_tokens": 3063
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:47.299Z"
+}

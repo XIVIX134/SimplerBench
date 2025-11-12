@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The_glove_is_dropped_when_the_car_is_halfway_over_the_bridge._This_drop_point_serves_as_the_reference_center_(0,_0).__The_glove_drops_into_the_river.__The_subsequent_motion_is_determined_by_the_forces_acting_on_it_in_the_water.\\n\\n1._North/South_Motion_(Initial_Momentum):_The_car_was_traveling_30_km/h_North._Upon_hitting_the_water,_the_glove's_high_initial_northward_velocity_is_rapidly_dissipated_by_water_drag,_as_the_river_itself_has_no_northward_flow._Therefore,_over_a_1-hour_period,_the_northward_displacement_is_negligible_(D_N_≈_0_km).__Options_C,_D,_and_E_are_rejected_as_they_require_the_glove_to_maintain_this_high_speed.\\n\\n2._East/West_Motion_(River_and_Wind):_The_glove_is_carried_by_the_river_current_and_affected_by_the_wind._\\n*__River_flow:_V_river_=_5_km/h_Eastward._\\n*__Wind:_V_wind_=_1_km/h_Westward._\\n\\nAssuming_the_wind_acts_on_the_floating_glove,_the_net_velocity_in_the_East/West_direction_is_the_vector_sum:\\nV_net_E_=__5_km/h_(East)_–_1_km/h_(West)_=_4_km/h_Eastward.\\n\\n3._Displacement_after_1_hour:_Since_T_=_1_hour,_the_displacement_is:\\nD_E_=__V_net_E_×_T_=_4_km/h_×_1_h_=_4_km_Eastward.\\n\\nThe_glove_is_approximately_4_km_eastward_relative_to_the_center_of_the_bridge.\\n\\nOption_A_is_4_km_eastward,_which_matches_the_calculation.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 22463,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 556,
+    "total_tokens": 4914
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:19.703Z"
+}

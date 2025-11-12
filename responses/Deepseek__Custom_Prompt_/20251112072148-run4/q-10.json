@@ -1,0 +1,29 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The glove drops out when the car is at the center of the bridge and falls into the river, as it is water-proof and the bridge is over the river. The river flows eastward at 5 km/h, carrying the glove east. After 1 hour, the glove is approximately 5 km east of the center of the bridge. The wind blowing westward at 1 km/h has a negligible effect on the glove's position due to its small drift velocity in water, so the eastward displacement is close to 5 km. Option F ('5 km+ eastward') best describes this, as it indicates at least 5 km eastward, which is approximately correct. Other options are incorrect: A underestimates the distance, B, C, D, and E do not match the actual eastward movement with minimal northward displacement.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 338995,
+  "usage": {
+    "prompt_tokens": 450,
+    "completion_tokens": 7679,
+    "total_tokens": 8129,
+    "prompt_tokens_details": {
+      "cached_tokens": 448
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 7491
+    },
+    "prompt_cache_hit_tokens": 448,
+    "prompt_cache_miss_tokens": 2
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:27:27.085Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The key to this puzzle is realizing that the terms 'mistruths' and 'lies' are used synonymously, meaning both sisters always lie. This makes the fact that you don't know which sister is which irrelevant, as you are guaranteed to be speaking to a liar. The problem then simplifies to: 'How do you find the treasure by asking one question to a person who always lies?'\\n\\nLet's analyze the viable questions assuming a common riddle convention of a binary choice (e.g., a fork in the road with two paths):\\n\\n*   **A. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"**: This is a classic logic puzzle question. If you ask a liar what another liar would say, the first liar knows the second liar would point to the wrong path. To lie about this, the first liar must point to the correct path. So, this question works.\\n\\n*   **C. \\\"What path leads to the treasure?\\\"**: If you ask a liar this direct question, they will lie and point to the wrong path. Since there are only two paths, knowing the wrong path allows you to identify the correct one by choosing the other path. So, this question also works.\\n\\nAccording to the problem's rules, 'if two or more questions work, the correct answer will be the shorter one.' Both questions A and C work. Question C is significantly shorter than question A. Therefore, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 96143,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 335,
+    "total_tokens": 10112
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:17.545Z"
+}

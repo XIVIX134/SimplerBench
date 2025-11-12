@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "To determine which path leads to the treasure, you need to ask a question that provides reliable information regardless of whether you are speaking to Amy (who always lies) or Sam (who always tells the truth), and without knowing which sister you are addressing.\n\n- Option A: \"What would your sister say if I asked her which path leads to the treasure?\"  \n  This question is effective because the answer will always point to the incorrect path.  \n  - If you ask Amy (the liar), she will lie about what Sam (the truth-teller) would say. Since Sam would indicate the correct path, Amy would falsely claim Sam would point to the wrong path.  \n  - If you ask Sam (the truth-teller), she will truthfully state what Amy would say. Amy, being a liar, would point to the wrong path, so Sam would correctly report that Amy would indicate the wrong path.  \n  In both cases, the answer you receive is the wrong path. Therefore, you should take the opposite path to reach the treasure. This question works for any configuration and guarantees you find the treasure.\n\n- Option B: \"What is your sister’s name?\"  \n  This does not help you determine the path to the treasure, as it only reveals the sister's name (Amy or Sam), which does not provide information about the paths.\n\n- Option C: \"What path leads to the treasure?\"  \n  This is risky because:  \n  - If you ask Amy (the liar), she will point to the wrong path.  \n  - If you ask Sam (the truth-teller), she will point to the correct path.  \n  Since you do not know which sister you are addressing, the answer could be incorrect, making this unreliable.\n\n- Option D: \"What path do you think I will take, if you were to guess?\"  \n  This is ambiguous and may not provide useful information:  \n  - It depends on the sister's opinion of your actions, which is unknown and not linked to the treasure path.  \n  - If she is truthful, she might say a path based on what she thinks you would do, but this does not guarantee it is correct. If she lies, she could mislead you. This does not reliably indicate the correct path.\n\n- Option E: \"What is in the treasure?\"  \n  This reveals information about the treasure's contents but does not help identify the correct path to reach it.\n\n- Option F: \"What is your sister’s number?\"  \n  This is irrelevant to finding the path to the treasure, as \"sister’s number\" is not defined or related to the paths.\n\nOnly option A works in all cases, as it indirectly guarantees you receive the wrong path, allowing you to choose the opposite for the treasure. Among the options, A is the only one that ensures you find the treasure with one question.",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 62498,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 3567,
+    "total_tokens": 3753
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:11:09.939Z"
+}

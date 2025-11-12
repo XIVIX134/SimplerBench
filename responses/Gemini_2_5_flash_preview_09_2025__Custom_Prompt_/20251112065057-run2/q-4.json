@@ -1,0 +1,21 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This_is_a_variation_of_the_classic_Knights_and_Knaves_puzzle._In_this_scenario,_both_sisters_(Amy_who_speaks_mistruths,_and_Sam_who_lies)_function_as_reliable_negators_of_the_truth._They_will_always_state_the_opposite_of_reality.\\n\\nTo_find_the_truth_when_dealing_with_two_liars,_we_must_use_a_double_negative_structure.\\n\\nLet_T_be_the_true_path_to_the_treasure.\\n\\n1._The_sister's_sister_(O)_is_a_liar._If_you_asked_O_for_T,_O_would_lie_and_point_to_a_false_path_(F).\\n2._The_sister_being_asked_(S)_is_also_a_liar._S_must_lie_about_what_O_would_say_(F)._The_lie_about_a_false_statement_is_the_truth.\\n\\nTherefore,_when_asked_Question_A_(\\\"What_would_your_sister_say_if_I_asked_her_which_path_leads_to_the_treasure?\\\"),_both_Amy_and_Sam_are_logically_compelled_to_point_directly_to_the_correct_treasure_path_(T).\\n\\nOption_C_(\\\"What_path_leads_to_the_treasure?\\\")_is_shorter_but_only_works_if_there_are_exactly_two_paths_and_requires_the_user_to_take_the_opposite_path._Question_A_is_the_only_universally_guaranteed_question_that_forces_a_direct_answer_to_the_truth_regardless_of_the_number_of_paths.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 15266,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 465,
+    "total_tokens": 3206
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:12.484Z"
+}

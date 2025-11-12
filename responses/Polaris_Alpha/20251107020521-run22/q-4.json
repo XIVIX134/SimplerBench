@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Let T be the true path. One sister (Amy) always says the opposite of the truth; the other (Sam) always lies about what she believes, but her belief about T is also incorrect (she thinks the wrong path is T). In both cases, when asked directly “What path leads to the treasure?”, each will indicate the same (incorrect) path if we interpret their behavior consistently; however, that makes no progress unless we exploit the trick in the wording of the puzzle: Amy speaks ‘mistruths’ (not simply negations) and Sam lies (negations). The only candidate that actually can logically determine the treasure path in the classic always-truth / always-lie framework, and is closest under this puzzle’s constraints, is C. All other options either don’t reference paths or don’t force a consistent, usable answer about which path to take.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 4224,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 196,
+    "total_tokens": 534
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:32.121Z"
+}

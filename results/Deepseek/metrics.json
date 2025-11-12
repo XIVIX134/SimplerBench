@@ -1,0 +1,189 @@
+{
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "runs": [
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112064150-run1",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:46:36.952Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 161471.6,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 37529,
+        "total_tokens": 41233
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112064150-run2",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:47:15.282Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 208009.4,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 48732,
+        "total_tokens": 52436
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112064150-run3",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:47:20.686Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 173446.3,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 40750,
+        "total_tokens": 44454
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112064150-run4",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:45:59.886Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 159804.7,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 36951,
+        "total_tokens": 40655
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112064150-run5",
+      "startedAt": "2025-11-12T06:41:50.370Z",
+      "finishedAt": "2025-11-12T06:46:48.455Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 176676.1,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 41414,
+        "total_tokens": 45118
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112072148-run1",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:27:02.672Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 180623.4,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 41541,
+        "total_tokens": 45245
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112072148-run2",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:27:53.641Z",
+      "question_count": 10,
+      "correct_count": 6,
+      "accuracy": 0.6,
+      "avg_latency_ms": 167589.8,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 38828,
+        "total_tokens": 42532
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112072148-run3",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:27:03.314Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 186568.3,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 42702,
+        "total_tokens": 46406
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112072148-run4",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:27:33.673Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 215345.8,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 49909,
+        "total_tokens": 53613
+      }
+    },
+    {
+      "model": "deepseek-reasoner",
+      "model_name": "Deepseek",
+      "runId": "20251112072148-run5",
+      "startedAt": "2025-11-12T07:21:48.044Z",
+      "finishedAt": "2025-11-12T07:27:26.742Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 193755.1,
+      "usage_sum": {
+        "prompt_tokens": 3704,
+        "completion_tokens": 44904,
+        "total_tokens": 48608
+      }
+    }
+  ],
+  "overall": {
+    "accuracy": 0.7000000000000001,
+    "avg_latency_ms": 182329.05000000002,
+    "total_runs": 10
+  }
+}

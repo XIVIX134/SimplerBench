@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Amy always speaks untruths (not necessarily perfect negations) and Sam always lies (perfectly false). The standard safe strategy with two deceptive agents is to avoid indirection involving the other sister (which compounds uncertainty) and instead ask directly about the path. You can then verify by checking consistency between their answers if needed in practice, but under the puzzle’s one-question constraint and instruction to choose the shortest working question, the only candidate that can directly identify the correct path is “What path leads to the treasure?”. All other options either refer to irrelevant details (name, number, contents) or create ambiguous nested deception. Among potentially workable formulations, C is minimal and thus the correct choice.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 7184,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 157,
+    "total_tokens": 495
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:27.990Z"
+}

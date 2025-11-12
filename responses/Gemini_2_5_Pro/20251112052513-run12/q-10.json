@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"Let's break down the motion of the glove into its components, relative to the center of the bridge where it fell.\\n\\n1.  **Irrelevant Information (Distractors):** The type of car, the length of the bridge (250m), and the pedestrians are all irrelevant details designed to distract. The wind speed (1km/h) is also likely a distractor, as its effect over the few seconds the glove is falling is negligible compared to the river's effect over an hour. The hint that the wind is \\\"slow enough not to bother the pedestrians\\\" reinforces this.\\n\\n2.  **East-West Motion:** Once the glove hits the water, it is carried by the river's current. The river flows eastward at 5 km/h. Over the course of 1 hour, the glove will travel almost exactly 5 kilometers to the east. The slight westward push from the wind during the short fall is minuscule and can be ignored.\\n    *   Eastward distance ≈ 5 km/h × 1 h = 5 km.\\n\\n3.  **North-South Motion:** When the glove drops from the car, it has the car's forward (northward) momentum, which is 30 km/h. It continues to travel north at this speed only for the short time it is falling through the air before it hits the river. Let's say the bridge is 20 meters high; the fall would take about 2 seconds. In 2 seconds, the glove would travel north by approximately 17 meters. Once it hits the water, the river's eastward flow takes over, and the northward motion effectively stops.\\n    *   Northward distance ≈ 17 meters (a small, positive distance).\\n\\n4.  **Final Position:** After one hour, the glove's position relative to the center of the bridge is approximately 5 km to the east and 17 meters to the north.\\n\\n5.  **Evaluating the Options:** We need to find the best description of this final position (5 km East, 17 m North).\\n    *   The total distance (magnitude of the displacement vector) from the center of the bridge is calculated using the Pythagorean theorem: `Distance = sqrt((5000 meters)^2 + (17 meters)^2)`.\n    *   `Distance = sqrt(25,000,000 + 289) = sqrt(25,000,289) ≈ 5000.0289 meters`.\n    *   This distance is slightly more than 5 km. The direction is overwhelmingly eastward.\\n    *   Option F, \\\"5 km+ eastward\\\", accurately describes this situation. The \\\"5 km+\\\" indicates a distance slightly greater than 5 km, and \\\"eastward\\\" indicates the primary direction of travel. All other options are significantly incorrect.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 72654,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 641,
+    "total_tokens": 8665
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:08.519Z"
+}

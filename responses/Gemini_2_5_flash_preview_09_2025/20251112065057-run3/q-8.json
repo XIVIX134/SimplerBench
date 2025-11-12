@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"We track the initial fruits, the added fruits, and the consumption by the first two students.\\n\\n1. Initial fruits on the shelf: Green apple (GA), Red pear (RP), Pink peach (PP).\\n2. Fruits added: Yellow banana (YB) underneath PP, Purple plum (PU) on top of PP.\\n3. Total fruits available: GA, RP, PP, YB, PU (5 fruits).\\n\\n4. The red-scarfed boy eats the red pear (RP). \\n   Remaining fruits: GA, PP, YB, PU (4 fruits).\\n\\n5. The green-scarfed boy eats the green apple (GA) and three other fruits. Since there are exactly three other fruits remaining (PP, YB, PU), he eats all four remaining fruits.\\n   Fruits eaten by G: GA, PP, YB, PU (4 fruits).\\n\\n6. After the first two students act, there are 0 fruits remaining on the shelf.\\n\\n7. The pink-scarfed boy, therefore, has nothing left to eat.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 5827,
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 252,
+    "total_tokens": 1399
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:03.036Z"
+}

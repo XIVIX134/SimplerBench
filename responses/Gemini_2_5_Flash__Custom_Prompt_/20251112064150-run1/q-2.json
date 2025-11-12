@@ -1,0 +1,21 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n \"final_answer\": \"A\",\n \"explanation\": \"The problem describes a sequence of events. First, the blue ball is thrown 1 meter in the air. Then, the purple ball is thrown 2 meters in the air. Both balls will follow a parabolic trajectory and fall back to the ground due to gravity. The flight time for a ball thrown 1 meter up is approximately 0.9 seconds, and for a ball thrown 2 meters up, it's approximately 1.3 seconds. The critical phrase is 'She⠀then⠀climbs⠀to⠀the⠀top⠀of⠀a⠀tall⠀ladder⠀carefully,⠀balancing⠀a⠀yellow⠀balloon⠀on⠀her⠀head.' This action, climbing a tall ladder carefully, would take a significant amount of time, certainly much longer than the 1-2 seconds it takes for both balls to complete their flight and land. Therefore, by the time the juggler is at the top of the ladder, both the blue and purple balls would have already fallen to the ground. If both balls are on the ground, they are at the same height. Thus, the purple ball is most likely at the same height as the blue ball.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 11895,
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 255,
+    "total_tokens": 2633
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:02.335Z"
+}

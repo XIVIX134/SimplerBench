@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Let's analyze the time each person would likely take. \\n\\nJeff's actions consist of a delay (slowly counting 20 numbers) followed by slow movement (staggering 200m). This would take several minutes.\\n\\nJim's actions also consist of a delay (reading a tweet, waving) followed by slow movement (walking 200m). As he is 80 and exhausted, this would also take several minutes, likely in a similar range to Jeff.\\n\\nJo's actions are the most significant time consumer. He 'diverts up the stairs of his local residential tower'. The description that he stops to 'admire the city skyscraper roofs in the mist below' indicates he has climbed to a very significant height, likely a skyscraper himself. Climbing and descending the stairs of a multi-story tower, let alone a skyscraper, would take a very long time, far exceeding the time taken by the other two racers. Even though he performs his actions 'hurriedly' and is 'racing' to finish, the sheer scale of the detour (climbing and descending a tall building via stairs) makes it physically impossible for him to complete it quickly. The time spent on this detour alone would be substantially longer than the entire time Jeff and Jim take to finish the race. Therefore, Jo is the most likely to have finished last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 56917,
+  "usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 305,
+    "total_tokens": 6273
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:02.684Z"
+}

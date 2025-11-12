@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"F\",\n\"explanation\": \"The⠀key⠀to⠀the⠀question⠀is⠀the⠀phrase⠀“far⠀more⠀shocked⠀than⠀Jen⠀could⠀have⠀imagined.”⠀While⠀a⠀global⠀nuclear⠀war⠀is⠀objectively⠀the⠀most⠀terrible⠀news,⠀anyone⠀would⠀be⠀shocked⠀by⠀it,⠀so⠀John's⠀shock⠀would⠀not⠀have⠀surprised⠀Jen.⠀Her⠀surprise⠀at⠀the⠀*level*⠀of⠀his⠀shock⠀points⠀to⠀a⠀personal⠀miscalculation⠀on⠀her⠀part.⠀The⠀prompt⠀states⠀they⠀are⠀“ex-partners,”⠀but⠀this⠀is⠀likely⠀Jen's⠀perspective.⠀John,⠀having⠀been⠀incommunicado⠀for⠀weeks,⠀may⠀have⠀believed⠀they⠀were⠀still⠀a⠀couple.⠀Therefore,⠀hearing⠀about⠀Jen's⠀“steamy⠀escapades”⠀would⠀not⠀just⠀be⠀news⠀of⠀an⠀ex⠀moving⠀on,⠀but⠀would⠀feel⠀like⠀a⠀sudden⠀and⠀devastating⠀betrayal.⠀This⠀personal⠀infidelity⠀is⠀what⠀would⠀cause⠀a⠀level⠀of⠀shock⠀and⠀devastation⠀that⠀Jen,⠀believing⠀the⠀relationship⠀was⠀already⠀over,⠀could⠀not⠀have⠀imagined.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 23366,
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 334,
+    "total_tokens": 2828
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:35:17.982Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove drops from the car when it is at the center of the 250m long bridge, which is directly over the river. At this point, the glove has an initial horizontal velocity of 30 km/h northward, matching the car's speed.\n\nAssuming the fall time to the river is negligible (as the height of the bridge is not provided, and typical bridge heights result in short fall times), the glove hits the water at the drop point, approximately at the center of the bridge. Upon entering the river, the glove is carried eastward by the river flow at 5 km/h. Wind effects are negligible due to the low wind speed (1 km/h westward) and the fact that it does not significantly affect the motion once the glove is in the water.\n\nAfter one hour, the glove has moved 5 km eastward relative to the drop point. Since the drop point is at the center of the bridge, and the center is fixed, the glove is approximately 5 km east of the center of the bridge after one hour.\n\nThis matches option F: \"5 km+ eastward.\"\n\nThe other options are incorrect:\n- A (4 km eastward) is too low; the river flow rate is 5 km/h, not 4 km/h.\n- B (<1 km northward) is too small and northward; the glove moves eastward in the river.\n- C (>30 km away north-westerly) is too large and in the wrong direction; the glove moves only 5 km east.\n- D (30 km northward) corresponds to the car's movement, but the glove is not on the car.\n- E (>30 km away north-easterly) is too large; the glove moves only 5 km east and has negligible northward displacement.\n\nThe answer is F.",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 185292,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 10706,
+    "total_tokens": 10945
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:13:51.353Z"
+}

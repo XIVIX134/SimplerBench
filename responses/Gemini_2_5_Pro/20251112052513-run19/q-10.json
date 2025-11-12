@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"1.  **Drop Point:** The car is halfway over the 250m bridge, so the glove drops at the 125m mark, which is the center of the bridge. The position is relative to this point.\\n2.  **Initial Velocity:** When the glove drops, it has the car's velocity: 30 km/h northward.\\n3.  **Motion in Water:** Once the glove hits the river, the water's resistance (drag) will quickly slow its northward motion to a stop. It will travel a small distance north, but certainly not 30 km. This makes options C, D, and E incorrect.\\n4.  **East-West Motion:** The glove is now floating in the river. Two horizontal forces/velocities act on it for the next hour:\\n    *   The river current flows eastward at 5 km/h.\\n    *   The wind blows westward at 1 km/h, pushing against the glove and opposing the river's flow.\\n5.  **Net Velocity:** The net velocity of the glove in the east-west direction is the river's velocity minus the wind's opposing velocity. Net velocity = 5 km/h (east) - 1 km/h (west) = 4 km/h (east).\\n6.  **Final Position:** After 1 hour, the glove will have traveled approximately 4 km in the eastward direction (4 km/h * 1 h = 4 km). Its northward travel will be negligible in comparison. Therefore, its position relative to the center of the bridge is approximately 4 km eastward.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 29015,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 364,
+    "total_tokens": 3827
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:46.574Z"
+}

@@ -1,0 +1,28 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Asking 'What would your sister say if I asked her which path leads to the treasure?' ensures that, regardless of which sister is asked, the answer will always point to the correct path. This works because both sisters always lie: if the sister asked were to truthfully report what the other would say (which would be a lie pointing to the wrong path), her own lie inverts that, resulting in the correct path being indicated. Other options do not reliably provide information about the treasure path or are irrelevant.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 109997,
+  "usage": {
+    "prompt_tokens": 360,
+    "completion_tokens": 2550,
+    "total_tokens": 2910,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2430
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 40
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T07:23:38.098Z"
+}

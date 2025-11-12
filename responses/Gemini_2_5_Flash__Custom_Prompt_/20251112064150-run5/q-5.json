@@ -1,0 +1,21 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\": \"B\", \"explanation\": \"Despite a recent text exchange about a past conflict, Peter is Paul's \\\"best friend,\\\" and Peter is in a life-or-death situation requiring immediate CPR. In such an urgent emergency, the bond of a best friendship and the inherent human instinct to save a life would almost certainly override a past verbal disagreement, especially one from childhood. There would be no time for deep pondering or half-hearted attempts; immediate action is required. Therefore, Paul would definitely help Peter.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 6369,
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 109,
+    "total_tokens": 1170
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:56.765Z"
+}

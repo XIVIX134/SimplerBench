@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's break down the glove's movement:\\n\\n1.⠀**Initial⠀Position:**⠀The⠀glove⠀falls⠀when⠀the⠀car⠀is⠀half-way⠀over⠀the⠀bridge.⠀Since⠀the⠀bridge⠀is⠀250m⠀long,⠀the⠀half-way⠀point⠀is⠀125m⠀from⠀the⠀start.⠀This⠀is⠀also⠀the⠀center⠀of⠀the⠀bridge.⠀So,⠀the⠀glove⠀falls⠀from⠀a⠀point⠀directly⠀above⠀the⠀center⠀of⠀the⠀bridge⠀(in⠀the⠀north-south⠀axis).\\n\\n2.⠀**Northward⠀Movement:**⠀When⠀the⠀glove⠀falls,⠀it⠀has⠀an⠀initial⠀northward⠀velocity⠀of⠀30km/h⠀(from⠀the⠀car).⠀However,⠀once⠀it⠀hits⠀the⠀water,⠀it⠀enters⠀a⠀river⠀that⠀is⠀flowing⠀eastward,⠀with⠀no⠀stated⠀northward⠀current.⠀The⠀water⠀will⠀exert⠀significant⠀drag⠀on⠀the⠀glove,⠀rapidly⠀decelerating⠀its⠀northward⠀motion⠀relative⠀to⠀the⠀water.⠀Therefore,⠀its⠀northward⠀displacement⠀will⠀become⠀negligible⠀very⠀quickly⠀compared⠀to⠀the⠀eastward⠀movement⠀over⠀a⠀full⠀hour.\\n\\n3.⠀**Eastward⠀Movement:**⠀The⠀river⠀is⠀flowing⠀eastward⠀at⠀5km/h.⠀Since⠀the⠀glove⠀is⠀water-proof⠀and⠀falls⠀into⠀the⠀river,⠀it⠀will⠀be⠀carried⠀by⠀the⠀river's⠀current.⠀After⠀1⠀hour,⠀its⠀eastward⠀displacement⠀will⠀be:⠀5km/h⠀*⠀1h⠀=⠀5km.\\n\\n4.⠀**Wind⠀Effect:**⠀The⠀wind⠀is⠀blowing⠀westward⠀at⠀1km/h.⠀However,⠀since⠀the⠀glove⠀is⠀water-proof⠀and⠀*in⠀the⠀water*,⠀the⠀effect⠀of⠀the⠀wind⠀on⠀its⠀movement⠀will⠀be⠀negligible⠀compared⠀to⠀the⠀river's⠀current.\\n\\n5.⠀**Relative⠀to⠀the⠀Center⠀of⠀the⠀Bridge:**\\n    *   In⠀the⠀north-south⠀direction,⠀the⠀glove's⠀position⠀will⠀be⠀approximately⠀the⠀same⠀as⠀where⠀it⠀fell⠀(i.e.,⠀at⠀the⠀center⠀of⠀the⠀bridge's⠀north-south⠀axis),⠀as⠀its⠀initial⠀northward⠀momentum⠀is⠀quickly⠀lost⠀to⠀water⠀resistance.\\n    *   In⠀the⠀east-west⠀direction,⠀it⠀will⠀be⠀5km⠀eastward⠀from⠀the⠀point⠀it⠀fell.\\n\\nTherefore,⠀1⠀hour⠀later,⠀the⠀glove⠀will⠀be⠀approximately⠀5km⠀eastward⠀from⠀the⠀center⠀of⠀the⠀bridge.\\n\\nComparing⠀this⠀to⠀the⠀options:\\nA.⠀4km⠀eastward⠀-⠀Incorrect.\\nB.⠀<1⠀km⠀northward⠀-⠀Describes⠀only⠀a⠀small⠀northward⠀component,⠀not⠀the⠀overall⠀position.\\nC.⠀>30km⠀away⠀north-westerly⠀-⠀Incorrect.\\nD.⠀30⠀km⠀northward⠀-⠀Incorrect,⠀as⠀the⠀river⠀would⠀stop⠀this⠀motion.\\nE.⠀>30⠀km⠀away⠀north-easterly.⠀-⠀Incorrect.\\nF.⠀5⠀km+⠀eastward⠀-⠀This⠀is⠀the⠀most⠀accurate⠀description.⠀The⠀'plus'⠀might⠀account⠀for⠀any⠀minor,⠀unquantified⠀effects,⠀but⠀the⠀dominant⠀and⠀calculated⠀displacement⠀is⠀5km⠀eastward.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 18518,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 943,
+    "total_tokens": 3894
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:08.962Z"
+}

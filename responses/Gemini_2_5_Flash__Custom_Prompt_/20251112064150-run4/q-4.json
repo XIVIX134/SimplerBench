@@ -1,0 +1,21 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"C\",\n \"explanation\": \"The problem states that Amy always speaks mistruths and Sam always lies. In the context of logic puzzles of this type, 'always speaks mistruths' is generally equivalent to 'always lies' or 'always makes a false statement' when faced with a direct question that has a clear true or false answer (like which path leads to treasure). If 'mistruths' allowed for true but irrelevant statements, the problem would be unsolvable with the given options.\\n\\nTherefore, we assume both sisters will consistently give a false answer regarding the treasure path.\\n\\nLet's evaluate the relevant options:\\n\\n**Option C: 'What path leads to the treasure?'**\\n*   **Scenario 1: Treasure is on Path A.** Both Amy and Sam (being liars/mistruth-speakers) will state 'Path B' (a false statement).\\n*   **Scenario 2: Treasure is on Path B.** Both Amy and Sam will state 'Path A' (a false statement).\\nIn both cases, they will point to the *wrong* path. To find the treasure, you simply take the *opposite* path of what they indicate. This question successfully identifies the treasure path.\\n\\n**Option A: 'What would your sister say if I asked her which path leads to the treasure?'**\\n*   Let's assume the treasure is on Path A (T) and the other path is Path B (NT).\\n*   **If you ask Amy (Mistruth-speaker/Liar):** Amy knows her sister Sam (Liar) would lie and say 'Path B' (NT) if asked directly which path leads to treasure. Since Amy must also speak a mistruth (lie), she must give a false answer about what Sam would say. If Sam would say 'Path B', Amy must lie and say 'Path A' (T).\\n*   **If you ask Sam (Liar):** Sam knows her sister Amy (Mistruth-speaker/Liar) would speak a mistruth (lie) and say 'Path B' (NT) if asked directly which path leads to treasure. Since Sam must lie, she must give a false answer about what Amy would say. If Amy would say 'Path B', Sam must lie and say 'Path A' (T).\\nIn both cases, regardless of which sister you ask, they will point to the *correct* path. This question also successfully identifies the treasure path.\\n\\n**Comparison:**\\nBoth Option C and Option A work. The problem states that if two or more questions work, the correct answer will be the shorter one.\\n*   Option C: 'What path leads to the treasure?' has 6 words.\\n*   Option A: 'What would your sister say if I asked her which path leads to the treasure?' has 16 words.\\n\\nSince Option C is significantly shorter than Option A, and both successfully lead to the treasure, Option C is the correct answer.\\n\\nOther options (B, D, E, F) do not directly lead to identifying the treasure path in a single question.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 29678,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 671,
+    "total_tokens": 6295
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:20.089Z"
+}

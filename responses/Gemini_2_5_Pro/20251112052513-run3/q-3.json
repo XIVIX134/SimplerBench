@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem requires comparing the total time each person took to finish the 200m race. Jeff has a minor delay of counting before staggering, which is a relatively fast movement. Jim is 80, reads a tweet, and walks, making him slow but steady. Jo, however, 'diverts up the stairs of his local residential tower'. This is a massive detour in terms of both time and energy. Even if done 'hurriedly', ascending and descending a multi-story building would take significantly more time than either Jeff's counting or Jim's reading and walking. Therefore, Jo's detour makes him the most likely to finish last.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 22541,
+  "usage": {
+    "prompt_tokens": 399,
+    "completion_tokens": 154,
+    "total_tokens": 3097
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:35.604Z"
+}

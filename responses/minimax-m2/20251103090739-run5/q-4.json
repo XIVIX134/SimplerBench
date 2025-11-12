@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "**Answer: A – “What would your sister say if I asked her which path leads to the treasure?”**\n\n**Why this works**\n\n- Let the two sisters be X (the one you ask) and Y (the other).  \n- Suppose the **correct** path is **P**.  \n- The answer you get is a *statement about* what Y would say if you asked her directly.\n\n| Sister you ask (X) | Sister Y’s nature | Y’s direct answer to “Which path leads to the treasure?” | X’s answer (what Y would say) | Relation to the true path |\n|-------------------|-------------------|-----------------------------------------------------------|-------------------------------|---------------------------|\n| Truth‑teller      | Truth‑teller      | **P** (correct)                                           | **P**                         | Correct                    |\n| Truth‑teller      | Liar              | **¬P** (wrong)                                            | **¬P**                        | Wrong → take the opposite |\n| Liar              | Truth‑teller      | **P** (correct)                                           | **¬P** (X lies about Y’s answer) | Wrong → take the opposite |\n| Liar              | Liar              | **¬P** (wrong)                                            | **P** (X lies about Y’s wrong answer) | Correct                    |\n\nNo matter whether X tells the truth or always lies, the answer you receive tells you exactly which road **does not** lead to the treasure, or—*if both sisters are liars*—directly tells you the correct road. In every case you can deduce the true path from the single answer.\n\nAll the other choices either:\n\n- Ask for unrelated information (B, E, F),  \n- Ask directly for the path (C), which you cannot trust, or  \n- Pose a speculative “guess” (D) that yields no reliable inference.\n\nTherefore the only question that always lets you identify the treasure‑bearing path with a single yes/no‑style query is **Option A**.",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 44137,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 2440,
+    "total_tokens": 2626
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:23.839Z"
+}

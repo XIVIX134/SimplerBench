@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Based on the context provided, John is most likely most devastated by **F. the escapades**.\n\nHere's why:\n\n1. **Context of relationship**: Jen calls John \"ex-partner\" and is \"the first to call upon ex-partner John's return.\" Despite being \"ex-partners,\" the fact that she immediately calls him and seems to expect a certain level of intimacy in sharing personal news suggests they may still have had some relationship expectations or hopes for reconciliation.\n\n2. **Jen delivered this news \"with certainty and seriousness\"** - She seemed confident these revelations would be taken well or at least not be devastating. The fact that John was \"far more shocked than Jen could have imagined\" indicates something hit much harder than she anticipated.\n\n3. **The nuclear war (option A)**, while globally devastating, would be shocking but expected to affect everyone equally. Jen's confident delivery suggests she expected John to be concerned but not personally devastated by international events.\n\n4. **The other personal changes** (diet, dog) would be significant but not typically relationship-ending revelations.\n\n5. **The affair with Jack** represents a personal betrayal that would be uniquely devastating to someone who was hoping to reconnect with their ex-partner. John being \"far more shocked than Jen could have imagined\" suggests this revelation was more personally shattering than Jen anticipated, likely because she may not have fully understood the depth of John's lingering feelings or their relationship's potential for reconciliation.\n\nThe combination of the personal betrayal timing (right upon his return) and John's unexpectedly severe reaction strongly points to the romantic betrayal being the most devastating news.",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 20587,
+  "usage": {
+    "prompt_tokens": 190,
+    "completion_tokens": 889,
+    "total_tokens": 1079
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:02:21.346Z"
+}

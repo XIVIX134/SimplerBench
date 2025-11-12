@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove drops from the car when it is halfway over the 250m bridge, so at the center of the bridge. At this point, relative to the center, the glove's position is (0, 0).\n\nSince the glove slips out, it has no initial horizontal velocity. During the free fall, the wind may cause a small horizontal displacement, but the fall time is short (approximately 0.45 seconds for a height of 1m), and the wind speed is low (1 km/h ≈ 0.278 m/s). The horizontal displacement during fall is negligible compared to the distances involved after landing.\n\nUpon hitting the water, the glove floats and is affected by the river current and the wind:\n- River current: 5 km/h eastward.\n- Wind: 1 km/h westward.\n\nThe net horizontal velocity of the glove is the vector sum of the river current and the wind effect:\n- Eastward (river): +5 km/h\n- Westward (wind): -1 km/h\n- Net: +5 km/h + (-1 km/h) = +4 km/h eastward\n\nAfter one hour, the horizontal displacement is:\n- Distance = velocity × time = 4 km/h × 1 h = 4 km eastward\n\nThere is no north-south motion since the river flows only eastward and the wind has no north-south component. Therefore, the glove remains at y = 0 relative to the center.\n\nRelative to the center of the bridge, the glove is approximately 4 km eastward after one hour.\n\nThe options are evaluated as follows:\n- A. 4km eastward: Correct, as calculated.\n- B. <1 km northward: Incorrect, as there is no northward motion.\n- C. >30km away north-westerly: Incorrect, as the distance is much smaller and direction is east, not northwest.\n- D. 30 km northward: Incorrect, as the glove is not with the car and has no significant northward displacement.\n- E. >30km away north-easterly: Incorrect, as the distance is smaller and direction is east, not northeast.\n- F. 5 km+ eastward: Incorrect, as the net eastward displacement is 4 km due to the wind, not 5 km or more.\n\nThus, the correct answer is A.\n\n\\boxed{\\text{A}}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 161711,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 9340,
+    "total_tokens": 9579
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:04:42.466Z"
+}

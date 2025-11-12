@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"This is a variant of the classic two-sister/knight-knave puzzle, but with a twist: one always lies and the other always speaks mistruths (i.e., statements that are false or not straightforwardly true). You don’t know who is who. You need a single question that guarantees the direction to the treasure regardless of whom you ask. The key is to exploit what the sister would say about the other’s answer. If you ask, “What would your sister say if I asked her which path leads to the treasure?”, each sister, constrained by her nature, will produce an answer that corresponds to the wrong path—so you can then choose the opposite path to reliably find the treasure. None of the other options determine the correct path to the treasure in one question. Among workable formulations, option A is already in the minimal standard form, so it is the correct choice.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 4447,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 199,
+    "total_tokens": 537
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:33.520Z"
+}

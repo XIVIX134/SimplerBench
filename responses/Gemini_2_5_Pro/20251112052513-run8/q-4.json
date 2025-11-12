@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"The problem states there are two sisters, one who 'always speaks mistruths' and one who 'always lies'. A 'mistruth' is a lie. Therefore, both sisters are liars. You don't know which is which, but it doesn't matter since you will be talking to a liar regardless of your choice. Let's analyze the viable options:\\n\\n- Option C: 'What path leads to the treasure?'\\nIf you ask this to any of the sisters, she knows the correct path. Because she must lie, she will point you to the wrong path. Knowing this, you can simply take the opposite path to find the treasure. This is a valid solution.\\n\\n- Option A: 'What would your sister say if I asked her which path leads to the treasure?'\\nLet's break this down. You ask Sister 1 (a liar). She thinks about what her sister, Sister 2 (also a liar), would say. Sister 2 would be asked about the treasure path and, being a liar, would point to the wrong path. So, the truthful answer to 'What would your sister say?' is the wrong path. However, Sister 1 is also a liar, so she must lie about what her sister would say. She will therefore point to the correct path. This is also a valid solution.\\n\\nSince both A and C are valid solutions, the question specifies that 'the correct answer will be the shorter one'. Question C ('What path leads to the treasure?') is significantly shorter than question A. Therefore, C is the correct answer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 34828,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 353,
+    "total_tokens": 4574
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:44.570Z"
+}

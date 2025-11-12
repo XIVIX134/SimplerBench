@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "The sequence of events is as follows:\n\n- Initially, the shelf contains three fruits: a green apple, a red pear, and a pink peach.\n- A yellow banana is placed underneath the pink peach, and a purple plum is placed on top of the pink peach. Now the fruits on the shelf are: green apple, red pear, pink peach, yellow banana, and purple plum.\n- The red-scarfed boy eats the red pear, matching his scarf color. This removes the red pear from the shelf.\n- After the red pear is eaten, the remaining fruits are: green apple, pink peach, yellow banana, and purple plum.\n- The green-scarfed boy eats the green apple (matching his scarf color) and three other fruits. The three other fruits are pink peach, yellow banana, and purple plum. Thus, the green-scarfed boy eats all four remaining fruits: green apple, pink peach, yellow banana, and purple plum.\n- After this, no fruits are left on the shelf.\n- Therefore, the pink-scarfed boy has no fruits to eat and eats nothing.\n\nThe answer is F. eat no fruits.\n\n\\boxed{\\text{F}}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 110701,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 6850,
+    "total_tokens": 7036
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:03:51.457Z"
+}

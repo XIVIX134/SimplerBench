@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "The question that always leads you to the correct path, even though you don’t know which sister you’re speaking to, is option A.\n\n**Why it works**\n\n- If you ask the truth‑teller: she will truthfully tell you what the liar would answer – the liar points to the *wrong* path, so the truth‑teller gives the wrong path.\n- If you ask the liar: she knows the truth‑teller would give the correct path, but she must lie about that, so she also gives the wrong path.\n\nThus, whichever sister you ask, you receive the path that does **not** lead to the treasure. Taking the opposite path therefore gets you to the treasure.\n\nAll other options either don’t provide the needed information or would give an answer that could be either correct or incorrect depending on which sister you address, leaving you uncertain.\n\n**Final Answer: A**",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 53570,
+  "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 3211,
+    "total_tokens": 3427
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:33.267Z"
+}

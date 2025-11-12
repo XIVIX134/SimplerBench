@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's_analyze_the_movement_of_the_glove_step-by-step.\\n\\n1._**Glove's_initial_position:**_The_car_is_traveling_north_over_a_roadbridge._The_glove_drops_out_when_the_car_is_half-way_over_the_bridge._The_bridge_is_250m_long,_so_half-way_is_125m._The_\\\"center_of_the_bridge\\\"_is_also_at_the_125m_mark_from_either_end_of_the_bridge._Therefore,_when_the_glove_drops,_it_is_directly_above_the_center_of_the_bridge_in_the_north-south_dimension.\\n\\n2._**Glove's_movement_after_dropping:**\\n___*__The_glove_is_\\\"water-proof\\\",_meaning_it_will_float_on_the_river_once_it_lands_in_the_water.\\n___*__The_river_is_flowing_eastward_at_5km/h._This_is_the_primary_force_acting_on_the_glove's_horizontal_movement_once_it's_in_the_water.\\n___*__The_wind_is_blowing_westward_at_1km/h._However,_for_an_object_floating_in_water,_the_effect_of_the_water_current_is_significantly_more_dominant_than_the_wind's_effect_on_its_horizontal_movement._Thus,_the_wind_speed_is_a_distractor_here.\\n___*__The_car's_speed_of_30km/h_northward_is_irrelevant_to_the_glove's_movement_once_it_has_fallen_out_of_the_car_and_into_the_river._Any_initial_northward_velocity_from_the_car_would_be_quickly_dissipated_upon_hitting_the_water,_and_the_river_does_not_flow_north-south.\\n\\n3._**Calculating_displacement_after_1_hour:**\\n___*__**East-West_displacement:**_The_river_flows_eastward_at_5km/h._Over_1_hour,_the_glove_will_travel:_Distance_=_Speed_×_Time_=_5km/h_×_1h_=_5km_eastward.\\n___*__**North-South_displacement:**_As_explained_above,_there_is_no_significant_northward_or_southward_displacement_of_the_glove_due_to_the_river_or_any_remaining_momentum_from_the_car.\\n\\n4._**Position_relative_to_the_center_of_the_bridge:**\\n___*__The_center_of_the_bridge_is_a_fixed_reference_point._When_the_glove_fell,_it_was_directly_below_this_point_in_the_north-south_dimension._\\n___*__Therefore,_1_hour_later,_the_glove's_position_relative_to_the_center_of_the_bridge_will_be_approximately_5km_eastward.\\n\\nComparing_this_to_the_given_options:\\nA._4km_eastward_(_Incorrect,_the_calculation_is_5km_eastward_)\\nB._<1_km_northward_(_Incorrect,_the_movement_is_eastward_)\\nC._>30km_away_north-westerly_(_Incorrect,_direction_and_magnitude_are_wrong_)\\nD._30_km_northward_(_Incorrect,_this_is_the_car's_displacement,_not_the_glove's_)\\nE._>30_km_away_north-easterly._(_Incorrect,_direction_and_magnitude_are_wrong_)\\nF._5_km+_eastward_(_This_is_the_most_accurate_description,_matching_the_calculated_5km_eastward_displacement._The_\\\"+\\\"_likely_indicates_\\\"approximately_5km\\\"_or_\\\"at_least_5km\\\"_given_the_\\\"approximately\\\"_in_the_question_text_).\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 22142,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 1045,
+    "total_tokens": 4731
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:12.566Z"
+}

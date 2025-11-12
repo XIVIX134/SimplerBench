@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This is a classic logic puzzle. The key is that both sisters are liars. Let's call the path to the treasure 'Path T' and the other path 'Path F'.\\n\\n1.  You ask one sister (let's call her Liar 1): \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n2.  Let's think about what her sister (Liar 2) would do if asked directly. If you asked Liar 2 which path leads to the treasure, she, being a liar, would point to the wrong path, Path F.\\n3.  So, the truthful answer to your question \\\"What would your sister say?\\\" is \\\"She would point to Path F.\\\"\\n4.  However, you are asking Liar 1, who always lies. Therefore, she will lie about what her sister would say. Instead of telling you the truth (that her sister would point to Path F), she will tell you the opposite.\\n5.  The opposite of pointing to Path F is pointing to Path T.\\n\\nSo, by asking this question, a liar is forced to lie about another liar's lie, which results in the truth. The sister you ask will point you directly to the correct path. The other options either don't help you find the path or lead you to the wrong path.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 25000,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 313,
+    "total_tokens": 3375
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:56.060Z"
+}

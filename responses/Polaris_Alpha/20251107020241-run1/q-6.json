@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"As an ex-partner, John has no reason to be seriously devastated by her new diet, the dog, or hookups in a straightforward sense. The trick lies in what would reasonably shock him most given the described conditions and wording. A fast-approaching global nuclear war would overshadow all else, but its inclusion as part of her casual update (without context or confirmation) reads as hyperbolic or unreliable, especially contrasted with her other personal news; it’s less about emotional devastation and more absurd exaggeration. The lack of internet and sea sickness are pre-existing circumstances, not new shocks. Her escapades with Jack are expectedly hurtful, but she is an ex, so it should be less legitimately “devastating” than something that exposes a deeper breach. The dog “without prior agreement” subtly signals that she has made a major, long-term, shared-life-type commitment unilaterally, highlighting that she has truly moved on from the shared future they’d planned; this subtext is most plausibly devastating in the intended riddle-style reading.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 6091,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 232,
+    "total_tokens": 575
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:47.951Z"
+}

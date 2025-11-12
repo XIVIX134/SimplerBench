@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Amy always speaks mistruths (sometimes true, sometimes false but never fully correct) and Sam always lies (always false). Asking directly which path leads to the treasure (C) fails because Amy could occasionally tell the truth. The classic robust strategy is to force a double inversion via the sister’s report. Question A makes any sister’s answer invert the true path, allowing you to choose the opposite and guarantee the treasure in one question. It is both effective and shorter than any alternative working formulation given.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 3499,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 119,
+    "total_tokens": 457
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:27.419Z"
+}

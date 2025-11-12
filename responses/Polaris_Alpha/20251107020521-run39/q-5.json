@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"In a real emergency most people, especially a best friend, will act to save a life despite past conflicts or lingering guilt. The question frames Paul as Peter’s best friend and the only person around, making it overwhelmingly likely he will help with CPR rather than hesitate or refuse.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 2049,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 74,
+    "total_tokens": 361
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:33.774Z"
+}

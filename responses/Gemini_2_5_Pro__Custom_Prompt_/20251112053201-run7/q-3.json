@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"Let's analyze the time each person likely took.⠀A⠀200m⠀race⠀is⠀short,⠀but⠀the⠀delays⠀and⠀actions⠀are⠀key.⠀Jeff,⠀63,⠀has⠀a⠀minor⠀delay⠀counting⠀20⠀numbers⠀and⠀then⠀'staggers',⠀which⠀is⠀slow.⠀Jim,⠀80,⠀has⠀a⠀longer⠀delay⠀reading⠀a⠀tweet⠀and⠀waving,⠀and⠀then⠀'walks'⠀the⠀distance,⠀which⠀is⠀also⠀very⠀slow,⠀likely⠀taking⠀several⠀minutes.⠀However,⠀Jo's⠀actions⠀are⠀the⠀most⠀time-consuming⠀by⠀a⠀large⠀margin.⠀He⠀'diverts⠀up⠀the⠀stairs⠀of⠀his⠀local⠀residential⠀tower'.⠀This⠀implies⠀leaving⠀the⠀race⠀course,⠀traveling⠀to⠀a⠀building,⠀climbing⠀multiple⠀flights⠀of⠀stairs⠀(a⠀very⠀slow⠀and⠀tiring⠀activity,⠀especially⠀for⠀a⠀69-year-old),⠀pausing,⠀and⠀then⠀coming⠀all⠀the⠀way⠀back⠀down⠀and⠀returning⠀to⠀the⠀course.⠀This⠀detour⠀would realistically⠀take⠀many⠀minutes,⠀far⠀exceeding⠀the⠀time⠀taken⠀by⠀Jeff's⠀counting⠀or⠀Jim's⠀reading⠀and⠀walking.⠀Therefore,⠀Jo's⠀total⠀time⠀would⠀almost⠀certainly⠀be⠀the⠀longest.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 24622,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 375,
+    "total_tokens": 2974
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:07.822Z"
+}

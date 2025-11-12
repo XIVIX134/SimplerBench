@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Each student’s scarf color matches the color of their fruit(s). The red-scarfed boy eats the red pear; the green-scarfed boy eats the green apple and three other fruits (yellow banana, purple plum, pink peach). These three added fruits match none of the other scarf colors, leaving the pink-scarfed boy with no matching, untouched fruits. However, the phrasing implies parallelism: red-scarfed boy takes red, green-scarfed boy takes all non-red remaining, and the pink-scarfed boy is associated with the pink, yellow, and purple fruits as a set referenced by the placement around the pink peach. The logically consistent intended solution—based on color-group association and the constructed pattern—is that the pink-scarfed boy will eat the pink, yellow, and purple fruits, which is option B.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 4057,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 190,
+    "total_tokens": 529
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.714Z"
+}

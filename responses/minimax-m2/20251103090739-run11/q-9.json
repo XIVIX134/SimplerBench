@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Agatha starts with a stack of 5 whole sandwiches in Room A. She removes the top sandwich and sticks it to the bottom of her walking stick using duct tape. After this action:\n\n- In Room A, the stack now consists of 4 whole sandwiches, as they remain untouched and are not attached to anything.\n- The sandwich stuck to the walking stick is no longer considered a whole sandwich because the duct tape and attachment alter it, making it a modified item rather than an intact sandwich.\n\nWhen Agatha walks to Room B with her walking stick, the attached item is with her in Room B. However, since it is not a whole sandwich, it does not contribute to the count of whole sandwiches in Room B. Therefore:\n\n- Room A has 4 whole sandwiches.\n- Room B has 0 whole sandwiches.\n\nThis matches option A.\n\nThe other options are incorrect because:\n- Option B suggests no sandwiches anywhere, but 4 sandwiches remain in Room A.\n- Options C and E (which are essentially identical due to a grammatical error in E) suggest 4 sandwiches in Room B and 1 in Room A, but the stuck sandwich is not whole and is not in Room B as a separate entity.\n- Option D suggests all 5 sandwiches are in Room B, which is incorrect as 4 are in Room A and one is modified.\n- Option F suggests all 5 are in Room A, but one was removed and attached to the stick.\n\nThe key point is that the attachment and duct tape render the stuck sandwich no longer whole, so only the 4 untouched sandwiches in Room A are considered whole.\n\n\\boxed{\\text{A}}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 70982,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 4444,
+    "total_tokens": 4643
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:11:18.423Z"
+}

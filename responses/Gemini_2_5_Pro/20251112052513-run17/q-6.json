@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The story is framed as a personal drama between two ex-partners. While a 'fast-approaching global nuclear war' is objectively the most significant and shocking event on a global scale, the term 'devastated' suggests a deep, personal emotional wound. In the context of a call from an ex-partner one might still have feelings for, the news of their 'steamy escapades' with a new person is the most likely trigger for such a personal and intense reaction. John's reaction being 'far more shocked than Jen could have imagined' implies he was not over her, making the confirmation of her moving on the most personally devastating piece of news she could deliver. The nuclear war, while terrifying, is an impersonal threat and serves as a red herring in this relationship-focused narrative.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 19366,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 181,
+    "total_tokens": 2457
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:21.722Z"
+}

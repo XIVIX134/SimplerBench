@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Amy always speaks mistruths (answers that are not true but not necessarily strict logical negations), while Sam always lies (answers that are false). You don’t know who is who, so you need a question that guarantees the same directional outcome regardless of which sister you ask. Option A is the classic double-inversion setup: asking, “What would your sister say if I asked her which path leads to the treasure?” forces both kinds of deceptive behavior to point you to the wrong path, so you can reliably choose the opposite. The other options either don’t reveal path information (B, E, F) or depend on their beliefs/predictions without providing a reliable, invertible structure (D). Therefore A is the correct (and shortest effective) question.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 5848,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 173,
+    "total_tokens": 511
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:26.741Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀actions⠀of⠀the⠀three⠀men⠀are⠀described⠀with⠀varying⠀delays.⠀Jeff⠀counts⠀slowly⠀and⠀staggers,⠀which⠀is⠀a⠀moderate⠀delay.⠀Jim,⠀at⠀80,⠀reads⠀a⠀tweet⠀and⠀walks,⠀indicating⠀a⠀very⠀slow⠀pace.⠀However,⠀Jo's⠀actions⠀are⠀the⠀most⠀time-consuming.⠀He⠀'diverts⠀up⠀the⠀stairs⠀of⠀his⠀local⠀residential⠀tower'.⠀Climbing⠀and⠀descending⠀a⠀multi-story⠀building,⠀even⠀'hurriedly',⠀is⠀a⠀significant⠀physical⠀task⠀that⠀would⠀take⠀considerably⠀more⠀time⠀than⠀the⠀delays⠀experienced⠀by⠀Jeff⠀or⠀Jim.⠀The⠀sheer⠀scale⠀of⠀Jo's⠀detour,⠀despite⠀his⠀'racing'⠀to⠀the⠀finish⠀afterward,⠀makes⠀it⠀most⠀likely⠀that⠀he⠀would⠀have⠀the⠀longest⠀total⠀time.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 44707,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 265,
+    "total_tokens": 5008
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:42.310Z"
+}

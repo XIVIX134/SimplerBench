@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This is a classic variation of the Liar and Truth-teller puzzle. For the puzzle to be solvable, we must assume that 'Amy who always speaks mistruths' and 'Sam who always lies' define the required roles of a Truth-teller (T) and a Liar (L), though we don't know which sister is which. We need a single question that yields the same result regardless of whether we ask T or L, allowing us to deduce the treasure path ($P_{treasure}$). \\n\\nLet $Q$ be the question: 'What would your sister say if I asked her which path leads to the treasure?'\\n\\nScenario 1: We ask the Truth-teller (T).\\n1. T knows the correct path ($P_{treasure}$). \\n2. T knows the Liar (L) would lie about $P_{treasure}$ and point to the wrong path ($P_{wrong}$). \\n3. T tells the truth about what L would say. T says $P_{wrong}$.\\n\\nScenario 2: We ask the Liar (L).\\n1. L knows the correct path ($P_{treasure}$). \\n2. L knows the Truth-teller (T) would point to $P_{treasure}$.\\n3. L lies about what T would say. L says $P_{wrong}$.\\n\\nIn both cases, the answer received is $P_{wrong}$. Therefore, the question guarantees that the sister will point to the path that does NOT lead to the treasure. By taking the opposite path, the treasure is found.\\n\\nOptions B, C, D, E, and F fail because they either do not provide information about the treasure path (B, E, F), or they yield contradictory answers depending on which sister is asked (C, D), making them useless without knowing the identity of the speaker.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 17363,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 411,
+    "total_tokens": 3676
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:14.576Z"
+}

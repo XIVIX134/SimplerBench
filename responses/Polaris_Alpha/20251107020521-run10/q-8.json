@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Each student’s scarf color corresponds to the color of the fruit(s) they eat. The red-scarfed boy eats the red pear. The green-scarfed boy eats the green apple and three other fruits (not specified which, but consistent with him being associated with multiple). The pink-scarfed boy aligns with pink-colored fruit and any additional fruits that became associated with that pink position: the pink peach, the yellow banana placed underneath it, and the purple plum placed on top of it. The wording and pattern imply that the pink-scarfed boy will eat the pink, yellow, and purple fruits, so option B is correct.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 4226,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 148,
+    "total_tokens": 487
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:28.263Z"
+}

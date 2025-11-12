@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The question presents a list of news items, three of which are personal and one of which is a global catastrophe. While the narrative is framed around the personal relationship between Jen and John, the introduction of an \\\"fast-approaching global nuclear war\\\" is an event of such magnitude that it would objectively be the most shocking and devastating news for any rational person. The other items (a diet, a dog, and an ex-partner's new relationship) pale in comparison to the imminent end of the world. John has been isolated on a boat, cut off from all news. Hearing about the threat of nuclear annihilation upon his return would be profoundly shocking and devastating, far more so than any personal drama. The personal details serve as distractors to mislead the reader into focusing on the relationship, but the sheer scale of global nuclear war makes it the only logical answer for what would cause the most devastation.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 23782,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 200,
+    "total_tokens": 2499
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:19.643Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This is a classic logic puzzle involving a Liar and a non-Liar (Truth-teller). While the definition of Amy ('always speaks mistruths') is ambiguous, we assume Sam is the Liar and Amy is the other sister. The goal is to ask a question that yields a reliable result regardless of which sister answers.\\n\\nLet X be the path to the treasure and Y be the non-treasure path.\\n\\nWe analyze Option A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n\\nCase 1: We ask the Truth-teller (T, assumed to be Amy).\\nThe Truth-teller knows the Liar (Sam) would point to Y (the wrong path). The Truth-teller truthfully reports this statement: Y.\\n\\nCase 2: We ask the Liar (L, Sam).\\nThe Liar knows the Truth-teller (Amy) would point to X (the correct path). The Liar lies about the Truth-teller's statement. The opposite of X is Y.\\n\\nIn both scenarios, the sister asked will point to the non-treasure path (Y). Therefore, the question reliably identifies the path NOT to take, allowing the questioner to confidently choose the other path (X) leading to the treasure. Options B, C, D, E, and F do not provide reliable information to find the treasure path in a single question.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 14609,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 319,
+    "total_tokens": 3125
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:11.807Z"
+}

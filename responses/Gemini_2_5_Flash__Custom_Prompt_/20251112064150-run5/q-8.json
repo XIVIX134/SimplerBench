@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Initially, there are three fruits: a green apple, a red pear, and a pink peach. Two more fruits are added: a yellow banana (under the pink peach) and a purple plum (on top of the pink peach). This brings the total number of fruits to five: green apple, red pear, pink peach, yellow banana, and purple plum.\\n\\nThe red-scarfed boy eats the red pear. This leaves four fruits: green apple, pink peach, yellow banana, and purple plum.\\n\\nThe green-scarfed boy eats the green apple AND three other fruits. Since there are exactly three other fruits remaining (pink peach, yellow banana, and purple plum), the green-scarfed boy eats all of them. Thus, the green-scarfed boy eats the green apple, the pink peach, the yellow banana, and the purple plum.\\n\\nAfter both the red-scarfed and green-scarfed boys have eaten, all five fruits have been consumed. Therefore, there are no fruits left for the pink-scarfed boy to eat.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 7049,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 237,
+    "total_tokens": 1592
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:57.446Z"
+}

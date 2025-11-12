@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"F\",\"explanation\":\"The glove falls from the moving car onto the bridge, not into the river, because it slips out of the trunk onto the road surface. With no mention of it being blown significantly by wind (1 km/h west, explicitly said not to bother pedestrians) and with cars presumably passing, the only stated effect we can reliably track is the river flow if it ever reaches the water. However, the key trick is that none of the given northward-distance answers make sense unless it had gone into the river immediately. Given the options, the most consistent intended interpretation is that the glove does reach the river (e.g., via a gap/edge) and then drifts only with the 5 km/h eastward current for 1 hour, ending about 5 km east of the bridge center. Thus answer F (>5 km eastward) best matches the approximate position after 1 hour relative to the center of the bridge.\"}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 4927,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 204,
+    "total_tokens": 602
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:46.991Z"
+}

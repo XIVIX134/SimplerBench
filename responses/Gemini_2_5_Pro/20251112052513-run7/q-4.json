@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This is a classic logic puzzle that relies on a double negative. Let's call the path to the treasure 'Path T' and the other path 'Path F'. Both sisters are liars. You ask one sister, 'What would your sister say if I asked her which path leads to the treasure?'. Let's trace the logic: 1. The 'other' sister, being a liar, would point to the wrong path (Path F) if asked directly. 2. The sister you are asking knows this. The true answer to your question ('What would your sister say?') is 'She would say Path F'. 3. However, the sister you are asking must also lie. So, she will lie about what her sister would say, and tell you the opposite, which is 'She would say Path T'. Therefore, the answer she gives you will always be the correct path to the treasure, regardless of which sister you ask.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 26310,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 213,
+    "total_tokens": 3535
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:32.077Z"
+}

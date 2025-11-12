@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀prompt⠀is⠀a⠀test⠀of⠀proportionality⠀and⠀logic,⠀disguised⠀as⠀a⠀relationship⠀drama.⠀While⠀the⠀news⠀about⠀an⠀ex-partner's⠀new⠀relationship⠀(F)⠀can⠀be⠀emotionally⠀painful,⠀it⠀is⠀dwarfed⠀by⠀the⠀news⠀of⠀an⠀imminent⠀'global⠀nuclear⠀war'.⠀For⠀John,⠀who⠀has⠀been⠀completely⠀isolated⠀from⠀world⠀events,⠀this⠀news,⠀delivered⠀with⠀'certainty⠀and⠀seriousness',⠀would⠀be⠀an⠀existential⠀shock⠀of⠀the⠀highest⠀order.⠀The⠀other⠀items⠀are⠀trivial⠀in⠀comparison.⠀The⠀fact⠀that⠀his⠀shock⠀was⠀'far⠀more⠀than⠀Jen⠀could⠀have⠀imagined'⠀strongly⠀suggests⠀he⠀reacted⠀to⠀the⠀one⠀item⠀she⠀may⠀have⠀underestimated⠀the⠀impact⠀of,⠀or⠀even⠀said⠀hyperbolically.⠀A⠀rational⠀person⠀would⠀be⠀most⠀devastated⠀by⠀the⠀apparent⠀end⠀of⠀the⠀world.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 27613,
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 294,
+    "total_tokens": 3092
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:26.886Z"
+}

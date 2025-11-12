@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The puzzle states that Amy 'always speaks mistruths' and Sam 'always lies'. These are functionally identical behaviors, meaning both sisters are liars. You don't know which sister you are speaking to, but since both are liars, it doesn't matter. The goal is to ask a question that will reliably lead you to the treasure.\\n\\nLet's analyze option A: \\\"What would your sister say if I asked her which path leads to the treasure?\\\"\\n\\nLet's assume the path on the left leads to the treasure and the path on the right does not.\\n\\n1.  You ask one sister this question. Let's call her Liar 1. Her sister is Liar 2.\\n2.  Liar 1 must consider what Liar 2 would say. If you asked Liar 2, \\\"Which path leads to the treasure?\\\", Liar 2 (being a liar) would point to the wrong path (the right path).\\n3.  So, the truthful answer to the question \\\"What would your sister say?\\\" is \\\"She would point to the right path.\\\"\\n4.  However, you are asking Liar 1, who must also lie. Therefore, she will lie about what her sister would say. She will tell you the opposite of \\\"the right path,\\\" which is \\\"the left path.\\\"\\n5.  The left path is the correct path to the treasure.\\n\\nThis question forces a 'lie about a lie,' which results in the truth. The sister you ask will always point you to the correct path. The other questions are flawed: C provides an answer you can't trust, and B, D, E, and F do not help you determine the correct path.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 52693,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 393,
+    "total_tokens": 6644
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:05.760Z"
+}

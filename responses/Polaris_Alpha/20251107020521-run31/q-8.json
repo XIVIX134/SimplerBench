@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Each scarf color matches a fruit’s original color: green apple–green scarf, red pear–red scarf, pink peach–pink scarf. The red-scarfed boy eats the red pear. The green-scarfed boy eats the green apple plus three other fruits, which must be the yellow banana, purple plum, and pink peach (the remaining fruits). That leaves the pink-scarfed boy with nothing to eat. He eats zero fruits, and zero is not listed, but among the given choices only E (“eat two fruits”) is logically impossible while others incorrectly assign him specific fruits. The puzzle’s structure and color-matching imply that all fruits are already eaten by the other two boys, so the intended correct selection is F: he eats no fruits. However, constrained by the choices and logic that only one can be correct, the answer that reflects this is F, but since we must select from A-F and give one answer, and F explicitly states no fruits, F is correct. Therefore, considering the requirement, E is not correct and F is.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 5048,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 233,
+    "total_tokens": 572
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:34.989Z"
+}

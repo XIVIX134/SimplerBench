@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"We track the fruits and the actions of the students:\\n\\nInitial Fruits: Green Apple, Red Pear, Pink Peach.\\nNew Fruits Added: Yellow Banana (under Pink Peach), Purple Plum (on top of Pink Peach).\\nTotal Fruits: Green Apple, Red Pear, Pink Peach, Yellow Banana, Purple Plum (5 fruits).\\n\\nStudent Actions:\\n1. The red-scarfed boy eats the Red Pear (1 fruit consumed).\\n\\nRemaining Fruits: Green Apple, Pink Peach, Yellow Banana, Purple Plum (4 fruits left).\\n\\n2. The green-scarfed boy eats the Green Apple AND three other fruits (4 fruits consumed).\\nSince there are only 4 fruits remaining (Green Apple, Pink Peach, Yellow Banana, Purple Plum), the green-scarfed boy eats all of them.\\n\\nAfter the actions of the red-scarfed boy and the green-scarfed boy, all 5 fruits have been consumed.\\n\\n3. The pink-scarfed boy will attempt to eat, but there are no fruits left for him. Therefore, he will eat no fruits.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 5496,
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 253,
+    "total_tokens": 1228
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:02.724Z"
+}

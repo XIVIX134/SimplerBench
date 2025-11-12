@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"B\",\n \"explanation\": \"First, we need to calculate the number of ice cubes placed at the start of the third minute. We are given that Beth placed 4 ice cubes at the start of the first minute, 5 at the start of the second minute, and an unknown number (let's call it X) at the start of the third minute. No ice cubes were placed in the fourth minute. The average number of ice cubes placed per minute while frying an egg was five. We assume this average is calculated over the minutes during which ice cubes were actually placed, which are the first three minutes.\\n\\nTotal ice cubes placed = 4 + 5 + X\\nNumber of minutes of placement = 3\\nAverage = (4 + 5 + X) / 3 = 5\\n9 + X = 15\\nX = 15 - 9\\nX = 6\\n\\nSo, 6 ice cubes were placed at the start of the third minute.\\n\\nNow, the question asks: 'how many *whole* ice cubes can be found in the pan at the *end of the third minute*?'\\n\\nThe crucial part of the question is the context: 'frying pan' and 'frying a crispy egg'. A frying pan hot enough to fry an egg would be at a temperature significantly above the melting point of ice (0°C). Ice cubes placed in such a hot pan would melt very rapidly, likely within seconds or a minute at most.\\n\\nTherefore, by the end of the third minute, all the ice cubes (the 4 from the first minute, the 5 from the second minute, and the 6 placed at the start of the third minute) would have melted into water. There would be no *whole* ice cubes remaining in the pan.\\n\\nThe number of whole ice cubes found in the pan at the end of the third minute would be 0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 9416,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 417,
+    "total_tokens": 2116
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:59.835Z"
+}

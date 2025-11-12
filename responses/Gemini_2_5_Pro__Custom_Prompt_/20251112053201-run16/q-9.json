@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"F\",\n\"explanation\": \"The⠀question⠀is⠀a⠀trick⠀question⠀that⠀relies⠀on⠀real-world⠀physics.⠀The⠀key⠀details⠀are⠀\\\"fresh⠀single-slice⠀ham⠀sandwiches\\\"⠀and⠀\\\"duct⠀tape\\\".⠀Duct⠀tape⠀is⠀very⠀sticky,⠀but⠀the⠀surface⠀of⠀fresh⠀bread⠀is⠀soft,⠀porous,⠀and⠀crumbly.⠀When⠀Agatha⠀tries⠀to⠀lift⠀the⠀uppermost⠀sandwich⠀by⠀the⠀duct⠀tape⠀attached⠀to⠀its⠀top⠀surface,⠀the⠀tape's⠀adhesion⠀would likely⠀be⠀stronger⠀than⠀the⠀cohesion⠀of⠀the⠀bread's⠀surface.⠀As⠀a⠀result,⠀the⠀tape⠀would⠀peel⠀off,⠀taking⠀only⠀a⠀thin⠀layer⠀of⠀crust⠀and⠀crumbs⠀with⠀it,⠀but⠀it⠀would⠀fail⠀to⠀lift⠀the⠀entire⠀weight⠀of⠀the⠀sandwich.⠀The⠀sandwich⠀would⠀remain⠀on⠀top⠀of⠀the⠀stack.⠀Agatha⠀then⠀walks⠀to⠀Room⠀B⠀with⠀her⠀walking⠀stick,⠀leaving⠀all⠀5⠀whole⠀sandwiches⠀undisturbed⠀in⠀Room⠀A.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 43620,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 314,
+    "total_tokens": 4921
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:35:18.259Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The puzzle states one sister speaks 'mistruths' and the other 'lies'. For the purpose of this logic problem, these are functionally identical: both sisters will always make a false statement. The key is to ask a question that works regardless of which sister you ask. Let's analyze option A: 'What would your sister say if I asked her which path leads to the treasure?'. This question structure forces a double negative. Let's say Path T is the correct path. The sister you are asking knows that her sister (also a liar) would falsely point to a wrong path (Path NT). So, the truthful answer to 'What would your sister say?' is 'She would point to Path NT'. However, the sister you are currently speaking to must also lie. Therefore, she will lie about her sister's answer and point you to Path T, the actual treasure path. This works no matter which sister you ask. Option C is shorter, but it is only effective if there are exactly two paths. Since the number of paths is not specified, question A is the only robust solution that guarantees you find the treasure.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 37835,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 250,
+    "total_tokens": 4310
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:28:36.492Z"
+}

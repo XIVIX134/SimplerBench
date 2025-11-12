@@ -1,0 +1,21 @@
+{
+  "question_id": 7,
+  "prompt": "John is 24 and a kind, thoughtful and apologetic person. He is standing in an modern, minimalist, otherwise-empty bathroom, lit by a neon bulb, brushing his teeth while looking at the 20cm-by-20cm mirror. John notices the 10cm-diameter neon lightbulb drop at about 3 meters/second toward the head of the bald man he is closely examining in the mirror (whose head is a meter below the bulb), looks up, but does not catch the bulb before it impacts the bald man. The bald man curses, yells 'what an idiot!' and leaves the bathroom. Should John, who knows the bald man's number, text a polite apology at some point?\nA. no, because the lightbulb was essentially unavoidable\nB. yes, it would be in character for him to send a polite text apologizing for the incident\nC. no, because it would be redundant\nD. yes, because it would potentially smooth over any lingering tension from the encounter\nE. yes, because John saw it coming, and we should generally apologize if we fail to prevent harm\nF. yes because it is the polite thing to do, even if it wasn't your fault.\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"John is described as a 'kind, thoughtful and apologetic person.' While the lightbulb dropping may have been physically unavoidable for John to prevent given the short reaction time (1 meter / 3 m/s = 0.33 seconds, which is barely enough time to react, let alone move to intercept), the bald man was hurt, cursed, and yelled 'what an idiot!', clearly blaming John. Regardless of whether John was at fault for the bulb falling or for failing to catch it, a kind, thoughtful, and apologetic person would extend an apology for the unfortunate incident and the distress caused. Option F, 'yes because it is the polite thing to do, even if it wasn't your fault,' best encapsulates this reasoning. It aligns perfectly with John's character and the general social expectation to show empathy and politeness when someone is harmed in your presence, especially when they perceive you as being involved or responsible. Options B and D are also strong, but F provides the underlying principle (politeness regardless of fault) that makes B (in character) and D (smoothing tension) true.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 16037,
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 242,
+    "total_tokens": 3182
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:06.459Z"
+}

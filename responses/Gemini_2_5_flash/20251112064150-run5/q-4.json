@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Let's analyze the behavior of the two sisters. Amy always speaks mistruths, and Sam always lies. In the context of logic puzzles, 'speaking mistruths' and 'lying' are generally synonymous, meaning both sisters will always give a false answer to any question. We don't know which sister is which, but their behavior is identical for the purpose of this puzzle.\\n\\nLet's assume there are two paths: Path T (treasure) and Path F (no treasure). This is the standard assumption for 'which path' questions unless otherwise specified.\\n\\nNow, let's evaluate the relevant options:\\n\\n**A. \\\"What would your sister say if I asked her which path leads to the treasure?\\\"**\\n*   Let's say the treasure is on Path T.\\n*   If you ask Sister X (a liar), she considers what her sister (Sister Y, also a liar) would say.\\n*   If you asked Sister Y 'Which path leads to the treasure?', Sister Y (a liar) would lie and say Path F.\\n*   Sister X knows Sister Y would say Path F. Since Sister X is also a liar, she must lie about what Sister Y would say. The lie to 'Sister Y would say Path F' is 'Sister Y would say Path T'.\\n*   Therefore, Sister X would point to Path T (the treasure path).\\n*   This question works, providing the direct answer to the treasure path. It has 14 words.\\n\\n**C. \\\"What path leads to the treasure?\\\"**\\n*   Let's say the treasure is on Path T.\\n*   If you ask Sister X (a liar) 'What path leads to the treasure?', she will lie.\\n*   Therefore, Sister X would point to Path F (the non-treasure path).\\n*   If you know there are only two paths, and the liar points to Path F, you can deduce that the treasure is on the *other* path, Path T.\\n*   The phrase 'find out which path leads to treasure' can be interpreted to include deduction. By asking this question, you receive an answer that allows you to deduce the correct path.\\n*   This question works, allowing you to find out the treasure path by deduction. It has 6 words.\\n\\n**Comparison:**\\nBoth questions A and C allow you to find out which path leads to the treasure, assuming there are two paths and 'finding out' includes deduction. The problem states: \\\"if two or more questions work, the correct answer will be the shorter one\\\".\\n\\n*   Question A has 14 words.\\n*   Question C has 6 words.\\n\\nSince both questions work under the most common interpretation of such puzzles, and Question C is significantly shorter, it is the correct answer. Question C is a classic solution for a single liar at a fork in the road, where you simply take the opposite of what they say.\\n\\nIt is important to note that if there were more than two paths, or if 'lying' meant choosing any false statement rather than the direct opposite, the logic for both A and C might become more complex or fail. However, for the typical 'which path' puzzle with two options, C is a straightforward and effective solution.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 49277,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 722,
+    "total_tokens": 10087
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:39.683Z"
+}

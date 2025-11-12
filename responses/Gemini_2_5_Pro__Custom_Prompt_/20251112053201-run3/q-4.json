@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀problem⠀states⠀that⠀Amy⠀'always⠀speaks⠀mistruths'⠀and⠀Sam⠀'always⠀lies'.⠀These⠀two⠀phrases⠀are⠀functionally⠀identical⠀in⠀logic⠀puzzles,⠀meaning⠀both⠀sisters⠀are⠀liars.⠀You⠀need⠀a⠀question⠀that⠀works⠀regardless⠀of⠀which⠀sister⠀you⠀ask.⠀Let's⠀analyze⠀the⠀options.⠀Let's⠀assume⠀Path⠀1⠀is⠀the⠀treasure⠀path⠀and⠀Path⠀2⠀is⠀the⠀wrong⠀path.⠀\\n\\nC.⠀'What⠀path⠀leads⠀to⠀the⠀treasure?'⠀If⠀you⠀ask⠀a⠀liar⠀this,⠀they⠀will⠀lie⠀and⠀point⠀to⠀the⠀wrong⠀path⠀(Path⠀2).⠀While⠀you⠀can⠀deduce⠀the⠀correct⠀path⠀by⠀choosing⠀the⠀opposite,⠀the⠀answer⠀given⠀does⠀not⠀directly⠀point⠀to⠀the⠀treasure.⠀\\n\\nA.⠀'What⠀would⠀your⠀sister⠀say⠀if⠀I⠀asked⠀her⠀which⠀path⠀leads⠀to⠀the⠀treasure?'⠀This⠀question⠀involves⠀a⠀double⠀negative.⠀Let's⠀trace⠀the⠀logic:⠀\\n1.⠀You⠀ask⠀one⠀sister⠀(let's⠀call⠀her⠀Liar⠀1)⠀this⠀question.⠀\\n2.⠀Liar⠀1⠀considers⠀what⠀her⠀sister⠀(Liar⠀2)⠀would⠀say.⠀\\n3.⠀If⠀you⠀asked⠀Liar⠀2⠀which⠀path⠀leads⠀to⠀the⠀treasure,⠀she⠀would⠀lie⠀and⠀point⠀to⠀the⠀wrong⠀path⠀(Path⠀2).⠀\\n4.⠀Liar⠀1⠀knows⠀that⠀her⠀sister⠀would⠀say⠀'Path⠀2'.⠀\\n5.⠀Since⠀Liar⠀1⠀must⠀also⠀lie,⠀she⠀will⠀lie⠀about⠀what⠀her⠀sister⠀would⠀say.⠀She⠀will⠀tell⠀you⠀the⠀opposite⠀of⠀'Path⠀2'.⠀\\n6.⠀Therefore,⠀Liar⠀1⠀will⠀point⠀you⠀to⠀Path⠀1,⠀the⠀correct⠀path.⠀\\n\\nThis⠀question⠀works⠀perfectly⠀because⠀the⠀answer⠀you⠀receive⠀will⠀always⠀be⠀the⠀path⠀to⠀the⠀treasure,⠀regardless⠀of⠀which⠀liar⠀you⠀ask.⠀The⠀question's⠀structure⠀forces⠀a⠀lie⠀about⠀a⠀lie,⠀which⠀results⠀in⠀the⠀truth.⠀Although⠀question⠀C⠀is⠀shorter,⠀its⠀answer⠀points⠀to⠀the⠀wrong⠀path,⠀requiring⠀an⠀extra⠀deductive⠀step⠀from⠀the⠀asker.⠀Question⠀A⠀is⠀the⠀classic⠀and⠀most⠀robust⠀solution⠀as⠀the⠀answer⠀given⠀is⠀the⠀correct⠀one,⠀fulfilling⠀the⠀goal⠀of⠀'finding'⠀the⠀treasure⠀path⠀directly⠀from⠀the⠀answer.⠀The⠀other⠀options⠀(B,⠀D,⠀E,⠀F)⠀are⠀irrelevant⠀to⠀finding⠀the⠀path.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 25981,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 786,
+    "total_tokens": 3601
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:27.858Z"
+}

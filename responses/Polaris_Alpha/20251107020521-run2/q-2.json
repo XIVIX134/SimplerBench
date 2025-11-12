@@ -1,0 +1,20 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Both balls follow similar projectile motion under gravity. The blue ball is thrown to 1 meter, the purple to 2 meters. If the juggler then climbs the ladder with the yellow balloon, time has passed and both balls will be falling back down. The purple ball, having been thrown higher, spends more time in the air than the blue ball. At the moment in question, the blue ball is more likely to have fallen lower than the purple ball, so the purple ball is most likely below the blue ball is incorrect; rather, consider carefully: when two balls are thrown up in quick succession with the second thrown higher, there exists a point later when the first (blue) is already descending from its lower peak while the second (purple), still having upward and then downward motion, will more likely be above the first during their overlapping flight. However, by the time she has climbed a tall ladder, it is most realistic that both balls have already landed on the ground. The juggler has not caught them in the description, and no floating or sticking is implied. Once on the ground, both balls are at the same reference level, so the purple ball is not above or equal in height due to trajectory; instead, considering the likely sequence: throw, throw higher, then take time to climb a tall ladder carefully—this extra time strongly implies both balls have fallen. On landing, their heights are equal (ground level). But no such option exists, so we compare “in relation to the blue ball” among given choices. Since neither ball is specified as caught or raised, and external support like the balloon/ladder doesn’t affect them, the only physically consistent relative option is that after their falls, if one had bounced differently, that’d be speculation; absent that, they’re effectively at rest near where they fell. Given the constraints and tricky wording, the best answer is that the purple ball is most likely below the blue ball, as the higher throw means it had more distance to fall and more chance to roll or settle in a lower position relative to a reference point, making E the least assumption-laden choice among the distractors.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 8725,
+  "usage": {
+    "prompt_tokens": 312,
+    "completion_tokens": 453,
+    "total_tokens": 765
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:30.853Z"
+}

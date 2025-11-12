@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"Analysis\": {\n    \"1. Initial Conditions and Frame of Reference\": \"The car travels North at 30 km/h. The glove drops when the car is halfway over the 250m bridge, meaning the drop location is directly below the center of the bridge structure. The reference point for the final position is the fixed center of the bridge.\",\n    \"2. Glove Motion After Drop\": \"The glove falls into the river. The initial 30 km/h Northward velocity is rapidly negated by water drag over the 1-hour timeframe, so we consider only the horizontal motion driven by the fluid media (water and air).\",\n    \"3. Velocities Acting on the Glove\": [\n      {\n        \"Medium\": \"River (Water)\",\n        \"Velocity\": \"5 km/h Eastward\"\n      },\n      {\n        \"Medium\": \"Wind (Air)\",\n        \"Velocity\": \"1 km/h Westward\"\n      }\n    ],\n    \"4. Net Velocity Calculation\": \"A floating object is subject to the forces of both the water current and the wind. In simplified problems where both fluid velocities are provided, we typically calculate the net effective velocity by combining them. Since the wind is blowing opposite to the river flow (West vs East): V_net = V_river + V_wind = 5 km/h E + 1 km/h W = 4 km/h Eastward.\",\n    \"5. Displacement Calculation\": \"The time elapsed is T = 1 hour. Displacement D = V_net * T. D = 4 km/h * 1 h = 4 km Eastward.\",\n    \"6. Conclusion\": \"Relative to the center of the bridge (the drop point), the glove is 4 km eastward.\"\n  },\n  \"Final Answer\": \"A\"\n}",
+  "predicted_choice": null,
+  "is_correct": null,
+  "latency_ms": 47070,
+  "usage": {
+    "prompt_tokens": 370,
+    "completion_tokens": 398,
+    "total_tokens": 4707
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:44.286Z"
+}

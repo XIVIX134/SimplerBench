@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Let T be the true treasure path. Amy always gives incorrect (not true) answers; Sam always lies (answers are false). Ask either sister C: “What path leads to the treasure?” If speaking truth would be saying T, both types must avoid that: each must name a non-T path. However, the puzzle’s twist is that Amy ‘always speaks mistruths’ (not necessarily the direct opposite) and Sam ‘always lies’; the only question that logically constrains their answers to something we can systematically invert for both possibilities is directly about the treasure path itself. By classic construction and by elimination, C is the only viable one-question method; the others either give irrelevant info or can’t uniquely determine the path. Among viable options, the shortest is preferred, which is also C.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 4064,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 179,
+    "total_tokens": 517
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.435Z"
+}

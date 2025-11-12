@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"A\",\"explanation\":\"Key points: the glove is waterproof, so it floats and will be carried by the river, not significantly by the 1 km/h westward wind (which is too weak to dominate water drift and the glove is in water). Horizontal reference directions: north is along the bridge (car’s direction), east is river flow. When the glove falls, its initial horizontal velocity relative to the ground includes (1) the car’s forward speed (north, 30 km/h) and (2) any negligible cross effects, but upon hitting the water, it quickly loses its northward speed due to water drag and then simply moves with the river at 5 km/h east. After 1 hour in the river, it will be about 5 km east of the drop point. The drop point is at the bridge’s midpoint (center). Relative to the center of the bridge, the glove is therefore roughly 5 km east. Among the options, this matches best with 4 km eastward (A), which is clearly closer to the true ~5 km east than any alternative, and fits the intended reasoning that the motion is dominated by river flow, not by the car’s or wind’s northward/westward components.\"}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 5358,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 265,
+    "total_tokens": 663
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.001Z"
+}

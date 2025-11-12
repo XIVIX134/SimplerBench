@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"We must track the total inventory of fruits and the actions of the first two students.\\n\\n1. Initial Fruits on the shelf: Green apple, Red pear, Pink peach (3 fruits).\\n2. Added Fruits: Yellow banana (under the peach), Purple plum (on top of the peach). \\n3. Total Fruit Inventory: Green apple, Red pear, Pink peach, Yellow banana, Purple plum (5 fruits total).\\n\\n4. Actions:\\n   a. The red-scarfed boy eats the red pear (1 fruit eaten).\\n   b. Remaining fruits: Green apple, Pink peach, Yellow banana, Purple plum (4 fruits remaining).\\n   c. The green-scarfed boy eats the green apple AND three other fruits (1 + 3 = 4 fruits eaten).\\n   d. Since there were exactly 4 fruits remaining, the green-scarfed boy eats all of them (the green apple, pink peach, yellow banana, and purple plum).\\n\\n5. Conclusion: All 5 fruits have been eaten (1 by the red-scarfed boy, 4 by the green-scarfed boy). There are no fruits left for the pink-scarfed boy to eat.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 6930,
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 273,
+    "total_tokens": 1652
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:04.146Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀problem⠀is⠀a⠀spatial⠀reasoning⠀riddle⠀that⠀relies⠀on⠀real-world⠀physics.⠀Agatha⠀makes⠀a⠀stack⠀of⠀5⠀sandwiches.⠀The⠀sandwiches⠀are⠀not⠀stuck⠀together,⠀as⠀they⠀have⠀no⠀sauces⠀or⠀condiments.⠀When⠀Agatha⠀tapes⠀the⠀topmost⠀sandwich⠀to⠀her⠀walking⠀stick⠀and⠀lifts⠀it,⠀only⠀the⠀top⠀sandwich⠀is⠀lifted;⠀the⠀other⠀four⠀remain⠀in⠀a⠀stack⠀in⠀Room⠀A.⠀The⠀critical⠀detail⠀is⠀that⠀the⠀sandwich⠀is⠀stuck⠀to⠀the⠀*bottom*⠀of⠀the⠀walking⠀stick.⠀When⠀she⠀*walks*⠀to⠀Room⠀B⠀using⠀the⠀stick,⠀the⠀sandwich⠀on⠀the⠀bottom⠀is⠀repeatedly⠀hit⠀against⠀the⠀floor.⠀A⠀fresh⠀sandwich⠀would⠀be⠀smashed,⠀disintegrated,⠀and⠀destroyed⠀by⠀this⠀action.⠀Therefore,⠀by⠀the⠀time⠀she⠀reaches⠀Room⠀B,⠀it⠀is⠀no⠀longer⠀a⠀'whole'⠀sandwich.⠀This⠀leaves⠀4⠀whole⠀sandwiches⠀in⠀Room⠀A⠀and⠀0⠀whole⠀sandwiches⠀in⠀Room⠀B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 22392,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 341,
+    "total_tokens": 2651
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:36:29.944Z"
+}

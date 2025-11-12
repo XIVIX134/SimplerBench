@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"Let's analyze each option in the context of John's situation and Jen's news:\\n\\n*   **A. wider international events (global nuclear war):** While a global nuclear war is objectively catastrophic, the question asks what John is *most* devastated by *personally*. For an individual, the immediate and profound betrayal by a partner often causes deeper personal devastation than even large-scale global threats, especially when the global threat is delivered alongside the news of personal infidelity. John has just returned to his personal life, and the news directly impacts his most intimate relationship.\\n*   **B. the lack of internet:** John *has been* on a boat with no internet. This is a past condition he experienced, not new information Jen is relaying that would cause devastation upon his return.\\n*   **C. the dog without prior agreement:** Getting a new pet without a partner's agreement is a significant unilateral decision and could be upsetting, signaling a shift in the relationship or Jen moving on. However, it is generally less devastating than infidelity.\\n*   **D. sea sickness:** Similar to B, sea sickness is a physical discomfort John may have experienced, not news Jen is relaying that would cause devastation.\\n*   **E. the drastic diet:** A partner's diet change is a personal choice and, while it might impact shared lifestyle, it is highly unlikely to be the most devastating news a partner could deliver.\\n*   **F. the escapades (infidelity/new relationship):** Jen's 'steamy escapades with Jack' while John was away constitutes infidelity or a new relationship. For a partner who has been isolated and possibly still considered himself in a relationship with Jen, this news represents a profound personal betrayal. It shatters trust, commitment, and the future of their relationship. The phrase 'John is far more shocked than Jen could have imagined and is likely most devastated by' strongly points to a deep, personal, and emotional wound, which infidelity typically causes more than any other option presented.\\n\\nConsidering the immediate and personal impact on John's emotional state and his relationship with Jen, the news of her infidelity (escapades) would be the most personally devastating, overshadowing even the news of a global nuclear war in terms of individual emotional shock and heartbreak.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 11048,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 494,
+    "total_tokens": 2105
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:01.440Z"
+}

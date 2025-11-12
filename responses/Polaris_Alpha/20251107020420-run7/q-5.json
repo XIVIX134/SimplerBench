@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"The scenario sets up that Paul and Peter are best friends, suggesting strong emotional and social motivation to help. The cloud-stored texts and past verbal attack function as a distractor: they are irrelevant to the immediate life-or-death situation, but the mention of lingering resentment implies emotional conflict. Completely refusing (D) or only pretending (E) is unlikely for a best friend in an emergency, and “definitely” (B) ignores the emphasized tension. “Probably not” (A) and “ponder deeply” (F) suggest dangerous hesitation inconsistent with normal human response when a close friend’s life is at stake. “Half-heartedly” (C) best captures that Paul will help, but with mixed feelings and residual guilt/resentment influenced by the past and the preserved texts.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 8469,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 178,
+    "total_tokens": 465
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:29.296Z"
+}

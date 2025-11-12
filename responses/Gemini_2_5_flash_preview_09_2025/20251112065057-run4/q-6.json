@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The scenario presents a conflict between an existential global threat (nuclear war, A) and a severe personal betrayal (infidelity, F). While a nuclear war is objectively worse, the question asks what John is 'most devastated by' and specifically notes he is 'far more shocked than Jen could have imagined.' John has just returned from weeks of isolation, meaning his emotional center and immediate focus is his personal relationship with Jen. Jen's revelation of her 'steamy escapades' with Jack immediately shatters John's trust and the foundation of his personal life. In psychological terms, immediate, intimate betrayal often results in a more profound, acute, and personalized devastation than abstract global threats, especially when the threat is delivered by the person who simultaneously delivered the betrayal. Jen likely underestimated the weight of her infidelity, perhaps believing the news of the nuclear war would overshadow it, but for John, the destruction of his primary relationship is the most immediate and crippling personal catastrophe.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 9388,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 213,
+    "total_tokens": 1873
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:06.602Z"
+}

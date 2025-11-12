@@ -1,0 +1,21 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This⠀is⠀a⠀classic⠀Liar/Truthteller⠀puzzle.⠀Although⠀the⠀prompt⠀states⠀Amy⠀'always⠀speaks⠀mistruths'⠀and⠀Sam⠀'always⠀lies'⠀(which⠀are⠀synonyms),⠀in⠀the⠀context⠀of⠀such⠀puzzles⠀where⠀the⠀identity⠀is⠀unknown⠀and⠀a⠀path⠀must⠀be⠀determined,⠀it⠀is⠀implied⠀that⠀one⠀sister⠀is⠀a⠀Truthteller⠀(T)⠀and⠀the⠀other⠀is⠀a⠀Liar⠀(L).⠀We⠀do⠀not⠀know⠀who⠀is⠀T⠀and⠀who⠀is⠀L.⠀We⠀need⠀a⠀question⠀that⠀yields⠀a⠀consistent⠀result⠀regardless⠀of⠀which⠀sister⠀is⠀asked.⠀Let⠀$P_T$⠀be⠀the⠀treasure⠀path⠀and⠀$P_F$⠀be⠀the⠀false⠀path. \\n\\nQuestion⠀C⠀(\\\"What⠀path⠀leads⠀to⠀the⠀treasure?\\\")⠀fails:⠀If⠀we⠀ask⠀T,⠀she⠀says⠀$P_T$.⠀If⠀we⠀ask⠀L,⠀she⠀says⠀$P_F$.⠀Since⠀we⠀don't⠀know⠀who⠀we⠀asked,⠀the⠀answer⠀is⠀ambiguous. \\n\\nQuestion⠀A⠀(\\\"What⠀would⠀your⠀sister⠀say⠀if⠀I⠀asked⠀her⠀which⠀path⠀leads⠀to⠀the⠀treasure?\\\")⠀uses⠀a⠀double-negation⠀structure,⠀guaranteeing⠀a⠀consistent,⠀inverted⠀result: \\n1.⠀If⠀we⠀ask⠀the⠀Truthteller⠀(T):⠀T⠀knows⠀L⠀would⠀lie⠀and⠀say⠀$P_F$.⠀T⠀tells⠀the⠀truth⠀about⠀what⠀L⠀would⠀say,⠀so⠀T⠀answers⠀$P_F$. \\n2.⠀If⠀we⠀ask⠀the⠀Liar⠀(L):⠀L⠀knows⠀T⠀would⠀tell⠀the⠀truth⠀and⠀say⠀$P_T$.⠀L⠀must⠀lie⠀about⠀what⠀T⠀would⠀say,⠀so⠀L⠀answers⠀$P_F$. \\n\\nIn⠀both⠀cases,⠀the⠀sister⠀points⠀to⠀the⠀false⠀path⠀($P_F$).⠀By⠀choosing⠀the⠀opposite⠀path,⠀we⠀find⠀the⠀treasure⠀($P_T$).⠀Since⠀Question⠀A⠀is⠀the⠀only⠀working⠀solution⠀for⠀the⠀ambiguous⠀Liar/Truthteller⠀scenario,⠀the⠀constraint⠀to⠀choose⠀the⠀shorter⠀question⠀is⠀not⠀applicable.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 25265,
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 661,
+    "total_tokens": 5167
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:22.507Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"The question asks what John is 'likely most devastated by,' emphasizing that he is 'far more shocked than Jen could have imagined.' Jen delivers four items: a diet, a dog, a global nuclear war, and her infidelity (escapades). While global nuclear war (A) is objectively the most serious threat, Jen relays this news 'with certainty and seriousness,' meaning she likely anticipates a high level of shock from John regarding this existential threat. However, the personalized shock and devastation caused by infidelity (F) often surpasses abstract global threats, especially when delivered immediately upon return from isolation. The emotional impact of betrayal—the destruction of trust and the relationship foundation—is intensely personal. Jen, having already moved on and engaged in the escapades, is likely to underestimate the level of devastation this news would cause John, fitting the criteria that he is 'far more shocked than Jen could have imagined.' The loss of his partner and the relationship is an immediate, personal catastrophe.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 8713,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 213,
+    "total_tokens": 1780
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:05.941Z"
+}

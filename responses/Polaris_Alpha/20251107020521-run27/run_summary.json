@@ -1,0 +1,19 @@
+{
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "runId": "20251107020521-run27",
+  "startedAt": "2025-11-07T02:05:29.300Z",
+  "finishedAt": "2025-11-07T02:05:33.994Z",
+  "question_count": 10,
+  "correct_count": 3,
+  "accuracy": 0.3,
+  "avg_latency_ms": 3435.1,
+  "usage_sum": {
+    "prompt_tokens": 3510,
+    "completion_tokens": 1462,
+    "total_tokens": 4972
+  },
+  "parameters": {
+    "temperature": 0.7
+  }
+}

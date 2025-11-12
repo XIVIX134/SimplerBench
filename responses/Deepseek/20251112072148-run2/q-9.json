@@ -1,0 +1,28 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"After Agatha tapes the top sandwich to the walking stick and walks to Room B, the taped sandwich is physically in Room B, but it may not be counted as a 'whole sandwich' in Room B due to being attached to the walking stick. The other four sandwiches remain in Room A and are considered whole. Thus, there are 4 whole sandwiches in Room A and 0 in Room B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 365581,
+  "usage": {
+    "prompt_tokens": 370,
+    "completion_tokens": 8658,
+    "total_tokens": 9028,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 8559
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 50
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T07:27:53.635Z"
+}

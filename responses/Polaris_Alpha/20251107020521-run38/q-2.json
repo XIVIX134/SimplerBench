@@ -1,0 +1,20 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Both balls were tossed upward from roughly the same place, but the purple ball was thrown higher (2m vs 1m). Since the ladder climb with the yellow balloon takes significantly more time than the brief up-and-down motion of the throws, both balls have long since fallen back down. The purple ball, thrown higher, would have been in the air longer and is more likely to now be on the ground or otherwise at a lower position than the blue ball, making it most likely below the blue ball in relation to possible remaining positions.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 3315,
+  "usage": {
+    "prompt_tokens": 312,
+    "completion_tokens": 127,
+    "total_tokens": 439
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:34.864Z"
+}

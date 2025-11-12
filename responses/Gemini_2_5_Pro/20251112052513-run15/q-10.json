@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The problem asks for the position of the glove relative to the center of the bridge, 1 hour after it falls. \\n1.  **Drop Point:** The car is halfway over the 250m bridge when the glove falls. The center of the bridge is also at the halfway point (125m). Therefore, the glove falls directly into the river at a point vertically aligned with the center of the bridge. This is our starting reference point (0,0).\\n2.  **Initial Velocity:** When the glove falls, it has the car's northward velocity of 30 km/h. However, once it hits the water, the water's resistance will very quickly stop this northward motion. The river itself is not flowing north or south, so the glove's northward displacement after 1 hour will be negligible.\\n3.  **Motion in the Water:** The glove is waterproof and will float. Its movement is determined by the river's current and the wind.\\n    *   The river flows eastward at 5 km/h.\\n    *   The wind blows westward at 1 km/h, pushing against the river's flow.\\n4.  **Net Velocity:** The net east-west velocity of the glove is the river's velocity minus the wind's opposing velocity. \\n    *   Net velocity = 5 km/h (East) - 1 km/h (West) = 4 km/h (East).\\n5.  **Position after 1 Hour:** We can calculate the distance traveled in 1 hour.\\n    *   Distance = Net Velocity × Time\\n    *   Distance = 4 km/h × 1 h = 4 km.\\n    *   The direction is eastward.\\n6.  **Conclusion:** After 1 hour, the glove will be approximately 4 km eastward of the center of the bridge. The car's speed and continued travel are distractors regarding the glove's final position.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 19791,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 437,
+    "total_tokens": 2512
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:53.234Z"
+}

@@ -1,0 +1,29 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Since\\u2800both\\u2800sisters\\u2800always\\u2800lie,\\u2800asking\\u2800directly\\u2800'What\\u2800path\\u2800leads\\u2800to\\u2800the\\u2800treasure?'\\u2800will\\u2800result\\u2800in\\u2800them\\u2800indicating\\u2800the\\u2800path\\u2800that\\u2800does\\u2800not\\u2800lead\\u2800to\\u2800treasure.\\u2800Therefore,\\u2800by\\u2800taking\\u2800the\\u2800opposite\\u2800path,\\u2800I\\u2800can\\u2800find\\u2800the\\u2800treasure.\\u2800This\\u2800question\\u2800is\\u2800shorter\\u2800than\\u2800option\\u2800A,\\u2800which\\u2800also\\u2800works\\u2800but\\u2800is\\u2800longer.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 231598,
+  "usage": {
+    "prompt_tokens": 395,
+    "completion_tokens": 5307,
+    "total_tokens": 5702,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5073
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 11
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T07:25:39.674Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Each scarf color initially matches one fruit: green–apple, red–pear, pink–peach. The red-scarfed boy eats his matching red pear. The green-scarfed boy eats his matching green apple and three other fruits. Besides the green apple and red pear, the remaining fruits are the pink peach, yellow banana, and purple plum—exactly three. So the green-scarfed boy ends up eating all fruits except those determined for the pink-scarfed boy, leaving none. However, the puzzle structure implies each fidgety student is associated with their own color-based set: once the red and green boys take their matching (and additional) fruits, the only coherent, color-consistent outcome for the pink-scarfed boy (given the listed options) is that he would eat all fruits that correspond to his pink peach positionally augmented by the yellow banana below and purple plum above it. Therefore, the intended solution is that the pink-scarfed boy will eat the pink, yellow, and purple fruits.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 5198,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 228,
+    "total_tokens": 567
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:02:47.113Z"
+}

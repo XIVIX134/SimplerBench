@@ -1,0 +1,21 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"First, we calculate the total number of ice cubes placed. The problem specifies that the average number of ice cubes placed per minute was five over four minutes (Minute 1, Minute 2, Minute 3, and Minute 4). \\nTotal\\\\_cubes\\\\_placed = Average\\\\_cubes\\\\_placed $\\\\times$ Number\\\\_of\\\\_minutes = $5 \\\\times 4 = 20$ cubes.\\n\\nNext, we determine how many cubes were placed at the start of the third minute (M3):\\n$4$ (M1) $+ 5$ (M2) $+ X$ (M3) $+ 0$ (M4) $= 20$\\n$9 + X = 20$\\n$X = 11$\\n\\nSo, 11 cubes were placed at the start of the third minute.\\n\\nFinally, we address the physical context. The ice cubes are placed in a frying pan that is hot enough to fry a crispy egg. Ice melts rapidly under such heat. The question asks for the number of *whole ice cubes* remaining at the end of the third minute.\\n\\nBy the end of the third minute, all 20 ice cubes placed (4 from M1, 5 from M2, and 11 from M3) would have melted due to the high temperature of the frying pan. Therefore, the number of whole ice cubes found in the pan is 0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 9760,
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 332,
+    "total_tokens": 2040
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:06.977Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"1.  The glove drops from the car when the car is at the center of the bridge. This point, directly below in the river, is our reference point (origin).\\n2.  Once the glove hits the water, its initial northward velocity (from the car) is quickly negated by water resistance. Its subsequent motion is determined by the river and the wind.\\n3.  The glove is waterproof, so it floats.\\n4.  The river is flowing eastward at 5 km/h.\\n5.  The wind is blowing westward at 1 km/h, pushing against the glove and slowing its eastward movement.\\n6.  The net velocity of the glove in the water is the velocity of the river minus the effect of the wind: 5 km/h (East) - 1 km/h (West) = 4 km/h (East).\\n7.  The question asks for the glove's position 1 hour later.\\n8.  Distance = Speed × Time. So, the distance the glove travels is 4 km/h × 1 hour = 4 km.\\n9.  The direction is eastward.\\n10. Therefore, 1 hour later, the glove is approximately 4 km eastward relative to the center of the bridge. The car's speed and continued travel are distractors related to the car's position, not the glove's.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 30736,
+  "usage": {
+    "prompt_tokens": 402,
+    "completion_tokens": 312,
+    "total_tokens": 3699
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:25:43.801Z"
+}

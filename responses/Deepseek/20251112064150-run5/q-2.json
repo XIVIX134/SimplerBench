@@ -1,0 +1,28 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"Both the blue and purple balls were thrown into the air and, due to gravity, would fall back to the ground within seconds. Climbing a tall ladder takes significantly more time, so by the time the juggler reaches the top, both balls have likely landed and are on the ground, making them at the same height. The yellow balloon, balanced on her head, is at a higher elevation due to the ladder climb, but it does not affect the positions of the balls.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 121945,
+  "usage": {
+    "prompt_tokens": 330,
+    "completion_tokens": 2815,
+    "total_tokens": 3145,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2701
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 10
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:43:52.425Z"
+}

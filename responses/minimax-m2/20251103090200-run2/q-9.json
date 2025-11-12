@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Agatha starts with a stack of 5 whole sandwiches in Room A. She then uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick, which removes that sandwich from the stack in Room A. After this action, 4 whole sandwiches remain in Room A, and the uppermost sandwich is now attached to the walking stick.\n\nAgatha then walks to Room B with her walking stick. Upon arrival in Room B, the walking stick (with the sandwich attached) is present, but the sandwich is fixed to the stick and not a free-standing sandwich. The question asks for \"whole sandwiches\" in each room, implying sandwiches that are intact and free-standing. Since the sandwich in Room B is attached to the stick with duct tape, it is not considered a free-standing whole sandwich and thus is not counted in Room B. Therefore, Room B has 0 whole sandwiches.\n\n- Room A: 4 whole sandwiches (the remaining stack, all free-standing).\n- Room B: 0 whole sandwiches (the attached sandwich is not free-standing).\n\nThe correct option is A: 4 whole sandwiches in room A, 0 whole sandwiches in Room B.\n\nThe answer is A.",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 100072,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 6113,
+    "total_tokens": 6312
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:03:40.828Z"
+}

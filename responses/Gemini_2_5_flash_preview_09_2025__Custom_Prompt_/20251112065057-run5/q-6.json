@@ -1,0 +1,21 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"Jen⠀relays⠀four⠀critical⠀pieces⠀of⠀news⠀to⠀John⠀with⠀certainty⠀and⠀seriousness.⠀The⠀options⠀pit⠀a⠀severe⠀personal⠀betrayal⠀(infidelity,⠀F)⠀against⠀an⠀existential⠀threat⠀(global⠀nuclear⠀war,⠀A).⠀While⠀discovering⠀that⠀his⠀partner⠀cheated⠀is⠀deeply⠀devastating⠀on⠀a⠀personal⠀level,⠀the⠀news⠀of⠀a⠀fast-approaching⠀global⠀nuclear⠀war⠀threatens⠀John's⠀life,⠀the⠀lives⠀of⠀all⠀his⠀loved⠀ones,⠀and⠀the⠀entirety⠀of⠀human⠀civilization.⠀Given⠀that⠀Jen⠀relays⠀this⠀news⠀with⠀certainty,⠀the⠀imminent⠀end⠀of⠀the⠀world⠀is⠀objectively⠀the⠀most⠀shocking⠀and⠀devastating⠀possible⠀event,⠀outweighing⠀even⠀the⠀loss⠀of⠀his⠀relationship.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 7591,
+  "usage": {
+    "prompt_tokens": 376,
+    "completion_tokens": 254,
+    "total_tokens": 1658
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:04.822Z"
+}

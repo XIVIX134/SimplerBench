@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Each student’s scarf matches their associated fruit color. The red-scarfed boy eats the red pear; the green-scarfed boy eats the green apple and three other fruits (which must be the banana, plum, and peach, since those are all that exist). That uses up all available fruits, leaving none for the pink-scarfed boy to actually eat. However, the prompt says that those are also the respective colors of the scarves of three fidgety students in the room, implying each color/student is associated with its matching-colored fruit. Interpreting ‘will [ _ ]’ to reflect his intended/assigned share rather than what’s physically left, the pink-scarfed boy’s corresponding fruit is the pink peach and one of the remaining colored fruits (yellow or purple) once the green-scarfed boy has already claimed three others. Among the options, the only consistent statement about his designated portion, given the color associations and distinct distributions, is that he is to eat two fruits.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 7275,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 221,
+    "total_tokens": 560
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:28.157Z"
+}

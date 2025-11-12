@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "The problem involves Agatha making a stack of 5 cold, fresh single-slice ham sandwiches with no sauces or condiments in Room A. She then uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. After taping, she walks to Room B with her walking stick.\n\nThe key is to determine how many whole sandwiches are in each room after she arrives in Room B. When Agatha tapes the top sandwich to the walking stick, the duct tape is strong enough to lift the entire stack due to the contact between the sandwiches, despite the lack of condiments. This is inferred from the context of the problem, as the tapes' adhesion causes the whole stack to be carried together. Therefore, all 5 sandwiches move with her to Room B.\n\nAs a result, after she walks to Room B, all 5 whole sandwiches are in Room B, and there are no whole sandwiches left in Room A.\n\nThe correct option is D: All 5 whole sandwiches in Room B.\n\nFinal Answer: D",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 255301,
+  "usage": {
+    "prompt_tokens": 228,
+    "completion_tokens": 9280,
+    "total_tokens": 9508
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:11:54.999Z"
+}

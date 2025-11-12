@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "To solve this problem, we need a question that **forces both sisters to give the same answer (the wrong path)**—regardless of which sister is which or whether one or both lie. This way, we can simply take the **opposite** of their answer to find the correct path.\n\n\n### Key Background\nThe classic puzzle here involves **one truth-teller (Sam) and one liar (Amy)**, though the problem’s wording (Amy \"speaks mistruths\" = lies, Sam \"always lies\") could imply both are liars—but even then, the question we choose works. The critical property we need is a **meta-question** (asking about what the *other* sister would say), which inverts the truth twice (once for the sister’s direct answer, once for their lie/truth about their sister’s answer).\n\n\n### Analysis of Options\nLet’s evaluate each option using a concrete example:  \n- **Correct path**: Right (R)  \n- **Incorrect path**: Left (L)  \n- **Sisters**: Amy (Liar) and Sam (Truth-teller) or vice versa.\n\n\n#### Option A\nQuestion: *\"What would your sister say if I asked her which path leads to the treasure?\"*  \nBreakdown:  \n1. **Truth-teller (Sam)**: If asked what the liar (Amy) would say, Sam would report Amy’s lie: Amy would say L (wrong path).  \n2. **Liar (Amy)**: If asked what Sam (truth-teller) would say, Amy lies: Sam would say R (correct path), so Amy says L (wrong path).  \n\n**Result**: Both sisters say L (wrong path). You take the opposite path (R), which is correct.  \n**Works for all cases**: Even if both are liars, they lie about each other’s answers—still saying the wrong path.\n\n\n#### Option B\nQuestion: *\"What is your sister’s name?\"*  \nBreakdown: Amy (liar) lies about Sam’s name; Sam (truth-teller) says Amy’s name. No connection to the path—**useless**.\n\n\n#### Option C\nQuestion: *\"What path leads to the treasure?\"*  \nBreakdown: Truth-teller says R (correct); liar says L (wrong). You don’t know which is which—**can’t trust the answer**.\n\n\n#### Option D\nQuestion: *\"What path do you think I will take, if you were to guess?\"*  \nBreakdown: Truth-teller guesses correctly (says R); liar guesses incorrectly (says L). You don’t know their guess—**useless**.\n\n\n#### Option E\nQuestion: *\"What is in the treasure?\"*  \nBreakdown: No path information—**irrelevant**.\n\n\n#### Option F\nQuestion: *\"What is your sister’s number?\"*  \nBreakdown: No context—**irrelevant**.\n\n\n### Final Result\nOnly **Option A** forces both sisters to give the same wrong answer, allowing you to take the opposite path (correct) regardless of who you ask.\n\n\nFinal Answer: A",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 93485,
+  "usage": {
+    "prompt_tokens": 216,
+    "completion_tokens": 5779,
+    "total_tokens": 5995
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:13.184Z"
+}

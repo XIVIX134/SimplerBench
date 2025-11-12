@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"F\",\"explanation\":\"Each student initially has a fruit whose color matches their scarf. The red-scarfed boy eats the red pear; the green-scarfed boy eats the green apple plus three other fruits, totaling four fruits. There are five fruits in total: green apple, red pear, pink peach, yellow banana, purple plum. After the red-scarfed boy eats one fruit, four remain; the green-scarfed boy then eats three more of those, leaving exactly one fruit uneaten. Thus the pink-scarfed boy may or may not get that remaining fruit—it is not logically guaranteed which one remains. None of options A–E is necessarily forced by the information given, so the only consistent determinate choice is that we cannot be sure he eats any fruit at all; hence we select that he eats no fruits.\"}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 5044,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 184,
+    "total_tokens": 523
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:36.080Z"
+}

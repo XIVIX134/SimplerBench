@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"While news of a fast-approaching global nuclear war (A) is objectively the most serious global event, psychological devastation often centers on immediate, personal betrayal and the destruction of core relationships. John has just returned from weeks of isolation, likely anticipating a reunion with his partner. Learning immediately that Jen had steamy escapades with Jack (F)—a direct, personal betrayal—shatters the foundation of his relationship and trust. This type of relational trauma typically causes more acute emotional shock and devastation than abstract, large-scale global threats, even severe ones, especially when the victim has just returned to their personal life. The infidelity is the direct, preventable assault on his personal reality, making it the most devastating blow.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 5820,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 162,
+    "total_tokens": 1358
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:03.028Z"
+}

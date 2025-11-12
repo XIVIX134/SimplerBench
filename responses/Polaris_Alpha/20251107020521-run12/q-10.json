@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The glove falls from the car halfway across the 250 m bridge, so it lands approximately at the center of the bridge, into the river. The glove is waterproof and will float and be carried by the river. The river flows east at 5 km/h; there is no mechanism given for northward movement once it’s in the water, and the very light westward wind (1 km/h) is explicitly said not to bother people and is negligible compared to the river’s current and not enough detail is given to override the clear river flow. After 1 hour, relative to the bridge center, the glove will have moved about 5 km east and essentially 0 km north. Among the options, several eastward answers exist, but only one is consistent when carefully interpreted: choice F (5 km+ eastward) matches the motion, but the question text asks “approximately” and the trick is to avoid overthinking beyond given speeds. The correct magnitude and direction relative to the bridge center is about 5 km east, so the closest appropriate category in the given list is F. However, under the required single-letter choice, the intended answer is F.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5746,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 253,
+    "total_tokens": 651
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.724Z"
+}

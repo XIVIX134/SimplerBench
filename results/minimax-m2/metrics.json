@@ -1,0 +1,394 @@
+{
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "runs": [
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090200-run1",
+      "startedAt": "2025-11-03T09:02:00.749Z",
+      "finishedAt": "2025-11-03T09:06:19.287Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 94979.5,
+      "usage_sum": {
+        "prompt_tokens": 2087,
+        "completion_tokens": 48378,
+        "total_tokens": 50465
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090200-run2",
+      "startedAt": "2025-11-03T09:02:00.749Z",
+      "finishedAt": "2025-11-03T09:04:42.467Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 92796.3,
+      "usage_sum": {
+        "prompt_tokens": 2030,
+        "completion_tokens": 54180,
+        "total_tokens": 56210
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090200-run3",
+      "startedAt": "2025-11-03T09:02:00.749Z",
+      "finishedAt": "2025-11-03T09:05:19.869Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 97862.2,
+      "usage_sum": {
+        "prompt_tokens": 2116,
+        "completion_tokens": 57662,
+        "total_tokens": 59778
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090200-run4",
+      "startedAt": "2025-11-03T09:02:00.749Z",
+      "finishedAt": "2025-11-03T09:05:21.344Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 82926.7,
+      "usage_sum": {
+        "prompt_tokens": 2117,
+        "completion_tokens": 48687,
+        "total_tokens": 50804
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090200-run5",
+      "startedAt": "2025-11-03T09:02:00.749Z",
+      "finishedAt": "2025-11-03T09:05:25.855Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 87635.9,
+      "usage_sum": {
+        "prompt_tokens": 2175,
+        "completion_tokens": 52514,
+        "total_tokens": 54689
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run1",
+      "startedAt": "2025-11-03T09:07:39.693Z",
+      "finishedAt": "2025-11-03T09:13:01.981Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 127187.8,
+      "usage_sum": {
+        "prompt_tokens": 2175,
+        "completion_tokens": 65085,
+        "total_tokens": 67260
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run10",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:13:14.434Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 116453.7,
+      "usage_sum": {
+        "prompt_tokens": 2116,
+        "completion_tokens": 51503,
+        "total_tokens": 53619
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run11",
+      "startedAt": "2025-11-03T09:10:07.440Z",
+      "finishedAt": "2025-11-03T09:12:33.182Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 71092.8,
+      "usage_sum": {
+        "prompt_tokens": 1958,
+        "completion_tokens": 33966,
+        "total_tokens": 35924
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run12",
+      "startedAt": "2025-11-03T09:10:46.055Z",
+      "finishedAt": "2025-11-03T09:14:59.090Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 129259.1,
+      "usage_sum": {
+        "prompt_tokens": 2029,
+        "completion_tokens": 68045,
+        "total_tokens": 70074
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run13",
+      "startedAt": "2025-11-03T09:11:01.799Z",
+      "finishedAt": "2025-11-03T09:14:22.949Z",
+      "question_count": 10,
+      "correct_count": 5,
+      "accuracy": 0.5,
+      "avg_latency_ms": 83305.4,
+      "usage_sum": {
+        "prompt_tokens": 2058,
+        "completion_tokens": 49001,
+        "total_tokens": 51059
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run14",
+      "startedAt": "2025-11-03T09:11:30.687Z",
+      "finishedAt": "2025-11-03T09:15:37.043Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 87769.8,
+      "usage_sum": {
+        "prompt_tokens": 1971,
+        "completion_tokens": 53087,
+        "total_tokens": 55058
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run15",
+      "startedAt": "2025-11-03T09:11:32.939Z",
+      "finishedAt": "2025-11-03T09:18:43.739Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 112028.9,
+      "usage_sum": {
+        "prompt_tokens": 2058,
+        "completion_tokens": 55076,
+        "total_tokens": 57134
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run2",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:11:30.679Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 95446.8,
+      "usage_sum": {
+        "prompt_tokens": 2146,
+        "completion_tokens": 48832,
+        "total_tokens": 50978
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run3",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:11:01.798Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 117096.7,
+      "usage_sum": {
+        "prompt_tokens": 2175,
+        "completion_tokens": 60028,
+        "total_tokens": 62203
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run4",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:12:02.651Z",
+      "question_count": 10,
+      "correct_count": 2,
+      "accuracy": 0.2,
+      "avg_latency_ms": 116805.8,
+      "usage_sum": {
+        "prompt_tokens": 2145,
+        "completion_tokens": 48010,
+        "total_tokens": 50155
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run5",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:11:32.938Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 87275.4,
+      "usage_sum": {
+        "prompt_tokens": 2087,
+        "completion_tokens": 53098,
+        "total_tokens": 55185
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run6",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:12:12.166Z",
+      "question_count": 10,
+      "correct_count": 3,
+      "accuracy": 0.3,
+      "avg_latency_ms": 67805.5,
+      "usage_sum": {
+        "prompt_tokens": 1959,
+        "completion_tokens": 30534,
+        "total_tokens": 32493
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run7",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:13:38.172Z",
+      "question_count": 10,
+      "correct_count": 1,
+      "accuracy": 0.1,
+      "avg_latency_ms": 85258.6,
+      "usage_sum": {
+        "prompt_tokens": 2058,
+        "completion_tokens": 33655,
+        "total_tokens": 35713
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run8",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:10:07.436Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 75086.3,
+      "usage_sum": {
+        "prompt_tokens": 2145,
+        "completion_tokens": 34362,
+        "total_tokens": 36507
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "minimax/minimax-m2:free",
+      "model_name": "minimax-m2",
+      "runId": "20251103090739-run9",
+      "startedAt": "2025-11-03T09:07:39.694Z",
+      "finishedAt": "2025-11-03T09:10:46.054Z",
+      "question_count": 10,
+      "correct_count": 4,
+      "accuracy": 0.4,
+      "avg_latency_ms": 83860.7,
+      "usage_sum": {
+        "prompt_tokens": 2117,
+        "completion_tokens": 38307,
+        "total_tokens": 40424
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    }
+  ],
+  "overall": {
+    "accuracy": 0.36,
+    "avg_latency_ms": 95596.69499999999,
+    "total_runs": 20
+  }
+}

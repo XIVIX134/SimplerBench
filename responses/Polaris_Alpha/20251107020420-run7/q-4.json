@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Amy always speaks mistruths (answers that are false but potentially constructed with some relation to the truth), while Sam always lies (directly gives a false statement). The classic double-question (A) usually works for one truth-teller and one liar, but here both are non-truthful in different ways, making that construction unreliable. Questions B, E, and F are irrelevant to determining the correct path. Question D concerns prediction of your choice, not the true path, and yields no reliable information. Question C directly forces a claim about which path leads to the treasure; regardless of which sister you ask, her answer is guaranteed to be false, so the treasure is on the opposite path of what she indicates. This single question reliably reveals the correct path and is also the shortest effective option.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 4801,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 179,
+    "total_tokens": 517
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:25.627Z"
+}

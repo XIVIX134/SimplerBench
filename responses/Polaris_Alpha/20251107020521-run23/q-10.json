@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Key trick: the glove is waterproof, meaning it floats on the river and is carried by the river’s flow, not by the car or by pedestrians. Wind is too weak to matter significantly and is opposite the river’s direction anyway. The glove drops halfway across the 250 m bridge: its horizontal (over land) position at that moment is fixed; afterward, only the river’s motion matters for where the glove moves relative to the bridge’s center. The river flows 5 km/h east. In 1 hour the glove drifts 5 km east relative to the drop point, which is near the middle, so roughly 5 km east of the bridge’s center. Option F states 5 km+ eastward, which matches this. All other options talking about northward or large diagonal distances are distractors based on the car’s motion, which no longer affects the glove once it has fallen. Therefore the correct choice is F.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 4363,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 208,
+    "total_tokens": 606
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:32.811Z"
+}

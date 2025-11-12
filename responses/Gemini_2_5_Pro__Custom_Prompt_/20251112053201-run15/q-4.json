@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\t\"reasoning\": \"The user wants me to solve a logic puzzle. The key details are: there are two sisters, Amy and Sam. One 'always speaks mistruths' and the other 'always lies'. For the purpose of this puzzle, these two descriptions are functionally identical, meaning both sisters will always say something that is not true. Since there are only two paths, if asked which path is the correct one, they will always point to the incorrect one. The problem states that I do not know which sister is which, but since both are liars, this information is irrelevant. I will always be asking a liar. My goal is to ask one question to find the path to the treasure, and if multiple questions work, I should choose the shortest one. Let's analyze the options:\\n\\nA. 'What would your sister say if I asked her which path leads to the treasure?': Let's assume the correct path is Path T and the incorrect one is Path D. I ask one sister (a Liar, let's call her L1). She knows her sister (also a Liar, L2) would be asked which path is correct. L2 would lie and say 'Path D'. L1 must now lie about what L2 would say. The truth is 'My sister would say Path D'. The lie would be 'My sister would say Path T'. So, this question results in the sister pointing directly to the correct path. This question works.\\n\\nB. 'What is your sister’s name?': If I ask Amy (liar), she must lie about her sister's name (Sam). She might say 'Amy'. If I ask Sam (liar), she must lie about her sister's name (Amy). She might say 'Sam'. This helps identify the sister, but does not help find the treasure in one question. This is incorrect.\\n\\nC. 'What path leads to the treasure?': I ask a sister (who is a liar). She knows the correct path is Path T. Because she must lie, she will say 'Path D'. Knowing she is a liar, I would know that the correct path is the one she did not point to (Path T). This question works because it allows me to deduce the correct path.\\n\\nD. 'What path do you think I will take, if you were to guess?': This question is about my future actions, which are unknown to the sister. It's a paradoxical or unanswerable question and not a reliable way to get information.\\n\\nE. 'What is in the treasure?': This will not help me find the location of the treasure. The sister would just lie about the contents.\\n\\nF. 'What is your sister’s number?': This is nonsensical and irrelevant to finding the path.\\n\\nBoth questions A and C work to determine the correct path. The problem states that if two or more questions work, the correct answer is the shorter one. \\n\\nLength of A: 'What would your sister say if I asked her which path leads to the treasure?'\\nLength of C: 'What path leads to the treasure?'\\n\\nQuestion C is significantly shorter than question A. Therefore, according to the rules of the puzzle, C is the correct answer. The trick in the question is simplifying the problem: realizing that 'mistruths' and 'lies' mean the same thing in this context, making both sisters liars and simplifying the required logic.\",\n\t\"answer\": {\n\t\t\"Final Answer\": \"C\"\n\t}\n}",
+  "predicted_choice": null,
+  "is_correct": null,
+  "latency_ms": 129512,
+  "usage": {
+    "prompt_tokens": 351,
+    "completion_tokens": 756,
+    "total_tokens": 4236
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:36:42.547Z"
+}

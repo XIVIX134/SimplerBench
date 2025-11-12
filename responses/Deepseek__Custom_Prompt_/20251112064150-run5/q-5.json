@@ -1,0 +1,29 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"Despite\\u2800the\\u2800past\\u2800conflict\\u2800mentioned\\u2800in\\u2800the\\u2800text\\u2800exchange,\\u2800as\\u2800Peter's\\u2800best\\u2800friend\\u2800and\\u2800the\\u2800only\\u2800person\\u2800around,\\u2800Paul\\u2800will\\u2800definitely\\u2800help\\u2800in\\u2800this\\u2800life-threatening\\u2800emergency.\\u2800The\\u2800text\\u2800storage\\u2800is\\u2800likely\\u2800a\\u2800distractor\\u2800and\\u2800does\\u2800not\\u2800override\\u2800the\\u2800urgent\\u2800need\\u2800for\\u2800CPR.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 244570,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 5681,
+    "total_tokens": 6023,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 5487
+    },
+    "prompt_cache_hit_tokens": 320,
+    "prompt_cache_miss_tokens": 22
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:45:55.046Z"
+}

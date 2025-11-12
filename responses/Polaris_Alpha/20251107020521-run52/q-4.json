@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Amy always speaks mistruths (answers that are not true but are not necessarily strictly logical negations), while Sam always lies (gives the direct opposite of the truth). Both, however, must base their answers on the actual situation and their own rules. Asking identity-based or irrelevant questions (like their sister’s name or number) doesn’t reveal the correct path in a single step. The classic double-question trick in A fails here because Amy’s responses aren’t defined as strict logical inverses, so the usual guarantee breaks. Options D, E, and F don’t constrain their lies/mistruths to yield the path information either. The only viable single question that directly targets the needed information and can be interpreted despite their constraints is simply to ask which path leads to the treasure, making C the correct (and shortest effective) choice.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 4053,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 188,
+    "total_tokens": 526
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:40.143Z"
+}

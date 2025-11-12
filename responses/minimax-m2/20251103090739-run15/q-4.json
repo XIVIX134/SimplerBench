@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "In the knight and knave puzzle, where one sister always tells the truth (truth-teller) and the other always lies (liar), but you don't know which is which, you need to ask a question that reveals the correct path to the treasure regardless of which sister you address.\n\n- Option A (\"What would your sister say if I asked her which path leads to the treasure?\") works effectively:\n  - If the sister you ask is the truth-teller, she will truthfully tell you what the liar sister would say. Since the liar sister points to the wrong path, this response indicates an incorrect path, so you should take the opposite.\n  - If the sister you ask is the liar, she will lie about what the truth-teller sister would say. The truth-teller sister would point to the correct path, but the liar says otherwise (an incorrect path), so you should again take the opposite.\n  - In both cases, the path mentioned is incorrect, and you can find the treasure by taking the other path.\n\n- Option B (\"What is your sister’s name?\") helps identify who is who but does not reveal the path to the treasure. For example:\n  - If she says \"Sam,\" it could mean she is Amy (truth-teller) with sister Sam, or she is Sam (liar) with sister Amy. This tells you nothing about the path.\n\n- Option C (\"What path leads to the treasure?\") is unreliable:\n  - If you ask the truth-teller, she reveals the correct path.\n  - If you ask the liar, she lies and points to the wrong path.\n  - Since you don't know which sister you're addressing, this question does not guarantee the correct answer.\n\n- Option D (\"What path do you think I will take, if you were to guess?\") is ambiguous and does not reliably reveal the path:\n  - The sister's guess about your future action depends on circular reasoning and may not correlate with the correct path.\n  - For example, if she says \"path X,\" you cannot determine if she is truthful or lying, so the information is not actionable for finding the path.\n\n- Option E (\"What is in the treasure?\") is irrelevant, as it does not address which path leads to the treasure.\n\n- Option F (\"What is your sister’s number?\") is also irrelevant and not defined in the puzzle, so it provides no information about the path.\n\nSince only option A guarantees you can find the treasure, it is the correct question to ask.\n\n**Answer: A**",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 73866,
+  "usage": {
+    "prompt_tokens": 186,
+    "completion_tokens": 4599,
+    "total_tokens": 4785
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:12:46.806Z"
+}

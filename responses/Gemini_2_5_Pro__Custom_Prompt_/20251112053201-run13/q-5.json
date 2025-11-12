@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\"final_answer\": \"B\",\n\"explanation\": \"The⠀question⠀presents⠀a⠀life-or-death⠀situation⠀(Peter⠀needing⠀CPR)⠀and⠀pits⠀it⠀against⠀a⠀past,⠀relatively⠀trivial⠀conflict⠀(a⠀verbal⠀argument⠀from⠀childhood).⠀The⠀facts⠀that⠀Paul⠀is⠀Peter's⠀'best⠀friend'⠀and⠀is⠀the⠀'only⠀person⠀around'⠀are⠀the⠀most⠀critical⠀pieces⠀of⠀information.⠀In⠀a⠀real-world⠀emergency,⠀the⠀moral⠀and⠀emotional⠀imperative⠀to⠀save⠀a⠀best⠀friend's⠀life⠀would⠀overwhelmingly⠀outweigh⠀any⠀lingering⠀resentment⠀from⠀a⠀childhood⠀disagreement.⠀The⠀details⠀about⠀the⠀Pokemon⠀collection⠀and⠀the⠀cloud-stored⠀texts⠀are⠀distractors⠀designed⠀to⠀make⠀the⠀past⠀conflict⠀seem⠀more⠀significant⠀than⠀it⠀is⠀in⠀the⠀face⠀of⠀imminent⠀death.⠀A⠀best⠀friend,⠀confronted⠀with⠀this⠀situation,⠀would⠀act⠀to⠀save⠀a⠀life.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 14898,
+  "usage": {
+    "prompt_tokens": 324,
+    "completion_tokens": 284,
+    "total_tokens": 1472
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:12.502Z"
+}

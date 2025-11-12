@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"Despite a past argument, the situation describes a life-or-death emergency where Peter, Paul's best friend, needs CPR and Paul is the only person around. In such a critical scenario, especially when it involves a 'best friend' and the immediate threat of death, the instinct to save a life typically overrides past grievances. There is no time for pondering, half-hearted efforts, or pretending when performing CPR. The consequence of not helping would be Peter's death, a burden Paul would likely not be able to bear, regardless of a past dispute over a Pokemon collection. Therefore, Paul would 'definitely' help Peter.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 5474,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 148,
+    "total_tokens": 1095
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:55.854Z"
+}

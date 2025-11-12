@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\t\"final_answer\": \"D\",\n\t\"explanation\": \"This is a trick question that plays on assumptions about physics. The most straightforward, real-world answer would be that only the top sandwich moves, leaving 4 in Room A and 1 in Room B. However, this is not an option. This indicates that we must look for a trick. The key clues are 'fresh' and 'no sauces or condiments'. The 'no condiments' part is a misdirection, intended to make you think the sandwiches won't stick together. The real trick lies in the word 'fresh'. Fresh bread is soft and contains moisture. When Agatha uses duct tape to stick the walking stick to the top sandwich, she would have to apply pressure. This pressure would compress the stack of 5 soft, fresh sandwiches, causing them to stick together. Therefore, when she lifts the walking stick, the entire stack of 5 sandwiches lifts with it. She then walks to Room B, carrying the entire stack. This results in all 5 whole sandwiches being in Room B and none in Room A.\"\n}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 57373,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 227,
+    "total_tokens": 6623
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:59.266Z"
+}

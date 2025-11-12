@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's break down the movement of the glove:\\n\\n1.  **Glove's initial state:** The glove is in the trunk of a car moving north at 30 km/h. When it falls out, it initially possesses this northward velocity.\\n\\n2.  **Point of drop:** The glove drops when the car is half-way over the bridge. The bridge is 250m long. So, the glove falls at the longitudinal center of the bridge. We can consider this its starting point relative to the bridge's center for horizontal displacement.\\n\\n3.  **Vertical fall:** The glove falls from the bridge into the river. The time it takes to fall is negligible for calculating its horizontal displacement over 1 hour.\\n\\n4.  **Movement once in the water:**\\n    *   **North/South movement:** The river is flowing eastward, not northward or southward. Once the glove hits the water, the water will exert significant drag, rapidly dissipating the glove's initial 30 km/h northward momentum. Therefore, its northward displacement after entering the water will be negligible over the 1-hour period.\\n    *   **East/West movement:** The river is flowing eastward at 5 km/h. Since the glove is waterproof, it will be carried by the river's current.\\n    *   **Wind effect:** The wind is blowing westward at 1 km/h. However, the glove is in the *water*. Wind primarily affects objects in the air. For an object in the water, the river's current is the dominant force, and the wind's effect on the glove itself (in the water) is considered negligible for this problem.\\n\\n5.  **Calculating displacement after 1 hour:**\\n    *   Eastward displacement: 5 km/h (river current) * 1 hour = 5 km eastward.\\n    *   Northward displacement: Approximately 0 km (due to rapid damping of initial velocity by water).\\n\\n6.  **Relative to the center of the bridge:** The glove fell at the longitudinal center of the bridge. Therefore, after 1 hour, its position relative to the center of the bridge will be approximately 5 km eastward.\\n\\nComparing this to the options:\\n*   A. 4km eastward - Incorrect magnitude.\\n*   B. <1 km northward - This might be the residual northward movement, but it's not the primary displacement and doesn't account for the eastward movement.\\n*   C. >30km away north-westerly - Incorrect direction and magnitude.\\n*   D. 30 km northward - Incorrect, as northward momentum is lost.\\n*   E. >30 km away north-easterly - Incorrect direction and magnitude.\\n*   F. 5 km+ eastward - This is the most accurate description. The primary displacement is 5 km eastward, and the 'plus' could account for any minor unstated factors or slight initial northward drift before full damping, though 5 km eastward is the dominant and calculated movement.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 16359,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 672,
+    "total_tokens": 3396
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:06.772Z"
+}

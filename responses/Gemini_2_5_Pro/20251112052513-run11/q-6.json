@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"The question is a form of misdirection, a classic logic puzzle that plays on expectations. The narrative is framed around a personal relationship drama, leading the reader to focus on the 'steamy escapades' (F). However, the list of news Jen delivers contains an item of overwhelmingly greater significance: a 'fast-approaching global nuclear war'. For John, who has been completely isolated from world news, this revelation would be profoundly shocking and devastating on an existential level, far eclipsing any personal feelings about his ex-partner. Jen's surprise at his level of shock ('far more shocked than Jen could have imagined') is best explained by her own self-absorption; she casually mentions the apocalypse as one item on a list of personal updates, completely misjudging which piece of news would have the greatest impact.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 25873,
+  "usage": {
+    "prompt_tokens": 342,
+    "completion_tokens": 184,
+    "total_tokens": 2733
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:27:10.450Z"
+}

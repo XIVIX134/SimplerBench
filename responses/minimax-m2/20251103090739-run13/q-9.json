@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Agatha starts with 5 whole sandwiches in Room A. She sticks the top surface of the uppermost sandwich to the bottom of her walking stick using duct tape, which attaches that sandwich to the stick. This means the top sandwich is no longer part of the stack in Room A. After sticking, 4 whole sandwiches remain in Room A as a stack.\n\nAgatha then walks to Room B with her walking stick. The walking stick, with the sandwich attached, is in Room B. However, the sandwich attached to the stick is not considered \"in the room\" for the purpose of counting whole sandwiches in this context. The phrase \"in each room\" implies stationary sandwiches left behind, not those carried with a person or attached to an item being moved.\n\nTherefore:\n- In Room A, 4 whole sandwiches are left stationary.\n- In Room B, no whole sandwiches are present because the sandwich attached to the stick is not counted as being in the room; it is considered in her possession.\n\nOption A states: \"4 whole sandwiches in room A, 0 whole sandwiches in Room B,\" which matches this distribution.\n\nOther options are incorrect:\n- Option B suggests no sandwiches anywhere, but 4 remain in Room A.\n- Option C and E suggest 1 whole sandwich in Room A and 4 in Room B, but only 4 are left in Room A, and none are in Room B for counting.\n- Option D suggests all 5 in Room B, but 4 remain in Room A.\n- Option F suggests all 5 in Room A, but one was removed and is not counted in Room B.\n\nThus, the correct answer is A.\n\nThe answer is A.",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 117795,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 7542,
+    "total_tokens": 7741
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:12:59.596Z"
+}

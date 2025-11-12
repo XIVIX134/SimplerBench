@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"D\",\"explanation\":\"All 5 sandwiches were made in Room A, but one is taped to the walking stick and travels with Agatha to Room B. The other 4 remain stacked in Room A. The question asks how many whole sandwiches are now in each room, and the only option matching this correct distribution (4 in Room A, 1 in Room B) is option D, despite its ambiguous phrasing; it is intended to represent all 5 sandwiches existing, with one accompanying Agatha in Room B and the rest left behind.\"}",
+  "predicted_choice": "D",
+  "is_correct": false,
+  "latency_ms": 2820,
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 124,
+    "total_tokens": 476
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:36.822Z"
+}

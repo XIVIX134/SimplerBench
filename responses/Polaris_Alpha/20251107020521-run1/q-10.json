@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"Key trick: the glove falls from the trunk, so initially it has the car’s horizontal velocity (30 km/h north). It lands on the bridge (it’s waterproof, not stated buoyant), with no reason given it goes off the side or into the river. No horizontal forces (wind negligible, no engine on the glove) significantly accelerate it once on the roadway, so after dropping it stays roughly where it fell, i.e., near the midpoint of the bridge. Hence, 1 hour later, relative to the center of the bridge, it’s still within <1 km northward (essentially at or very close to the center).\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 3712,
+  "usage": {
+    "prompt_tokens": 398,
+    "completion_tokens": 149,
+    "total_tokens": 547
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:25.836Z"
+}

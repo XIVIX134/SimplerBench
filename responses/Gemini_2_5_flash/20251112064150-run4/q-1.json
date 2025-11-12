@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"First, let's calculate how many ice cubes were placed at the start of the third minute. The average number of ice cubes placed per minute was five over four minutes. This means a total of 5 * 4 = 20 ice cubes were placed over the four minutes.\\n\\n- At the start of the first minute: 4 ice cubes.\\n- At the start of the second minute: 5 ice cubes.\\n- At the start of the third minute: 'x' ice cubes.\\n- At the start of the fourth minute: 0 ice cubes.\\n\\nSo, 4 + 5 + x + 0 = 20.\\n9 + x = 20.\\nx = 11.\\n\\nTherefore, 11 ice cubes were placed at the start of the third minute.\\n\\nNow, let's consider the critical detail: the pan was 'frying a crispy egg'. This implies the frying pan is hot, hot enough to cook an egg. When ice cubes are placed into a hot frying pan, they will melt very quickly. The question asks for the number of *whole* ice cubes that can be found in the pan at the *end of the third minute*.\\n\\nSince the pan is hot, any ice cubes placed in it (at the start of minute 1, minute 2, or minute 3) would have melted into water well before the end of the third minute. Therefore, there would be no *whole* ice cubes remaining.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 8341,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 338,
+    "total_tokens": 1930
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:58.730Z"
+}

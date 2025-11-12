@@ -1,0 +1,125 @@
+[
+  {
+    "model": "gemini-2.5-pro",
+    "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+    "accuracy": 0.8800000000000001,
+    "accuracy_all": 0.7599999999999999,
+    "avg_latency_ms": 28552.849999999995,
+    "total_runs": 20,
+    "folder": "Gemini_2_5_Pro__Custom_Prompt_",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  {
+    "model": "gemini-2.5-pro",
+    "model_name": "Gemini 2.5 Pro",
+    "accuracy": 0.8400000000000001,
+    "accuracy_all": 0.7649999999999998,
+    "avg_latency_ms": 24072.214999999997,
+    "total_runs": 20,
+    "folder": "Gemini_2_5_Pro",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "model_name": "Gemini 2.5 flash",
+    "accuracy": 0.7600000000000001,
+    "accuracy_all": 0.7600000000000001,
+    "avg_latency_ms": 17072.22,
+    "total_runs": 5,
+    "folder": "Gemini_2_5_flash",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  {
+    "model": "deepseek-reasoner",
+    "model_name": "Deepseek (Custom Prompt)",
+    "accuracy": 0.74,
+    "accuracy_all": 0.68,
+    "avg_latency_ms": 217041.05,
+    "total_runs": 10,
+    "folder": "Deepseek__Custom_Prompt_",
+    "parameters": {
+      "temperature": 0.7,
+      "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+    }
+  },
+  {
+    "model": "deepseek-reasoner",
+    "model_name": "Deepseek",
+    "accuracy": 0.7200000000000001,
+    "accuracy_all": 0.7000000000000001,
+    "avg_latency_ms": 182329.05000000002,
+    "total_runs": 10,
+    "folder": "Deepseek",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  {
+    "model": "gemini-2.5-flash",
+    "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+    "accuracy": 0.64,
+    "accuracy_all": 0.64,
+    "avg_latency_ms": 18140.9,
+    "total_runs": 5,
+    "folder": "Gemini_2_5_Flash__Custom_Prompt_",
+    "parameters": {
+      "temperature": 0.7,
+      "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+    }
+  },
+  {
+    "model": "gemini-flash-latest",
+    "model_name": "Gemini 2.5 flash preview 09 2025",
+    "accuracy": 0.6399999999999999,
+    "accuracy_all": 0.6399999999999999,
+    "avg_latency_ms": 12471.26,
+    "total_runs": 5,
+    "folder": "Gemini_2_5_flash_preview_09_2025",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  {
+    "model": "gemini-flash-latest",
+    "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+    "accuracy": 0.62,
+    "accuracy_all": 0.62,
+    "avg_latency_ms": 12989.7,
+    "total_runs": 5,
+    "folder": "Gemini_2_5_flash_preview_09_2025__Custom_Prompt_",
+    "parameters": {
+      "temperature": 0.7,
+      "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+    }
+  },
+  {
+    "model": "openrouter/polaris-alpha",
+    "model_name": "Polaris Alpha",
+    "accuracy": 0.54,
+    "accuracy_all": 0.34400000000000036,
+    "avg_latency_ms": 4017.189,
+    "total_runs": 100,
+    "folder": "Polaris_Alpha",
+    "parameters": {
+      "temperature": 0.7
+    }
+  },
+  {
+    "model": "minimax/minimax-m2:free",
+    "model_name": "minimax-m2",
+    "accuracy": 0.45999999999999996,
+    "accuracy_all": 0.36,
+    "avg_latency_ms": 95596.69499999999,
+    "total_runs": 20,
+    "folder": "minimax-m2",
+    "parameters": {
+      "temperature": 0.7
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Initially,there_are_a_green_apple,_red_pear,_and_pink_peach.Then,a_yellow_banana_is_placed_underneath_the_pink_peach,_and_a_purple_plum_is_placed_on_top_of_the_pink_peach.The_fruits_present_are_now:_green_apple,_red_pear,_purple_plum,_pink_peach,_and_yellow_banana.The_red-scarfed_boy_eats_the_red_pear.The_green-scarfed_boy_eats_the_green_apple_and_three_other_fruits.The_remaining_fruits_before_the_green-scarfed_boy_eats_his_additional_three_are:_purple_plum,_pink_peach,_and_yellow_banana.Therefore,the_green-scarfed_boy_eats_the_green_apple,_purple_plum,_pink_peach,_and_yellow_banana.At_this_point,all_fruits_have_been_eaten_by_the_red-scarfed_boy_and_the_green-scarfed_boy.There_are_no_fruits_left_for_the_pink-scarfed_boy_to_eat.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 5991,
+  "usage": {
+    "prompt_tokens": 369,
+    "completion_tokens": 300,
+    "total_tokens": 1405
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:41:56.434Z"
+}

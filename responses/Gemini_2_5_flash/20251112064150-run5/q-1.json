@@ -1,0 +1,20 @@
+{
+  "question_id": 1,
+  "prompt": "Beth places four whole ice cubes in a frying pan at the start of the first minute, then five at the start of the second minute and some more at the start of the third minute, but none in the fourth minute. If the average number of ice cubes per minute placed in the pan while it was frying a crispy egg was five, how many whole ice cubes can be found in the pan at the end of the third minute?\nA. 30\nB. 0\nC. 20\nD. 10\nE. 11\nF. 5\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"Let's first determine the number of ice cubes placed at the start of the third minute. We are given the following information:\\n- At the start of the first minute: 4 ice cubes placed.\\n- At the start of the second minute: 5 ice cubes placed.\\n- At the start of the third minute: 'x' ice cubes placed.\\n- In the fourth minute: 0 ice cubes placed.\\n- The average number of ice cubes per minute placed in the pan was five.\\n\\nThe phrase 'none in the fourth minute' indicates that the period over which ice cubes were considered for placing extends to the fourth minute. Therefore, the average should be calculated over 4 minutes.\\n\\nAverage = (Total ice cubes placed) / (Number of minutes)\\n5 = (4 + 5 + x + 0) / 4\\n5 = (9 + x) / 4\\n20 = 9 + x\\nx = 11\\n\\nSo, 11 ice cubes were placed at the start of the third minute.\\n\\nNow, let's address the core question: 'how many whole ice cubes can be found in the pan at the end of the third minute?'\\n\\nThe problem states that the pan was 'frying a crispy egg'. For a pan to fry a crispy egg, it must be hot, well above the melting point of ice (0°C or 32°F). When ice cubes are placed in a hot frying pan, they will melt very rapidly, typically within seconds or tens of seconds, turning into water.\\n\\nThe question specifically asks for *whole* ice cubes. Once an ice cube melts, it is no longer a 'whole ice cube'. Therefore, by the end of the first, second, or third minute, any ice cubes placed would have already melted.\\n\\nConsidering the real-world physics implied by 'frying a crispy egg', no whole ice cubes would remain in the pan at the end of the third minute. They would all have melted into water.\\n\\nThus, the number of whole ice cubes found in the pan at the end of the third minute is 0.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 14902,
+  "usage": {
+    "prompt_tokens": 313,
+    "completion_tokens": 478,
+    "total_tokens": 3112
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:05.307Z"
+}

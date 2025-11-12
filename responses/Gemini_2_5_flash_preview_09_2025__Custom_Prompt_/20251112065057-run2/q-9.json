@@ -1,0 +1,21 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Agatha starts with a stack of 5 whole sandwiches in Room A. She tapes the uppermost sandwich (S5) to her walking stick. When she walks to Room B, S5 moves with her. If the sandwiches were perfectly non-adherent, 4 sandwiches (S1, S2, S3, S4) would remain in Room A, and 1 (S5) would be in Room B. However, since the calculated outcome (4 in A, 1 in B) is not an option, this indicates a puzzle trick relying on assumed adhesion. The most common trick in such stacking scenarios is that the bottom item (S1) sticks to the table/plate due to friction or condensation, while the remaining items adhere to each other strongly enough to be lifted by the top item (S5) attached to the stick.\\n\\nUnder this assumption:\\n1 whole sandwich (S1) remains in Room A.\\n4 whole sandwiches (S2, S3, S4, S5) move to Room B.\\n\\nResult: 1 whole sandwich in Room A, 4 whole sandwiches in Room B. This matches options C and E: 4 whole sandwiches in room B, 1 whole sandwich in Room A.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 20925,
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 278,
+    "total_tokens": 4402
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025 (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:51:18.146Z"
+}

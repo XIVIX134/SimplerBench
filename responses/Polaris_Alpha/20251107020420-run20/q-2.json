@@ -1,0 +1,20 @@
+{
+  "question_id": 2,
+  "prompt": "A juggler throws a solid blue ball a meter in the air and then a solid purple ball (of the same size) two meters in the air. She then climbs to the top of a tall ladder carefully, balancing a yellow balloon on her head. Where is the purple ball most likely now, in relation to the blue ball?\nA. at the same height as the blue ball\nB. at the same height as the yellow balloon\nC. inside the blue ball\nD. above the yellow balloon\nE. below the blue ball\nF. above the blue ball\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"E\",\"explanation\":\"Both balls are thrown upward and then fall back down. The purple ball is thrown higher, so it spends more time in the air; at any later time after both are thrown (before landing), the purple ball will generally be higher than or equal to the blue ball when in the air. However, by the time the juggler has carefully climbed a tall ladder with a balloon balanced on her head, enough time has passed that both solid balls have almost certainly fallen to the ground. Since they are the same size and not interacting in any special way, the more reasonable interpretation is that they have landed and are now at ground level. But because the purple ball was thrown higher, it might have traveled or bounced, making its final position less constrained vertically relative to the blue ball. The key trick is that all objects are now effectively at or near ground level, and the yellow balloon is high up on the ladder. Among the choices, the purple ball is most likely below both the balloon and the blue ball’s initial throw height, making option E (below the blue ball) the most consistent with real-world behavior after this sequence of events.\"}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 6578,
+  "usage": {
+    "prompt_tokens": 312,
+    "completion_tokens": 247,
+    "total_tokens": 559
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:27.363Z"
+}

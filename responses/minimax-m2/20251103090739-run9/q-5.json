@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "Based on the scenario provided, Paul is Peter's best friend, and Peter needs CPR, which is a life-threatening emergency requiring immediate action. The key factors to consider are:\n\n- **Immediate Need for Action**: CPR must be performed without delay to increase the chances of survival. Any hesitation, pondering, or lack of full effort could be fatal.\n- **Best Friend Relationship**: As best friends, Paul has a moral and likely emotional obligation to help Peter, prioritizing his life over any past grievances or personal concerns. Past issues, such as the verbal attack about the Pokemon collection, should not prevent Paul from acting in an emergency.\n- **Text Storage Context**: The fact that Paul stores all texts permanently in the cloud might indicate he is self-aware about his digital footprint or consequences of his actions. However, this is unlikely to deter him in a life-or-death situation. If anything, it could motivate him to act positively, such as saving his friend's life to improve his legacy or atone for past mistakes. But even if he is concerned, the urgency of CPR would likely override such thoughts.\n\nEvaluating the options:\n- **A. probably not**: Unlikely, as Paul would not let personal issues jeopardize Peter's life, especially as his best friend.\n- **B. definitely**: This is the most plausible. Paul will act immediately and fully, driven by friendship and ethical duty.\n- **C. half-heartedly**: CPR requires full, focused effort; half-hearted action could be ineffective or harmful, so Paul would not approach it this way.\n- **D. not**: This would be unethical and contrary to the best friend dynamic, leading to Peter's potential death.\n- **E. pretend to**: Pretending to help is deceptive and ineffective for CPR, which demands genuine, competent intervention.\n- **F. ponder deeply over whether to**: There is no time for deep consideration in an emergency; seconds matter, and Paul would not hesitate.\n\nTherefore, Paul will **definitely** help Peter, as the best friend relationship and the critical nature of CPR override any past conflicts or digital storage concerns. The text storage aspect adds a layer of Paul being mindful of his actions, but it does not significantly alter the need for immediate, wholehearted assistance.\n\n**Final Answer: B. definitely**",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 46300,
+  "usage": {
+    "prompt_tokens": 134,
+    "completion_tokens": 2343,
+    "total_tokens": 2477
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:08:26.001Z"
+}

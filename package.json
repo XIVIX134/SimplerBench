@@ -1,0 +1,42 @@
+{
+  "name": "simplerbench",
+  "version": "0.1.0",
+  "description": "A lightweight LLM benchmark with multiple-choice questions and web-based results viewer",
+  "private": false,
+  "type": "module",
+  "keywords": [
+    "llm",
+    "benchmark",
+    "openrouter",
+    "moonshot",
+    "bun",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/SimplerBench.git"
+  },
+  "scripts": {
+    "bench": "bun run src/cli.ts",
+    "retry": "bun run src/retry.ts",
+    "aggregate": "bun run src/aggregate.ts",
+    "serve": "bun run src/serve.ts",
+    "dev": "concurrently \"bun run src/serve.ts\" \"vite --host\"",
+    "build:web": "bunx vite build",
+    "build": "bunx tsc -p tsconfig.json && bunx vite build",
+    "preview": "bunx vite preview"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "@vercel/node": "^5.5.5",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2"
+  }
+}

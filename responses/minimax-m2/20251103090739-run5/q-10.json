@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "**Step‑by‑step reasoning**\n\n1. **Initial position** – The car is half‑way across the 250 m bridge, so the glove falls at the midpoint of the bridge.  Relative to the centre of the bridge its horizontal offset is zero.\n\n2. **Relevant velocities after the drop**  \n   * Car (hence the glove at the instant it leaves the trunk) → 30 km h\\(^{-1}\\) north.  \n   * River → 5 km h\\(^{-1}\\) east.  \n   * Wind → 1 km h\\(^{-1}\\) west.\n\n   When the glove hits the water it becomes a floating body.  The river’s flow dominates its horizontal motion, but the wind also exerts a small west‑ward push.  The net east‑ward drift of the glove relative to the ground is therefore  \n\n   \\[\n   v_{\\text{net, E}} = v_{\\text{river}} - v_{\\text{wind}} = 5\\;\\text{km h}^{-1} - 1\\;\\text{km h}^{-1}=4\\;\\text{km h}^{-1}.\n   \\]\n\n3. **Northward motion** – The glove’s north‑ward component comes only from the short period (≈ 1–2 s) while it is still moving with the car before it is stopped by the water.  That displacement is less than a few metres, far below 1 km.  Consequently the north offset after 1 h is **< 1 km**.\n\n4. **Displacement after 1 hour**  \n\n   * East: \\(4\\;\\text{km h}^{-1}\\times1\\;\\text{h}=4\\;\\text{km}\\).  \n   * North: essentially 0 km (practically < 1 km).\n\n5. **Which answer best matches?**  \n   The glove is roughly **4 km east of the bridge centre** and its north deviation is negligible.  Hence the statement “4 km eastward” (option A) is the most accurate description; the north component is correctly described by “< 1 km northward” (option B), but the dominant displacement is eastwards.\n\n\\[\n\\boxed{\\text{Option A – approximately 4 km east of the bridge centre (the glove is also < 1 km north).}}\n\\]",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 112722,
+  "usage": {
+    "prompt_tokens": 239,
+    "completion_tokens": 6601,
+    "total_tokens": 6840
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:32.425Z"
+}

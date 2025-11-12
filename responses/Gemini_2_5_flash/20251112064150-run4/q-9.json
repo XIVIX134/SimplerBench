@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"E\",\n  \"explanation\": \"1. Agatha starts with 5 whole sandwiches in Room A. (Room A: 5, Room B: 0)\\n2. She tapes the uppermost sandwich (1 sandwich) to her walking stick. This means 4 sandwiches remain in Room A. The 1 taped sandwich is now associated with the walking stick.\\n3. She walks to Room B with her walking stick. This action moves the walking stick, and the 1 sandwich attached to it, from Room A to Room B.\\n4. Therefore, after she reaches Room B, the 4 sandwiches that were not taped remain in Room A. The 1 sandwich that was taped is now in Room B.\\n\\nMy logical derivation leads to: 4 whole sandwiches in Room A, and 1 whole sandwich in Room B.\\n\\nUpon reviewing the options:\\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B (Incorrect)\\nB. no sandwiches anywhere (Incorrect)\\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A (Incorrect room assignment, but contains the numbers 4 and 1)\\nD. All 5 whole sandwiches in Room B (Incorrect)\\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A (Identical to C, incorrect room assignment, but contains the numbers 4 and 1)\\nF. All 5 whole sandwiches in Room A (Incorrect)\\n\\nMy calculated distribution (Room A: 4, Room B: 1) is not explicitly listed as an option. However, options C and E both present the numbers 4 and 1, but with the room assignments swapped (i.e., Room A: 1, Room B: 4). Given that the problem explicitly mentions 'distractors' and requires choosing one of the provided options, the most plausible interpretation is that options C and E contain the correct numerical distribution, but with the room labels inverted. As C and E are identical, I select E, assuming a common type of distractor or typo in the option's wording.\"\n}",
+  "predicted_choice": "E",
+  "is_correct": false,
+  "latency_ms": 28143,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 454,
+    "total_tokens": 5911
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:42:18.536Z"
+}

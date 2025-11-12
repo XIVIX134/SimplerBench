@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"The question’s phrasing and title imply the real issue is not the obvious emotional blow (the escapades) but what meaningfully affects both of them in context. The nuclear war claim is clearly exaggerated ‘news’ mixed in for contrast, and the boat/no-internet/sea-sickness items are background. The Keto diet is personal. But getting a dog is a major, long-term, shared-responsibility decision that partners are generally expected to make together. John learning Jen made that commitment unilaterally—especially framed against trivial or absurd items—marks it as the most devastating and plausible core betrayal, making C the intended answer.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 3290,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 148,
+    "total_tokens": 491
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:31.190Z"
+}

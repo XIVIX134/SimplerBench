@@ -1,0 +1,20 @@
+{
+  "question_id": 3,
+  "prompt": "Jeff, Jo and Jim are in a 200m men's race, starting from the same position. When the race starts, Jeff 63, slowly counts from -10 to 10 (but forgets a number) before staggering over the 200m finish line, Jo, 69, hurriedly diverts up the stairs of his local residential tower, stops for a couple seconds to admire the city skyscraper roofs in the mist below, before racing to finish the 200m, while exhausted Jim, 80, gets through reading a long tweet, waving to a fan and thinking about his dinner before walking over the 200m finish line. [ _ ] likely finished last.\nA. Jo likely finished last\nB. Jeff and Jim likely finished last, at the same time\nC. Jim likely finished last\nD. Jeff likely finished last\nE. All of them finished simultaneously\nF. Jo and Jim likely finished last, at the same time\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Jeff finishes first because his sequence is short (counting -10 to 10, even with a missed number, is quick) and he at least staggers at a run. Jo runs extra vertical distance up and down stairs and pauses, which costs substantial time, but he is still ‘racing’ and moving relatively quickly. Jim reads a long tweet, waves, thinks about dinner, then only walks the 200m; those combined slow actions make him the one who most likely finishes last.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 3491,
+  "usage": {
+    "prompt_tokens": 389,
+    "completion_tokens": 119,
+    "total_tokens": 508
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:27.811Z"
+}

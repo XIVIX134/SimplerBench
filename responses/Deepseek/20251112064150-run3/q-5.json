@@ -1,0 +1,28 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n  \"final_answer\": \"B\",\n  \"explanation\": \"In a real-world emergency where someone needs CPR and is in immediate danger, especially when the only person present is their best friend, human instinct and ethical duty would compel Paul to help without hesitation. The mention of a past verbal attack from childhood and cloud-stored texts is likely a distractor, as such historical conflicts are unlikely to override the urgency of a life-or-death situation. Paul would definitely assist to prevent harm, reflecting typical behavior in emergencies.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 156543,
+  "usage": {
+    "prompt_tokens": 307,
+    "completion_tokens": 3595,
+    "total_tokens": 3902,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3487
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 51
+  },
+  "model": "deepseek-reasoner",
+  "model_name": "Deepseek",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:44:27.002Z"
+}

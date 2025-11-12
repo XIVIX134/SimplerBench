@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "Agatha starts with a stack of 5 whole, cold, fresh single-slice ham sandwiches in Room A. She then uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. This action covers the top surface of the uppermost sandwich with duct tape, altering it and making it no longer a \"whole\" sandwich, as the tape is an external modification.\n\nAfter this, she walks to Room B with the walking stick. The uppermost sandwich remains attached to the stick via the duct tape, so it is now in Room B but is not whole due to the tape. In Room A, the remaining 4 sandwiches are untouched and still whole.\n\nTherefore:\n- In Room A, there are 4 whole sandwiches.\n- In Room B, there are 0 whole sandwiches because the sandwich there has tape on its top surface and is modified.\n\nThis corresponds to option A: \"4 whole sandwiches in room A, 0 whole sandwiches in Room B.\"\n\n\\boxed{\\text{A}}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 90531,
+  "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 5071,
+    "total_tokens": 5270
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:09:10.232Z"
+}

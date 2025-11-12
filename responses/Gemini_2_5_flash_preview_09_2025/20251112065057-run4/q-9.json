@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n  \"final_answer\": \"C\",\n  \"explanation\": \"Agatha starts with a stack of 5 sandwiches (S1, S2, S3, S4, S5) in Room A. She tapes the uppermost sandwich (S5) to her walking stick. When she walks to Room B, she takes the walking stick and S5 with her.\\nIn spatial puzzles involving stacked items without explicit mention of strong separation force, it is often implied that the items adhere slightly, especially if they are 'cold' and 'fresh' (suggesting potential moisture/condensation causing stickiness). If the entire stack (S2, S3, S4, S5) adheres strongly enough to S5, and the bottom sandwich (S1) adheres strongly to the surface it rests on (e.g., a table in Room A), then pulling S5 moves S2, S3, and S4 along with it, leaving only S1 behind.\\n\\nScenario: The bottom sandwich (S1) remains in Room A, stuck to the surface. The remaining four sandwiches (S2, S3, S4, S5) move to Room B.\\n\\nResult:\\nRoom A: 1 whole sandwich.\\nRoom B: 4 whole sandwiches.\\n\\nThis matches options C and E.\"\n}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 19952,
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 280,
+    "total_tokens": 4139
+  },
+  "model": "gemini-flash-latest",
+  "model_name": "Gemini 2.5 flash preview 09 2025",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:51:17.167Z"
+}

@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Let Amy be the one who always speaks mistruths and Sam the one who always lies. Regardless of which one you ask, they will not give a truthful answer. Common puzzle structure would use a double-negation trick (A), but here the twist is in the wording: Amy’s “mistruths” versus Sam’s “lies” is ambiguous and not clearly distinct in a logically exploitable way, and the other options are irrelevant to choosing a path. Among the options, C is the only direct, relevant question about which path leads to the treasure, and by the problem’s instruction that the shorter working question is correct, C is the intended answer.\"}",
+  "predicted_choice": "C",
+  "is_correct": true,
+  "latency_ms": 3530,
+  "usage": {
+    "prompt_tokens": 338,
+    "completion_tokens": 153,
+    "total_tokens": 491
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:36.573Z"
+}

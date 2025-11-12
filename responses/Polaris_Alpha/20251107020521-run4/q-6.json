@@ -1,0 +1,20 @@
+{
+  "question_id": 6,
+  "prompt": "While Jen was miles away from care-free John, she hooked-up with Jack, through Tinder. John has been on a boat with no internet access for weeks, and Jen is the first to call upon ex-partner John’s return, relaying news (with certainty and seriousness) of her drastic Keto diet, bouncy new dog, a fast-approaching global nuclear war, and, last but not least, her steamy escapades with Jack. John is far more shocked than Jen could have imagined and is likely most devastated by [ _ ].\nA. wider international events\nB. the lack of internet\nC. the dog without prior agreement\nD. sea sickness\nE. the drastic diet\nF. the escapades\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"This is a trick: until he returned, John was isolated and unaware, but the prompt focuses on what shocks and devastates him upon hearing Jen’s news. The real punchline is that the nuclear war makes everything else trivial, yet it’s described as only a ‘fast-approaching’ war (not certain), and Jen’s infidelity (F) is framed as expectedly devastating. However, John’s greatest, concrete, and retrospectively devastating problem is that he has been on a boat with no internet during critical world events—he has been disconnected from life, news, and control. The question’s wording and emphasis on his isolation point to him being most devastated by the lack of internet access.\"}",
+  "predicted_choice": "B",
+  "is_correct": false,
+  "latency_ms": 5147,
+  "usage": {
+    "prompt_tokens": 343,
+    "completion_tokens": 161,
+    "total_tokens": 504
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:28.473Z"
+}

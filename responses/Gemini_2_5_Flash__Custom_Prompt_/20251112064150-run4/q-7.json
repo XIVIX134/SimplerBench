@@ -1,0 +1,21 @@
+{
+  "question_id": 7,
+  "prompt": "John is 24 and a kind, thoughtful and apologetic person. He is standing in an modern, minimalist, otherwise-empty bathroom, lit by a neon bulb, brushing his teeth while looking at the 20cm-by-20cm mirror. John notices the 10cm-diameter neon lightbulb drop at about 3 meters/second toward the head of the bald man he is closely examining in the mirror (whose head is a meter below the bulb), looks up, but does not catch the bulb before it impacts the bald man. The bald man curses, yells 'what an idiot!' and leaves the bathroom. Should John, who knows the bald man's number, text a polite apology at some point?\nA. no, because the lightbulb was essentially unavoidable\nB. yes, it would be in character for him to send a polite text apologizing for the incident\nC. no, because it would be redundant\nD. yes, because it would potentially smooth over any lingering tension from the encounter\nE. yes, because John saw it coming, and we should generally apologize if we fail to prevent harm\nF. yes because it is the polite thing to do, even if it wasn't your fault.\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"The scenario presents a crucial trick regarding the 'bald man' and the 'otherwise-empty bathroom'. If the 'bald man' were John, then his reaction of cursing, yelling 'what an idiot!', and leaving the bathroom, followed by John texting an apology to himself, would be absurd and inconsistent with his described character. Therefore, the 'bald man' must be a separate individual. This implies that 'otherwise-empty bathroom' refers to the absence of objects, not people, or is a deliberate misdirection. John, a kind, thoughtful, and apologetic person, witnessed the incident, even if the lightbulb's fall was too fast (0.33 seconds) for him to realistically prevent. The bald man clearly perceived John as negligent and expressed anger. In such a situation, even if one is not directly at fault or could not have realistically prevented the harm, a polite apology is a social gesture that acknowledges the other person's distress and helps to smooth over tension. Option F, 'yes because it is the polite thing to do, even if it wasn't your fault,' best captures this nuance, aligning with John's character and the principles of social etiquette and empathy.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 28836,
+  "usage": {
+    "prompt_tokens": 480,
+    "completion_tokens": 260,
+    "total_tokens": 5855
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:19.248Z"
+}

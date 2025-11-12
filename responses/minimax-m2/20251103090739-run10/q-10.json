@@ -1,0 +1,20 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "The glove drops from the car at the midpoint of the bridge, which is 250 m long, so the position at drop is approximately (0 m, 125 m) relative to the bridge center (0, 0), with east as the positive x-direction and north as the positive y-direction. The car is moving north at 30 km/h, and the glove retains this initial horizontal velocity until it falls.\n\nThe bridge height is not specified, but an assumed height of 50 m is reasonable for a road bridge over a river. The time to fall is approximately 3.194 seconds. During the fall:\n- The glove's initial horizontal velocity is north at 30 km/h (8.333 m/s).\n- Wind blowing west at 1 km/h (0.278 m/s) causes a slight westward drift, resulting in a horizontal velocity component of approximately -0.278 m/s in the west direction.\n- The horizontal displacement due to the car's northward velocity is about 26.62 m north.\n- The horizontal displacement due to wind is about -0.887 m west.\n\nThus, when the glove hits the water, its position is approximately (-0.887 m, 151.62 m) relative to the bridge center.\n\nAfter hitting the water, the glove floats and is carried by the river current flowing east at 5 km/h (1.389 m/s). The time from the drop to 1 hour later is approximately 3600 seconds. Subtracting the fall time (3.194 s), the time spent floating is about 3596.806 s. During this time:\n- The eastward displacement due to the river current is approximately 1.389 m/s × 3596.806 s ≈ 5000 m or 5 km.\n- The y-position (north) remains approximately 151.62 m, as there is no north-south current and negligible wind effect on the floating glove.\n\nThe final position relative to the bridge center is approximately (4999.113 m, 151.62 m) or (5.000 km east, 0.152 km north). The displacement is primarily eastward at about 5 km, with a small northward component of less than 1 km.\n\nComparing with the options:\n- A. 4 km eastward: Incorrect, as the displacement is about 5 km east, not 4 km.\n- B. <1 km northward: The northward component is less than 1 km, but this option ignores the significant eastward displacement and is not the best description.\n- C. >30 km away north-westerly: Incorrect, as the distance is about 5 km and the direction is east-northeast, not northwest.\n- D. 30 km northward: Incorrect, as the glove drifts east, not north.\n- E. >30 km away north-easterly: Incorrect, as the distance is about 5 km, not over 30 km.\n- F. 5 km+ eastward: Correct, as the eastward displacement is approximately 5 km, and the small northward component does not change the primary eastward direction.\n\nThe wind and river effects are considered, and the fall time is negligible compared to 1 hour. The option F best describes the glove's position as approximately 5 km or more eastward from the bridge center.\n\nFinal Answer: F",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 195542,
+  "usage": {
+    "prompt_tokens": 268,
+    "completion_tokens": 10581,
+    "total_tokens": 10849
+  },
+  "model": "minimax/minimax-m2:free",
+  "model_name": "minimax-m2",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-03T09:10:55.242Z"
+}

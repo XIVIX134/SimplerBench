@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\n  \"final_answer\": \"F\",\n  \"explanation\": \"Let's track the fruits and the actions:\\n\\nInitial fruits on the shelf:\\n1. Green apple\\n2. Red pear\\n3. Pink peach\\n\\nNew fruits added:\\n4. Yellow banana (underneath the pink peach)\\n5. Purple plum (on top of the pink peach)\\n\\nTotal fruits available: Green apple, Red pear, Pink peach, Yellow banana, Purple plum.\\n\\nNow, let's follow the students' actions:\\n\\n1. The red-scarfed boy eats the red pear.\\n   - Fruits remaining: Green apple, Pink peach, Yellow banana, Purple plum.\\n\\n2. The green-scarfed boy eats the green apple and three other fruits.\\n   - He eats the Green apple.\\n   - The 'three other fruits' available are exactly the Pink peach, Yellow banana, and Purple plum.\\n   - So, the green-scarfed boy eats the Green apple, Pink peach, Yellow banana, and Purple plum.\\n\\nAfter these two students have eaten, let's see what's left:\\n- Green apple: Eaten by green-scarfed boy (GONE)\\n- Red pear: Eaten by red-scarfed boy (GONE)\\n- Pink peach: Eaten by green-scarfed boy (GONE)\\n- Yellow banana: Eaten by green-scarfed boy (GONE)\\n- Purple plum: Eaten by green-scarfed boy (GONE)\\n\\nAll fruits have been eaten. Therefore, the pink-scarfed boy will have no fruits left to eat.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": true,
+  "latency_ms": 7739,
+  "usage": {
+    "prompt_tokens": 335,
+    "completion_tokens": 360,
+    "total_tokens": 1805
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 flash",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T06:41:58.146Z"
+}

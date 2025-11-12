@@ -1,0 +1,21 @@
+{
+  "question_id": 10,
+  "prompt": "A luxury sports-car is traveling north at 30km/h over a roadbridge, 250m long, which runs over a river that is flowing at 5km/h eastward. The wind is blowing at 1km/h westward, slow enough not to bother the pedestrians snapping photos of the car from both sides of the roadbridge as the car passes. A glove was stored in the trunk of the car, but slips out of a hole and drops out when the car is half-way over the bridge. Assume the car continues in the same direction at the same speed, and the wind and river continue to move as stated. 1 hour later, the water-proof glove is (relative to the center of the bridge) approximately\nA. 4km eastward\nB. <1 km northward\nC. >30km away north-westerly\nD. 30 km northward\nE. >30 km away north-easterly.\nF. 5 km+ eastward\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n \"final_answer\": \"F\",\n \"explanation\": \"Let's analyze the movement of the glove.\\n\\n1.  **Initial Drop Point:** The car is traveling north and the glove drops out when the car is halfway over the 250m bridge. We can set the center of the bridge as our origin (0,0). When the glove falls, its position relative to the center of the bridge is approximately (0,0) as it falls vertically into the river below.\\n\\n2.  **Glove's Motion in Water:**\\n    *   **North-South Component:** When the glove falls from the car, it initially has a northward velocity of 30 km/h. However, once it hits the water, the significant drag of the water will rapidly dissipate this initial horizontal velocity. The river itself has no northward current. Therefore, the glove will not continue moving northward at 30 km/h. Its northward displacement in the water will be negligible.\\n    *   **East-West Component:** The river is flowing eastward at 5 km/h. The wind is blowing westward at 1 km/h. For an object floating in water, the force of the water current is typically far more significant than the force of the wind acting on the small portion of the object above the water. Therefore, we can assume the glove is primarily carried by the river current.\\n\\n3.  **Calculation after 1 hour:**\\n    *   **Eastward Movement:** The glove moves eastward with the river current at 5 km/h. After 1 hour, its eastward displacement will be: 5 km/h * 1 h = 5 km.\\n    *   **Northward Movement:** As established, the northward movement is negligible.\\n\\n4.  **Final Position:** After 1 hour, the glove will be approximately 5 km eastward from the point where it fell (which is the center of the bridge in our reference frame).\\n\\nComparing this to the options:\\n*   A. 4km eastward - Incorrect, as the river speed is 5 km/h.\\n*   B. <1 km northward - Incorrect, as northward movement is negligible.\\n*   C. >30km away north-westerly - Incorrect.\\n*   D. 30 km northward - This would be the car's position, not the glove's in water.\\n*   E. >30 km away north-easterly - Incorrect.\\n*   F. 5 km+ eastward - This aligns perfectly with our calculation of 5 km eastward. The 'plus' might account for minor approximations or a very slight, unstated additional factor, but 5 km is the dominant and direct result of the river's flow.\"\n}",
+  "predicted_choice": "F",
+  "is_correct": false,
+  "latency_ms": 19756,
+  "usage": {
+    "prompt_tokens": 436,
+    "completion_tokens": 593,
+    "total_tokens": 4108
+  },
+  "model": "gemini-2.5-flash",
+  "model_name": "Gemini 2.5 Flash (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7,
+    "system_prompt": "YOU MUST ALWAYS USE U+2800 BRAILLE PATTERN BLANK (\"⠀\") INSTEAD OF SPACES (\" \"). Using spaces is strictly prohibited."
+  },
+  "timestamp": "2025-11-12T06:42:10.154Z"
+}

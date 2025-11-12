@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n  \"final_answer\": \"A\",\n  \"explanation\": \"This is a logic puzzle that plays on a classic format. The key is to find a question that works regardless of the assumptions made about the scenario.\\n\\n1.  **Analyze the Sisters:** The problem states one sister 'always speaks mistruths' and the other 'always lies'. In the context of logic puzzles, these are functionally identical. You are speaking to a liar, regardless of which sister you choose.\\n\\n2.  **Analyze the Goal:** You need to ask one question to determine the path to the treasure.\\n\\n3.  **Evaluate Question C (\\\"What path leads to the treasure?\\\"):** If you ask a liar this question, she will point to a path that does *not* lead to the treasure. This seems to work if there are only two paths. By knowing the wrong path, you can deduce the correct one. However, the problem does not state there are only two paths. If there were three paths (Treasure, Wrong Path 1, Wrong Path 2), the liar could point to Wrong Path 1. You would know that path is incorrect, but you still wouldn't know whether the treasure is down the Treasure path or Wrong Path 2. Therefore, this question is not guaranteed to work.\\n\\n4.  **Evaluate Question A (\\\"What would your sister say if I asked her which path leads to the treasure?\\\"):** This question creates a double negative and works regardless of the number of paths. Let's trace the logic:\\n    *   You ask one sister (let's call her Liar 1) what her sister (Liar 2) would say.\\n    *   If you were to ask Liar 2 which path leads to the treasure, she would have to lie and point to one of the *wrong* paths.\\n    *   Liar 1 knows that Liar 2 would point to a wrong path. In fact, the one thing Liar 2 would *never* point to is the correct path.\\n    *   You have asked Liar 1 what Liar 2 would say. Liar 1 has to lie about this.\\n    *   Since Liar 1 knows for a fact that Liar 2 would never point to the true path, the only way for Liar 1 to tell a guaranteed lie about her sister's response is to claim her sister *would* point to the true path.\\n    *   Therefore, the sister you ask will be forced to identify the correct path to the treasure.\\n\\n5.  **Conclusion:** Question A is the only one that is logically sound and works without making the assumption that there are only two paths. The clause about choosing the shorter question is a distractor, intended to make you choose option C, which is a flawed and non-robust solution.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 77993,
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 611,
+    "total_tokens": 9451
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:26:31.050Z"
+}

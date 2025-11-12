@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\n\"final_answer\": \"B\",\n\"explanation\": \"The⠀situation⠀is⠀a⠀life-or-death⠀emergency.⠀Peter⠀needs⠀CPR,⠀and⠀his⠀'best⠀friend'⠀Paul⠀is⠀the⠀only⠀one⠀available.⠀A⠀past⠀verbal⠀argument⠀from⠀childhood,⠀even⠀one⠀documented⠀in⠀text⠀messages,⠀is⠀a⠀trivial⠀distractor⠀when⠀compared⠀to⠀the⠀imminent⠀death⠀of⠀a⠀best⠀friend.⠀In⠀such⠀a⠀critical⠀moment,⠀the⠀bond⠀of⠀friendship⠀and⠀the⠀basic⠀human⠀instinct⠀to⠀preserve⠀life⠀would⠀overwhelmingly⠀compel⠀Paul⠀to⠀act.⠀There⠀is⠀no⠀time⠀to⠀'ponder'⠀or⠀be⠀'half-hearted';⠀the⠀only⠀rational⠀and⠀expected⠀action⠀is⠀to⠀provide⠀help⠀immediately⠀and⠀unconditionally.⠀Therefore,⠀Paul⠀will⠀definitely⠀help⠀Peter.\"\n}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 12084,
+  "usage": {
+    "prompt_tokens": 324,
+    "completion_tokens": 242,
+    "total_tokens": 1397
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:32:13.968Z"
+}

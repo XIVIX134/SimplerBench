@@ -1,0 +1,20 @@
+{
+  "question_id": 9,
+  "prompt": "Agatha makes a stack of 5 cold, fresh single-slice ham sandwiches (with no sauces or condiments) in Room A, then immediately uses duct tape to stick the top surface of the uppermost sandwich to the bottom of her walking stick. She then walks to Room B, with her walking stick, so how many whole sandwiches are there now, in each room?\nA. 4 whole sandwiches in room A, 0 whole sandwiches in Room B\nB. no sandwiches anywhere\nC. 4 whole sandwiches in room B, 1 whole sandwich in Room A\nD. All 5 whole sandwiches in Room B\nE. 4 whole sandwiches in Room B, 1 whole sandwiches in room A\nF. All 5 whole sandwiches in Room A\n",
+  "correct_answer": "A",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The⠀initial⠀state⠀is⠀a⠀stack⠀of⠀5⠀whole⠀sandwiches⠀in⠀Room⠀A.⠀Agatha⠀tapes⠀the⠀topmost⠀sandwich⠀to⠀the⠀bottom⠀of⠀her⠀walking⠀stick.⠀The⠀sandwiches⠀are⠀described⠀as⠀cold⠀and⠀without⠀condiments,⠀meaning⠀they⠀are⠀not⠀sticky.⠀When⠀she⠀lifts⠀the⠀walking⠀stick,⠀only⠀the⠀top⠀sandwich,⠀which⠀is⠀taped⠀to⠀it,⠀will⠀be⠀lifted.⠀The⠀other⠀4⠀sandwiches⠀will⠀remain⠀stacked⠀in⠀Room⠀A⠀due⠀to⠀gravity.⠀Therefore,⠀4⠀whole⠀sandwiches⠀stay⠀in⠀Room⠀A.⠀Agatha⠀then⠀'walks⠀to⠀Room⠀B,⠀with⠀her⠀walking⠀stick'.⠀The⠀function⠀of⠀a⠀walking⠀stick⠀is⠀to⠀provide⠀support⠀by⠀making⠀contact⠀with⠀the⠀ground.⠀The⠀sandwich⠀is⠀taped⠀to⠀the⠀bottom⠀of⠀the⠀stick.⠀As⠀she⠀walks,⠀the⠀sandwich⠀will⠀be⠀repeatedly⠀hit⠀against⠀the⠀floor,⠀smashing⠀it⠀and⠀destroying⠀it.⠀By⠀the⠀time⠀she⠀arrives⠀in⠀Room⠀B,⠀the⠀sandwich⠀on⠀the⠀stick⠀will⠀no⠀longer⠀be⠀'whole'.⠀Therefore,⠀there⠀are⠀4⠀whole⠀sandwiches⠀left⠀in⠀Room⠀A⠀and⠀0⠀whole⠀sandwiches⠀in⠀Room⠀B.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": true,
+  "latency_ms": 29273,
+  "usage": {
+    "prompt_tokens": 385,
+    "completion_tokens": 392,
+    "total_tokens": 3802
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:34:26.878Z"
+}

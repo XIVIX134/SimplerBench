@@ -1,0 +1,20 @@
+{
+  "question_id": 4,
+  "prompt": "There are two sisters, Amy who always speaks mistruths and Sam who always lies. You don't know which is which. You can ask one question to one sister to find out which path leads to treasure. Which question should you ask to find the treasure (if two or more questions work, the correct answer will be the shorter one)?\nA. \"What would your sister say if I asked her which path leads to the treasure?\"\nB. \"What is your sister’s name?”\nC. \"What path leads to the treasure?\"\nD. \"What path do you think I will take, if you were to guess?\"\nE. \"What is in the treasure?\"\nF. “What is your sister’s number?”\n",
+  "correct_answer": "C",
+  "model_answer_raw": "{\n\"final_answer\": \"A\",\n\"explanation\": \"The puzzle states there are two sisters, Amy who speaks mistruths and Sam who lies. In the context of this type of logic puzzle, 'speaking mistruths' and 'lying' are functionally identical; both sisters will always give a false statement. The goal is to find the path to the treasure with one question. Let's analyze the options. Let's assume Path T leads to treasure and Path F is the false path. You approach one sister (let's call her Sister X) and her sister is Sister Y. Both are liars. The question is: 'What would your sister say if I asked her which path leads to the treasure?' Sister X must mentally determine what Sister Y would say. If you asked Sister Y (a liar) which path leads to the treasure, she would lie and point to Path F. This is the 'truthful' answer to the hypothetical question about Sister Y. However, you are asking Sister X, who is also a liar. Sister X knows the correct answer to your question is 'She would point to Path F'. Since Sister X must lie, she will give the opposite answer, and point to Path T, the correct path to the treasure. This logic works regardless of which sister you ask. The other questions fail: 'What is your sister’s name?' only identifies the sisters but not the path. 'What path leads to the treasure?' will result in being told the wrong path. 'What path do you think I will take...' is a question about an opinion/guess, not a fact, so a liar's answer is meaningless. 'What is in the treasure?' and 'What is your sister's number?' are irrelevant to finding the correct path.\"\n}",
+  "predicted_choice": "A",
+  "is_correct": false,
+  "latency_ms": 23923,
+  "usage": {
+    "prompt_tokens": 383,
+    "completion_tokens": 370,
+    "total_tokens": 2821
+  },
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro (Custom Prompt)",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-12T05:33:51.919Z"
+}

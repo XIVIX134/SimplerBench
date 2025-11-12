@@ -1,0 +1,394 @@
+{
+  "model": "gemini-2.5-pro",
+  "model_name": "Gemini 2.5 Pro",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "runs": [
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run1",
+      "startedAt": "2025-11-12T05:25:13.035Z",
+      "finishedAt": "2025-11-12T05:26:01.449Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 23400.2,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2052,
+        "total_tokens": 28884
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run10",
+      "startedAt": "2025-11-12T05:26:41.399Z",
+      "finishedAt": "2025-11-12T05:28:17.546Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 26926.2,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 1878,
+        "total_tokens": 31253
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run11",
+      "startedAt": "2025-11-12T05:26:44.573Z",
+      "finishedAt": "2025-11-12T05:27:20.737Z",
+      "question_count": 10,
+      "correct_count": 9,
+      "accuracy": 0.9,
+      "avg_latency_ms": 23085.3,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2088,
+        "total_tokens": 27535
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run12",
+      "startedAt": "2025-11-12T05:26:55.857Z",
+      "finishedAt": "2025-11-12T05:28:08.521Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 24877.6,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2107,
+        "total_tokens": 29896
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run13",
+      "startedAt": "2025-11-12T05:27:20.738Z",
+      "finishedAt": "2025-11-12T05:28:02.346Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 22891,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2176,
+        "total_tokens": 26722
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run14",
+      "startedAt": "2025-11-12T05:27:24.979Z",
+      "finishedAt": "2025-11-12T05:28:20.885Z",
+      "question_count": 10,
+      "correct_count": 6,
+      "accuracy": 0.6,
+      "avg_latency_ms": 27628.4,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2347,
+        "total_tokens": 33226
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run15",
+      "startedAt": "2025-11-12T05:27:33.436Z",
+      "finishedAt": "2025-11-12T05:27:58.652Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 17648.1,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 1944,
+        "total_tokens": 21685
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run16",
+      "startedAt": "2025-11-12T05:27:58.654Z",
+      "finishedAt": "2025-11-12T05:28:36.493Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 20594.5,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2082,
+        "total_tokens": 26254
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run17",
+      "startedAt": "2025-11-12T05:28:02.350Z",
+      "finishedAt": "2025-11-12T05:28:45.480Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 20680.5,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 1985,
+        "total_tokens": 26051
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run18",
+      "startedAt": "2025-11-12T05:28:08.522Z",
+      "finishedAt": "2025-11-12T05:29:07.628Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 24102.7,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2361,
+        "total_tokens": 30237
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run19",
+      "startedAt": "2025-11-12T05:28:17.547Z",
+      "finishedAt": "2025-11-12T05:28:52.482Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 20104.2,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 1826,
+        "total_tokens": 25735
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run2",
+      "startedAt": "2025-11-12T05:25:13.036Z",
+      "finishedAt": "2025-11-12T05:26:31.052Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 28092.6,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2521,
+        "total_tokens": 34039
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run20",
+      "startedAt": "2025-11-12T05:28:20.885Z",
+      "finishedAt": "2025-11-12T05:29:14.168Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 23768.5,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2064,
+        "total_tokens": 30125
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run3",
+      "startedAt": "2025-11-12T05:25:13.036Z",
+      "finishedAt": "2025-11-12T05:26:09.735Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 23910.1,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 1934,
+        "total_tokens": 29169
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run4",
+      "startedAt": "2025-11-12T05:25:13.036Z",
+      "finishedAt": "2025-11-12T05:26:05.762Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 24709.7,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2203,
+        "total_tokens": 30374
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run5",
+      "startedAt": "2025-11-12T05:25:13.036Z",
+      "finishedAt": "2025-11-12T05:26:55.856Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 29948.6,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2551,
+        "total_tokens": 35558
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run6",
+      "startedAt": "2025-11-12T05:26:01.453Z",
+      "finishedAt": "2025-11-12T05:26:41.398Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 22692.2,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2051,
+        "total_tokens": 27528
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run7",
+      "startedAt": "2025-11-12T05:26:05.763Z",
+      "finishedAt": "2025-11-12T05:27:24.978Z",
+      "question_count": 10,
+      "correct_count": 7,
+      "accuracy": 0.7,
+      "avg_latency_ms": 32233.8,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2219,
+        "total_tokens": 37311
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run8",
+      "startedAt": "2025-11-12T05:26:09.737Z",
+      "finishedAt": "2025-11-12T05:26:44.572Z",
+      "question_count": 10,
+      "correct_count": 9,
+      "accuracy": 0.9,
+      "avg_latency_ms": 19671.3,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 1953,
+        "total_tokens": 24674
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "model_name": "Gemini 2.5 Pro",
+      "runId": "20251112052513-run9",
+      "startedAt": "2025-11-12T05:26:31.057Z",
+      "finishedAt": "2025-11-12T05:27:33.434Z",
+      "question_count": 10,
+      "correct_count": 8,
+      "accuracy": 0.8,
+      "avg_latency_ms": 24478.8,
+      "usage_sum": {
+        "prompt_tokens": 3528,
+        "completion_tokens": 2110,
+        "total_tokens": 29683
+      },
+      "parameters": {
+        "temperature": 0.7
+      }
+    }
+  ],
+  "overall": {
+    "accuracy": 0.7649999999999998,
+    "avg_latency_ms": 24072.214999999997,
+    "total_runs": 20
+  }
+}

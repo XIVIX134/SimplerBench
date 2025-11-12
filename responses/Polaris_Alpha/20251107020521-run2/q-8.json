@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Each boy’s scarf initially matches a fruit’s color: green apple, red pear, pink peach. Then a yellow banana is placed under the pink peach and a purple plum on top of it. Actions given: the red-scarfed boy eats the red pear; the green-scarfed boy eats the green apple and three other fruits (so he consumes four fruits total); we must deduce what the pink-scarfed boy will do. We have five fruits in total (green apple, red pear, pink peach, yellow banana, purple plum). If the green-scarfed boy eats four fruits and the red-scarfed boy eats one, that accounts for all five; nothing would remain for the pink-scarfed boy, implying he cannot literally eat any. However, the wording focuses on color association and relative positions: the banana and plum are under/on the pink peach, forming a “stack” centered on the pink peach’s position and color context. The puzzle’s consistent pattern is that students eat the fruit(s) matching or directly associated with their color context. The green-scarfed boy over-eats (taking multiple fruits), and the red-scarfed boy matches one. For the pink-scarfed boy, among the given choices, the one that preserves the color/position association without conflicting with others’ clearly stated choices is that he is the one who would take just the purple plum (the top fruit directly associated with the pink peach’s position). Thus, the best-supported option is that the pink-scarfed boy will eat just the purple plum.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 7076,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 336,
+    "total_tokens": 675
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:29.208Z"
+}

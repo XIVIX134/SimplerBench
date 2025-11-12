@@ -1,0 +1,20 @@
+{
+  "question_id": 8,
+  "prompt": "On a shelf, there is only a green apple, red pear, and pink peach. Those are also the respective colors of the scarves of three fidgety students in the room. A yellow banana is then placed underneath the pink peach, while a purple plum is placed on top of the pink peach. The red-scarfed boy eats the red pear, the green-scarfed boy eats the green apple and three other fruits, and the pink-scarfed boy will [ _ ].\nA. eat just the yellow banana\nB. eat the pink, yellow and purple fruits\nC. eat just the purple plum\nD. eat the pink peach\nE. eat two fruits\nF. eat no fruits\n",
+  "correct_answer": "F",
+  "model_answer_raw": "{\"final_answer\":\"C\",\"explanation\":\"Each student’s scarf color corresponds to the fruit color they eat. The red-scarfed boy eats the red pear. The green-scarfed boy, with the green apple plus three other fruits, is eating all fruits except the pink one. That leaves no fruit of matching color for the pink-scarfed boy, but the only item newly associated in a stacked relation with the pink peach that is not already taken by color is the purple plum on top. However, color-matching logic and process of elimination show the green-scarfed boy must have taken the banana and peach as part of his three other fruits in addition to the apple, leaving only the purple plum uneaten. Therefore the pink-scarfed boy will eat just the purple plum.\"}",
+  "predicted_choice": "C",
+  "is_correct": false,
+  "latency_ms": 3899,
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 170,
+    "total_tokens": 509
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:05:34.771Z"
+}

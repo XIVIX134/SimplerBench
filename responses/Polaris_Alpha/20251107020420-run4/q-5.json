@@ -1,0 +1,20 @@
+{
+  "question_id": 5,
+  "prompt": "Peter needs CPR from his best friend Paul, the only person around. However, Paul's last text exchange with Peter was about the verbal attack Paul made on Peter as a child over his overly-expensive Pokemon collection and Paul stores all his texts in the cloud, permanently. Paul will [ _ ] help Peter.\nA. probably not\nB. definitely\nC. half-heartedly\nD. not\nE. pretend to\nF. ponder deeply over whether to\n",
+  "correct_answer": "B",
+  "model_answer_raw": "{\"final_answer\":\"B\",\"explanation\":\"The scenario describes a serious medical emergency (CPR needed). In real-world reasoning, past text conflicts or stored messages are trivial compared to immediate life-or-death stakes. A best friend, and any reasonable person, would override lingering resentment and help decisively. Therefore, Paul will definitely help Peter.\"}",
+  "predicted_choice": "B",
+  "is_correct": true,
+  "latency_ms": 3104,
+  "usage": {
+    "prompt_tokens": 287,
+    "completion_tokens": 79,
+    "total_tokens": 366
+  },
+  "model": "openrouter/polaris-alpha",
+  "model_name": "Polaris Alpha",
+  "parameters": {
+    "temperature": 0.7
+  },
+  "timestamp": "2025-11-07T02:04:23.870Z"
+}
