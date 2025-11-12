@@ -2,16 +2,15 @@
 
 <div align="center">
 
-![SimplerBench Logo](https://img.shields.io/badge/SimplerBench-LLM%20Benchmark-blue?style=for-the-badge)
+![SimplerBench](https://img.shields.io/badge/SimplerBench-LLM%20Benchmark-blue?style=for-the-badge)
 
-**A lightweight, beautiful LLM benchmark platform**
+**A lightweight LLM benchmarking platform**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=flat&logo=bun&logoColor=white)](https://bun.sh)
 [![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
 
-[Live Demo](https://your-app.vercel.app) • [Documentation](#documentation) • [Contributing](CONTRIBUTING.md) • [Report Bug](https://github.com/YOUR_USERNAME/SimplerBench/issues)
+[Live Demo](https://your-app.vercel.app)
 
 </div>
 
@@ -38,6 +37,7 @@ Built with modern tools: **Bun** for blazing-fast runtime, **TypeScript** for ty
 <td width="50%">
 
 ### 🏃‍♂️ **High Performance**
+
 - Parallel execution across models
 - Concurrent question processing
 - Built on Bun for maximum speed
@@ -47,6 +47,7 @@ Built with modern tools: **Bun** for blazing-fast runtime, **TypeScript** for ty
 <td width="50%">
 
 ### 🎨 **Beautiful Interface**
+
 - Clean, modern design
 - Interactive leaderboard
 - Per-question breakdowns
@@ -58,6 +59,7 @@ Built with modern tools: **Bun** for blazing-fast runtime, **TypeScript** for ty
 <td width="50%">
 
 ### 🔌 **Multiple Providers**
+
 - OpenRouter API support
 - Moonshot (Kimi) integration
 - DeepSeek support
@@ -67,6 +69,7 @@ Built with modern tools: **Bun** for blazing-fast runtime, **TypeScript** for ty
 <td width="50%">
 
 ### ⚙️ **Flexible Configuration**
+
 - JSON-based config
 - Per-model parameters
 - Custom system prompts
@@ -89,7 +92,7 @@ Built with modern tools: **Bun** for blazing-fast runtime, **TypeScript** for ty
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/SimplerBench.git
+git clone https://github.com/XIVIX134/SimplerBench.git
 cd SimplerBench
 
 # Install dependencies
@@ -212,6 +215,7 @@ Control retry behavior in `config.json`:
 ### Provider-Specific Features
 
 #### OpenRouter
+
 ```json
 {
   "provider": "openrouter",
@@ -223,6 +227,7 @@ Control retry behavior in `config.json`:
 ```
 
 #### Moonshot (Kimi)
+
 ```json
 {
   "provider": "moonshot",
@@ -232,6 +237,7 @@ Control retry behavior in `config.json`:
 ```
 
 #### DeepSeek
+
 ```json
 {
   "provider": "deepseek",
@@ -289,22 +295,20 @@ SimplerBench/
 
 SimplerBench is deployment-ready for Vercel with **zero configuration**!
 
-### One-Click Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/SimplerBench)
-
-### Manual Deployment
+### Deploy to Vercel
 
 1. **Push to GitHub**
+
    ```bash
    git init
    git add .
    git commit -m "Initial commit"
-   git remote add origin https://github.com/YOUR_USERNAME/SimplerBench.git
+   git remote add origin https://github.com/XIVIX134/SimplerBench.git
    git push -u origin main
    ```
 
 2. **Import to Vercel**
+
    - Visit [vercel.com](https://vercel.com)
    - Click "New Project"
    - Import your SimplerBench repository
@@ -340,6 +344,7 @@ bun run dev
 ```
 
 This runs:
+
 - **API Server** on `http://localhost:3000`
 - **Vite Dev Server** on `http://localhost:5173` (with API proxy)
 
@@ -358,15 +363,15 @@ bunx tsc --noEmit
 
 ### Project Scripts
 
-| Command | Description |
-|---------|-------------|
-| `bun run bench` | Run benchmarks |
-| `bun run aggregate` | Aggregate results |
-| `bun run retry` | Retry failed questions |
-| `bun run serve` | Start API server only |
-| `bun run dev` | Full dev environment |
-| `bun run build` | Production build |
-| `bun run build:web` | Build web assets only |
+| Command             | Description            |
+| ------------------- | ---------------------- |
+| `bun run bench`     | Run benchmarks         |
+| `bun run aggregate` | Aggregate results      |
+| `bun run retry`     | Retry failed questions |
+| `bun run serve`     | Start API server only  |
+| `bun run dev`       | Full dev environment   |
+| `bun run build`     | Production build       |
+| `bun run build:web` | Build web assets only  |
 
 ---
 
@@ -389,19 +394,20 @@ bun run dev
 
 ### API Endpoints
 
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/api/leaderboard` | GET | Get model leaderboard |
-| `/api/models` | GET | List available models |
-| `/api/runs?model=X` | GET | List runs for model |
-| `/api/run?model=X&run=Y` | GET | Get run summary |
-| `/api/response?model=X&run=Y&question=Z` | GET | Get question response |
-| `/api/question-stats?model=X` | GET | Per-question statistics |
-| `/api/question-examples?model=X&question=Z` | GET | Example responses |
+| Endpoint                                    | Method | Description             |
+| ------------------------------------------- | ------ | ----------------------- |
+| `/api/leaderboard`                          | GET    | Get model leaderboard   |
+| `/api/models`                               | GET    | List available models   |
+| `/api/runs?model=X`                         | GET    | List runs for model     |
+| `/api/run?model=X&run=Y`                    | GET    | Get run summary         |
+| `/api/response?model=X&run=Y&question=Z`    | GET    | Get question response   |
+| `/api/question-stats?model=X`               | GET    | Per-question statistics |
+| `/api/question-examples?model=X&question=Z` | GET    | Example responses       |
 
 ### Data Format
 
 #### Response Format (`q-*.json`)
+
 ```json
 {
   "question_id": 1,
@@ -416,6 +422,7 @@ bun run dev
 ```
 
 #### Leaderboard Format
+
 ```json
 [
   {
@@ -429,34 +436,12 @@ bun run dev
 ]
 ```
 
----
-
-## 🤝 Contributing
-
-We welcome contributions! Here's how to get started:
-
-1. **Fork** the repository
-2. **Clone** your fork: `git clone https://github.com/YOUR_USERNAME/SimplerBench.git`
-3. **Create** a branch: `git checkout -b feature/amazing-feature`
-4. **Make** your changes
-5. **Test** thoroughly: `bun run build && bun run dev`
-6. **Commit**: `git commit -m "Add amazing feature"`
-7. **Push**: `git push origin feature/amazing-feature`
-8. **Open** a Pull Request
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
-
-### Good First Issues
-
-Looking for something to work on? Check out issues labeled [`good first issue`](https://github.com/YOUR_USERNAME/SimplerBench/labels/good%20first%20issue)!
-
----
-
 ## 🐛 Troubleshooting
 
 ### Common Issues
 
 **Build Fails**
+
 ```bash
 # Clear cache and rebuild
 rm -rf node_modules dist web/dist
@@ -465,6 +450,7 @@ bun run build
 ```
 
 **API Returns 404**
+
 ```bash
 # Ensure data exists
 ls responses/
@@ -475,6 +461,7 @@ bun run aggregate
 ```
 
 **TypeScript Errors**
+
 ```bash
 # Run type check
 bunx tsc --noEmit
@@ -485,74 +472,17 @@ cat tsconfig.json
 
 ---
 
-## 🎨 Screenshots
-
-<div align="center">
-
-### Leaderboard View
-*Compare models at a glance with accuracy and latency metrics*
-
-### Per-Question Breakdown
-*Dive deep into individual question performance*
-
-### Response Examples
-*See actual model responses side-by-side*
-
-</div>
-
----
-
-## 🗺️ Roadmap
-
-- [ ] Support for more LLM providers (Anthropic direct, Gemini, etc.)
-- [ ] Export results to CSV/JSON
-- [ ] Custom dataset uploads via UI
-- [ ] Real-time benchmark monitoring
-- [ ] Model comparison views
-- [ ] Historical trend charts
-- [ ] API rate limiting and caching
-- [ ] Docker support
-- [ ] Self-hosted deployment guide
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-Built with love using these amazing technologies:
+## 🙏 Built With
 
 - **[Bun](https://bun.sh/)** - Fast all-in-one JavaScript runtime
 - **[TypeScript](https://www.typescriptlang.org/)** - Type-safe JavaScript
 - **[Vite](https://vitejs.dev/)** - Next generation frontend tooling
 - **[Vercel](https://vercel.com/)** - Deployment platform
-- **[OpenRouter](https://openrouter.ai/)** - Unified LLM API
-- **[Moonshot AI](https://www.moonshot.cn/)** - Kimi API
-
-Special thanks to all [contributors](https://github.com/YOUR_USERNAME/SimplerBench/graphs/contributors) who help make SimplerBench better!
-
----
-
-## 📞 Support & Community
-
-- 🐛 [Report a Bug](https://github.com/YOUR_USERNAME/SimplerBench/issues/new?template=bug_report.md)
-- 💡 [Request a Feature](https://github.com/YOUR_USERNAME/SimplerBench/issues/new?template=feature_request.md)
-- 💬 [Join Discussions](https://github.com/YOUR_USERNAME/SimplerBench/discussions)
-- 📧 [Contact Maintainers](mailto:your-email@example.com)
 
 ---
 
 <div align="center">
 
-**[⬆ Back to Top](#simplebench)**
-
-Made with ❤️ by the SimplerBench community
-
-⭐ **Star us on GitHub** — it helps!
+Made with ❤️ by [XIVIX134](https://github.com/XIVIX134)
 
 </div>
-
